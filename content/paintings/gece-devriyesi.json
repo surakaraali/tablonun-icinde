@@ -1,0 +1,123 @@
+{
+  "id": "gece-devriyesi",
+  "slug": { "tr": "gece-devriyesi", "en": "the-night-watch" },
+  "year": 1642,
+  "artist": "Rembrandt van Rijn",
+  "title": { "tr": "Gece Devriyesi", "en": "The Night Watch" },
+  "titleLines": { "tr": ["Gece", "Devriyesi"], "en": ["The Night", "Watch"] },
+  "museum": { "tr": "Rijksmuseum, Amsterdam", "en": "Rijksmuseum, Amsterdam" },
+  "palette": { "ground": "#1a1209", "paper": "#e0d5b4", "accent": "#b8461c" },
+  "lead": {
+    "tr": "Rembrandt’ın 1642 tarihli tablosu, yedi durakta.",
+    "en": "Rembrandt’s painting of 1642, in seven stops."
+  },
+  "alt": {
+    "tr": "Rembrandt, Gece Devriyesi, 1642. Büyük bir kapının önünde silahlı bir milis bölüğü toplanıyor. Ortada siyahlar giymiş kaptan ve sarılar giymiş teğmeni; solda ışık içinde küçük bir kız, sağda bir davulcu ve bir köpek.",
+    "en": "Rembrandt, The Night Watch, 1642. An armed militia company gathers in front of a large gateway. In the centre, the captain in black beside his lieutenant in yellow; on the left a small girl in the light, on the right a drummer and a dog."
+  },
+  "hero": { "frame": [[0, 0.25, 1, 0.6], [0.35, 0, 0.38, 1]] },
+  "stops": [
+    {
+      "id": "kalkan",
+      "frame": [[0.50, 0.04, 0.19, 0.25], [0.51, 0.04, 0.17, 0.27]],
+      "tr": { "name": "Kalkan", "lines": ["Kapının yanında", "bir kalkan,", "üstünde isimler."], "body": "On sekiz isim yazılı. Rembrandt tablo için 1600 gulden aldı; parayı resimdeki bölük üyeleri ödedi." },
+      "en": { "name": "Shield", "lines": ["Beside the gate,", "a shield", "full of names."], "body": "Eighteen names are written on it. Rembrandt was paid 1,600 guilders, by the men in the picture." }
+    },
+    {
+      "id": "tufekci",
+      "frame": [[0.11, 0.44, 0.22, 0.30], [0.12, 0.44, 0.19, 0.32]],
+      "tr": { "name": "Tüfekçi", "lines": ["Kırmızılı adam", "tüfeğini dolduruyor."], "body": "Bir atışın üç anı: burada barut dolduruluyor, ortada ateş ediliyor, sağda tüfek temizleniyor." },
+      "en": { "name": "Musketeer", "lines": ["The man in red", "loads his musket."], "body": "One shot in three moments: loaded here, fired in the middle, cleaned on the right." }
+    },
+    {
+      "id": "kiz",
+      "frame": [[0.235, 0.56, 0.17, 0.24], [0.245, 0.565, 0.15, 0.25]],
+      "tr": { "name": "Kız", "lines": ["Askerlerin arasında", "ışık içinde bir kız."], "body": "Belinde ölü bir tavuk asılı. Tavuğun pençesi, tüfekçi bölüğünün, yani Kloveniers’in simgesiydi." },
+      "en": { "name": "Girl", "lines": ["Among the soldiers,", "a girl in the light."], "body": "A dead chicken hangs from her belt. Its claw was the emblem of the musketeers’ company, the Kloveniers." }
+    },
+    {
+      "id": "kaptan",
+      "frame": [[0.40, 0.43, 0.17, 0.24], [0.41, 0.44, 0.15, 0.24]],
+      "tr": { "name": "Kaptan", "lines": ["Siyahlar içinde", "kaptan konuşuyor."], "body": "Frans Banninck Cocq, teğmenine bölüğü yürütmesini söylüyor. Eli ileri, bize doğru uzanmış." },
+      "en": { "name": "Captain", "lines": ["The captain,", "in black, speaks."], "body": "Frans Banninck Cocq tells his lieutenant to march the company out. His hand reaches forward, towards us." }
+    },
+    {
+      "id": "golge",
+      "frame": [[0.47, 0.56, 0.17, 0.22], [0.47, 0.56, 0.15, 0.24]],
+      "tr": { "name": "Gölge", "lines": ["Kaptanın elinin", "gölgesi teğmenin", "ceketine düşüyor."], "body": "Teğmen Willem van Ruytenburch. Gölgedeki başparmakla parmakların arasında, işlemede Amsterdam’ın arması var." },
+      "en": { "name": "Shadow", "lines": ["The captain’s hand", "casts a shadow on", "his lieutenant."], "body": "Lieutenant Willem van Ruytenburch. Between the shadow’s thumb and fingers, Amsterdam’s coat of arms is embroidered." }
+    },
+    {
+      "id": "temizlik",
+      "frame": [[0.63, 0.50, 0.16, 0.20], [0.65, 0.50, 0.14, 0.22]],
+      "tr": { "name": "Temizlik", "lines": ["Miğferli tüfekçi", "barutu üflüyor."], "body": "Atışın son anı: ateşten sonra tüfekte kalan barutu üfleyip temizliyor." },
+      "en": { "name": "Cleaning", "lines": ["A helmeted musketeer", "blows off the powder."], "body": "The last moment of the shot: after firing, he blows the leftover powder off his gun." }
+    },
+    {
+      "id": "davul",
+      "frame": [[0.71, 0.49, 0.29, 0.44], [0.74, 0.50, 0.26, 0.46]],
+      "tr": { "name": "Davul", "lines": ["Davul çalınıyor,", "köpek havlıyor."], "body": "Rembrandt köpeği, Adriaen van de Venne’nin 1619 tarihli bir çiziminden alarak yaptı. Rijksmuseum bu bağlantıyı 2025’te duyurdu." },
+      "en": { "name": "Drum", "lines": ["A drum is beaten,", "a dog barks."], "body": "Rembrandt based the dog on a 1619 drawing by Adriaen van de Venne. The Rijksmuseum announced the link in 2025." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bölük yola", "çıkmak üzere."], "body": "“Gece Devriyesi” adı 18. yüzyılın sonunda çıktı. Kararan vernik, sahnenin gece geçtiğini düşündürmüştü." },
+    "en": { "lines": ["The company is", "about to march."], "body": "The name “Night Watch” came in the late 18th century, when darkened varnish made the scene look like night." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Bir grup portresi bu, ama kimse poz vermiyor.",
+      "items": [
+        { "h": "Bir yürüyüş", "p": "Dönemin milis portrelerinde bölük üyeleri sıra sıra dizilip poz verirdi. Rembrandt bölüğü harekete geçtiği anda gösterdi: herkes başka bir yöne bakıyor, bir iş yapıyor. Bu yüzden resim çoğu zaman bir sahne gibi okunur." },
+        { "h": "Şehir emin ellerde", "p": "Kaptanın elinin gölgesi, teğmenin ceketindeki Amsterdam armasının üstüne düşüyor. Rijksmuseum bunu bir mesaj diye okuyor: şehir, milislerin ellerinde güvende." },
+        { "h": "Bölüğün kendisi", "p": "Kız gerçek bir kişi olmayabilir. Belindeki tavuğun pençesi ve arkasındaki klover adlı tabanca bölüğün simgeleriydi. Bu yüzden kız çoğunlukla bölüğün kişileştirilmiş hali diye okunur." }
+      ]
+    },
+    "en": {
+      "statement": "It is a group portrait, yet no one is posing.",
+      "items": [
+        { "h": "A march", "p": "Militia portraits of the time lined their members up in rows to pose. Rembrandt showed the company at the moment it sets off: everyone looks a different way and is busy with something. That is why the picture is often read as a scene." },
+        { "h": "Safe hands", "p": "The shadow of the captain’s hand falls on the Amsterdam arms on his lieutenant’s coat. The Rijksmuseum reads it as a message: the city is safe in the hands of its militia." },
+        { "h": "The company itself", "p": "The girl may not be a real person. The chicken’s claw at her belt and the pistol behind it, a klover, were the company’s symbols. So she is usually read as the company in person." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Salondan müzeye.",
+      "items": [
+        { "y": "1642", "p": "Bölüğün karargâhı Kloveniersdoelen’in büyük salonu için yapıldı." },
+        { "y": "1715", "p": "Dam Meydanı’ndaki Belediye Binası’na taşındı. Yerine sığsın diye dört kenarından kesildi; en büyük parça sol kenardan gitti." },
+        { "y": "2019", "p": "“Operation Night Watch” başladı: tablo, ziyaretçilerin gözü önünde cam bir odada inceleniyor ve restore ediliyor." }
+      ]
+    },
+    "en": {
+      "statement": "From a hall to a museum.",
+      "items": [
+        { "y": "1642", "p": "Painted for the great hall of the Kloveniersdoelen, the company’s headquarters." },
+        { "y": "1715", "p": "Moved to the Town Hall on Dam Square and cut down on all four sides to fit. The largest piece came off the left edge." },
+        { "y": "2019", "p": "Operation Night Watch began: the painting is studied and restored in a glass room, in front of visitors." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Bugün Amsterdam’daki Rijksmuseum’da asılı; tablo Amsterdam Belediyesi’nin, müzeye ödünç verildi.",
+    "en": "It hangs today in the Rijksmuseum in Amsterdam, on loan from the City of Amsterdam, which owns it."
+  },
+  "credits": {
+    "tr": "Tarama Rijksmuseum’dan, Wikimedia Commons aracılığıyla; kamu malı. Bilgiler Rijksmuseum’dan, Artnet’ten, Türkçe ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the Rijksmuseum, via Wikimedia Commons; public domain. Facts from the Rijksmuseum, Artnet and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Gece_Devriyesi",
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch",
+    "https://www.rijksmuseum.nl/en/stories/operation-night-watch",
+    "https://www.rijksmuseum.nl/en/press/press-releases/original-drawing-of-the-dog-in-the-night-watch-discovered",
+    "https://artsandculture.google.com/story/dALSivMco4xIJA",
+    "https://artsandculture.google.com/story/cwXR16Hnd0PwSQ",
+    "https://news.artnet.com/art-world/secrets-of-rembrandt-the-night-watch-2627404",
+    "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "nedimeler",
+  "slug": { "tr": "nedimeler", "en": "las-meninas" },
+  "year": 1656,
+  "artist": "Diego Velázquez",
+  "title": { "tr": "Nedimeler", "en": "Las Meninas" },
+  "titleLines": { "tr": ["Nedimeler"], "en": ["Las Meninas"] },
+  "museum": { "tr": "Prado Müzesi, Madrid", "en": "Museo del Prado, Madrid" },
+  "palette": { "ground": "#1a140e", "paper": "#e6dcc6", "accent": "#c24a2e" },
+  "lead": {
+    "tr": "Velázquez’in 1656 tarihli tablosu, yedi durakta.",
+    "en": "Velázquez’s painting of 1656, in seven stops."
+  },
+  "alt": {
+    "tr": "Diego Velázquez, Nedimeler, 1656. Loş, yüksek tavanlı bir odada beyazlar giymiş küçük bir kız, iki nedime, iki cüce ve yerde yatan bir köpek. Solda büyük bir tuvalin önünde ressam duruyor; arka duvarda bir ayna ve açık bir kapı var.",
+    "en": "Diego Velázquez, Las Meninas, 1656. In a dim, high-ceilinged room stand a small girl in white, two maids of honour, two dwarfs and a dog lying on the floor. On the left the painter stands before a large canvas; on the back wall are a mirror and an open door."
+  },
+  "hero": { "frame": [[0, 0.45, 1, 0.45], [0.2, 0, 0.53, 1]] },
+  "stops": [
+    {
+      "id": "ressam",
+      "frame": [[0.10, 0.46, 0.31, 0.29], [0.11, 0.45, 0.29, 0.33]],
+      "tr": { "name": "Ressam", "lines": ["Fırçası elinde,", "ressamın kendisi."], "body": "Göğsündeki kırmızı haç Santiago Tarikatı’nın. Tarikata 1659’da, tablodan üç yıl sonra girdi; haç sonradan eklendi." },
+      "en": { "name": "The painter", "lines": ["Brush in hand,", "the painter himself."], "body": "The red cross on his chest is the Order of Santiago’s. He joined it in 1659, three years after the painting; the cross was added later." }
+    },
+    {
+      "id": "nedime",
+      "frame": [[0.20, 0.58, 0.31, 0.29], [0.21, 0.56, 0.29, 0.33]],
+      "tr": { "name": "Nedime", "lines": ["Diz çökmüş,", "kırmızı bir kapta", "içecek uzatıyor."], "body": "Adı María Agustina Sarmiento. Tabloya adını veren iki nedimeden, “menina”lardan biri." },
+      "en": { "name": "Maid", "lines": ["Kneeling,", "she offers a drink", "in a red cup."], "body": "She is María Agustina Sarmiento, one of the two maids of honour, the meninas, who give the painting its name." }
+    },
+    {
+      "id": "infanta",
+      "frame": [[0.30, 0.62, 0.34, 0.32], [0.31, 0.60, 0.31, 0.36]],
+      "tr": { "name": "İnfanta", "lines": ["Ortada, beyaz", "giysiler içinde", "küçük bir kız."], "body": "Kral IV. Felipe’nin beş yaşındaki kızı Margarita Teresa. Yıllar sonra Kutsal Roma İmparatoriçesi oldu." },
+      "en": { "name": "The infanta", "lines": ["At the centre,", "a small girl", "in white."], "body": "Margaret Theresa, the five-year-old daughter of Philip IV. Years later she became Holy Roman Empress." }
+    },
+    {
+      "id": "reverans",
+      "frame": [[0.52, 0.52, 0.31, 0.30], [0.52, 0.50, 0.29, 0.33]],
+      "tr": { "name": "Reverans", "lines": ["Öteki nedime", "reveransa eğiliyor."], "body": "Adı Isabel de Velasco. Arkada, yas giysili refakatçi Marcela de Ulloa bir muhafızla konuşuyor." },
+      "en": { "name": "Curtsy", "lines": ["The other maid", "is about to curtsy."], "body": "She is Isabel de Velasco. Behind her, the chaperone Marcela de Ulloa, in mourning, talks to a guard." }
+    },
+    {
+      "id": "cuceler",
+      "frame": [[0.63, 0.61, 0.36, 0.38], [0.64, 0.60, 0.34, 0.39]],
+      "tr": { "name": "Cüceler", "lines": ["Bir ayak,", "uyuklayan köpeğin", "sırtında."], "body": "Saray cüceleri Mari Bárbola ve Nicolás Pertusato. Köpek bir mastif; dürtülse de kıpırdamıyor." },
+      "en": { "name": "Dwarfs", "lines": ["A foot on", "the back of", "a sleepy dog."], "body": "The court dwarfs Mari Bárbola and Nicolás Pertusato. The dog is a mastiff; it does not stir under his foot." }
+    },
+    {
+      "id": "kapi",
+      "frame": [[0.45, 0.47, 0.25, 0.23], [0.46, 0.46, 0.24, 0.26]],
+      "tr": { "name": "Kapı", "lines": ["Arka kapıda", "bir adam,", "basamakta duruyor."], "body": "Kraliçenin mabeyincisi José Nieto. Resmin perspektif çizgileri bu kapıda birleşiyor." },
+      "en": { "name": "Doorway", "lines": ["In the far doorway,", "a man pauses", "on the stairs."], "body": "José Nieto, the queen’s chamberlain. The lines of the perspective meet in this doorway." }
+    },
+    {
+      "id": "ayna",
+      "frame": [[0.298, 0.45, 0.24, 0.225], [0.30, 0.44, 0.24, 0.26]],
+      "tr": { "name": "Ayna", "lines": ["Arka duvarda", "bir ayna: içinde", "kral ve kraliçe."], "body": "IV. Felipe ve Mariana odada yok. Ayna onları bizim durduğumuz yere koyuyor, diye okunur." },
+      "en": { "name": "Mirror", "lines": ["On the back wall,", "a mirror holds", "the king and queen."], "body": "Philip IV and Mariana are nowhere in the room. The mirror is usually read as placing them where we stand." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bakışların çoğu", "dışarıya, bizim", "durduğumuz yere."], "body": "Velázquez’in tuvalinde ne olduğu bilinmiyor. Biz yalnız arkasını görüyoruz." },
+    "en": { "lines": ["Most of the eyes", "look out, to where", "we stand."], "body": "No one knows what is on Velázquez’s canvas. We see only its back." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Kimin kime baktığı hâlâ tartışılıyor.",
+      "items": [
+        { "h": "Kralın yeri", "p": "En yaygın görüş: kral ve kraliçe Velázquez’e poz veriyor, kızları da izlemeye gelmiş. Tablo sahneyi onların gözünden gösteriyor; önünde duran her izleyici onların yerine geçiyor." },
+        { "h": "Tuvaldeki görüntü", "p": "H. W. Janson’a göre aynada görünen, kralla kraliçenin kendisi değil. Ayna, Velázquez’in bizden gizlenen tuvalindeki portrelerini yansıtıyor." },
+        { "h": "Ressamın rütbesi", "p": "Bazı tarihçiler tabloyu, resmin bir zanaat değil soylu bir sanat olduğunu gösterme çabası diye okur. Velázquez kendini kraliyet ailesinin yanında, işinin başında resmetmiş." }
+      ]
+    },
+    "en": {
+      "statement": "Who is looking at whom is still debated.",
+      "items": [
+        { "h": "The king’s place", "p": "The most common view: the king and queen are sitting for Velázquez, and their daughter has come to watch. The painting shows the scene through their eyes, and every viewer who stands before it takes their place." },
+        { "h": "A painted image", "p": "For H. W. Janson the mirror does not show the king and queen themselves. It reflects their portrait on Velázquez’s canvas, which is hidden from us." },
+        { "h": "The painter’s rank", "p": "Some historians read the painting as a claim that painting is a noble art, not a craft. Velázquez shows himself at work beside the royal family." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Bir adın hikâyesi.",
+      "items": [
+        { "y": "1734", "p": "Madrid’deki Alcázar sarayı yandı. Tablo kurtarıldı ama infantanın sol yanağı zarar gördü ve onarıldı." },
+        { "y": "1819", "p": "Prado Müzesi açıldı. Tablo koleksiyona “IV. Felipe’nin Ailesi” adıyla girdi." },
+        { "y": "1843", "p": "Prado kataloğu tabloyu ilk kez “Las Meninas”, yani “Nedimeler” adıyla kaydetti." }
+      ]
+    },
+    "en": {
+      "statement": "How it got its name.",
+      "items": [
+        { "y": "1734", "p": "The Alcázar palace in Madrid burned. The painting was saved, but the infanta’s left cheek was damaged and repaired." },
+        { "y": "1819", "p": "The Museo del Prado opened. The painting entered it as “The Family of Philip IV”." },
+        { "y": "1843", "p": "The Prado catalogue listed it for the first time as “Las Meninas”, “The Ladies-in-waiting”." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo 1819’dan beri Madrid’deki Prado Müzesi’nde.",
+    "en": "It has been in the Museo del Prado, Madrid, since 1819."
+  },
+  "credits": {
+    "tr": "Tarama Prado’nun Google Earth görüntüsünden, Wikimedia Commons üzerinden; kamu malı. Bilgiler İngilizce, İspanyolca ve Türkçe Vikipedi’den.",
+    "en": "Scan from the Prado’s Google Earth image, via Wikimedia Commons, public domain. Facts from the English, Spanish and Turkish Wikipedia."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Las_Meninas",
+    "https://es.wikipedia.org/wiki/Las_meninas",
+    "https://tr.wikipedia.org/wiki/Nedimeler_(tablo)",
+    "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "karda-avcilar",
+  "slug": { "tr": "karda-avcilar", "en": "hunters-in-the-snow" },
+  "year": 1565,
+  "artist": { "tr": "Yaşlı Pieter Bruegel", "en": "Pieter Bruegel the Elder" },
+  "title": { "tr": "Karda Avcılar", "en": "Hunters in the Snow" },
+  "titleLines": { "tr": ["Karda", "Avcılar"], "en": ["Hunters", "in the Snow"] },
+  "museum": { "tr": "Kunsthistorisches Museum, Viyana", "en": "Kunsthistorisches Museum, Vienna" },
+  "palette": { "ground": "#181513", "paper": "#e2d7c5", "accent": "#728978" },
+  "lead": {
+    "tr": "Yaşlı Pieter Bruegel’in 1565 tarihli tablosu, yedi durakta.",
+    "en": "Pieter Bruegel the Elder’s painting of 1565, in seven stops."
+  },
+  "alt": {
+    "tr": "Yaşlı Pieter Bruegel, Karda Avcılar, 1565. Üç avcı ve köpekleri karlı bir tepeden köye iniyor. Aşağıda donmuş göllerde insanlar kayıyor, uzakta sivri, karlı dağlar yükseliyor.",
+    "en": "Pieter Bruegel the Elder, Hunters in the Snow, 1565. Three hunters and their dogs come down a snowy hill towards a village. Below, people skate on frozen ponds; jagged, snowy mountains rise in the distance."
+  },
+  "hero": { "frame": [[0, 0.12, 1, 0.76], [0.2, 0, 0.33, 1]] },
+  "stops": [
+    {
+      "id": "avcilar",
+      "frame": [[0.22, 0.52, 0.30, 0.42], [0.235, 0.53, 0.20, 0.36]],
+      "tr": { "name": "Avcılar", "lines": ["Üç avcı karda", "köye dönüyor."], "body": "Av kötü geçmiş. Bütün kazanç, soldaki avcının mızrağında asılı tek bir tilki." },
+      "en": { "name": "Hunters", "lines": ["Three hunters", "trudge home", "through the snow."], "body": "The hunt went badly. The whole catch is a single fox, hanging from the spear of the hunter on the left." }
+    },
+    {
+      "id": "kopekler",
+      "frame": [[0.01, 0.64, 0.28, 0.34], [0.02, 0.66, 0.22, 0.33]],
+      "tr": { "name": "Köpekler", "lines": ["Köpekler başları", "yerde yürüyor."], "body": "Müze onları “bitkin bir sürü” diye anlatır: sıska gövdeler, kabarık tüyler. Soğuk, hayvanlara da işlemiş." },
+      "en": { "name": "Dogs", "lines": ["The dogs walk", "with heads down."], "body": "The museum calls them an “exhausted pack”: thin bodies, bristling fur. The cold has got into the animals too." }
+    },
+    {
+      "id": "ates",
+      "frame": [[0.0, 0.46, 0.22, 0.28], [0.02, 0.46, 0.16, 0.27]],
+      "tr": { "name": "Ateş", "lines": ["Hanın önünde", "ateş yakmışlar."], "body": "Ateş bir domuz için: kılları alevde yakılacak. Bir adam ateşi samanla besliyor." },
+      "en": { "name": "Fire", "lines": ["Outside the inn,", "a fire is lit."], "body": "The fire is for a pig, whose bristles will be singed off. A man feeds it with straw." }
+    },
+    {
+      "id": "tabela",
+      "frame": [[0.025, 0.275, 0.16, 0.22], [0.04, 0.27, 0.135, 0.22]],
+      "tr": { "name": "Tabela", "lines": ["Hanın tabelası", "tek kancada", "sallanıyor."], "body": "Tabelada “Hert”, yani geyik yazıyor. Resim, avcıların koruyucusu Aziz Hubertus’un ya da Eustakius’un geyiği diye okunur." },
+      "en": { "name": "Sign", "lines": ["The inn sign", "hangs by", "a single hook."], "body": "The sign reads “Hert”, stag. Its picture is read as the stag of Saint Hubert or Saint Eustace, patron saints of hunters." }
+    },
+    {
+      "id": "daglar",
+      "frame": [[0.64, 0.09, 0.36, 0.40], [0.75, 0.10, 0.25, 0.40]],
+      "tr": { "name": "Dağlar", "lines": ["Ufukta sivri,", "karlı kayalar."], "body": "Alçak Ülkeler’de böyle dağlar yok. Manzara uydurma: Alp benzeri doruklar, Flaman köylerinin ardına yerleştirilmiş." },
+      "en": { "name": "Peaks", "lines": ["Jagged, snowy peaks", "on the horizon."], "body": "The Low Countries have no such mountains. The landscape is invented: Alpine peaks set behind Flemish villages." }
+    },
+    {
+      "id": "patenciler",
+      "frame": [[0.62, 0.48, 0.28, 0.32], [0.66, 0.50, 0.20, 0.32]],
+      "tr": { "name": "Patenciler", "lines": ["Donmuş göllerde", "paten ve oyun."], "body": "1564–65 kışı Alçak Ülkeler’de olağanüstü sert geçti; nehirler bile dondu. Tablo 1565 tarihli." },
+      "en": { "name": "Skaters", "lines": ["Skating and games", "on the frozen ponds."], "body": "The winter of 1564–65 was exceptionally harsh in the Low Countries; even the rivers froze. The painting is dated 1565." }
+    },
+    {
+      "id": "degirmen",
+      "frame": [[0.70, 0.62, 0.30, 0.38], [0.76, 0.64, 0.235, 0.36]],
+      "tr": { "name": "Değirmen", "lines": ["Değirmenin önünde", "buz sarkıtları."], "body": "Bu bir su değirmeni. Çarkı buzun içinde donup kalmış, dönmüyor." },
+      "en": { "name": "Mill", "lines": ["Icicles hang", "from the mill."], "body": "It is a watermill, and its wheel is frozen stiff in the ice." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Eve dönen avcılar,", "kışı yaşayan köy."], "body": "Kunsthistorisches Museum bu tabloyu Avrupa resminin ilk büyük kış manzarası sayar." },
+    "en": { "lines": ["Hunters coming home,", "a village in winter."], "body": "The museum calls it the first great winter landscape in European painting." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo bir takvim sayfası, bir iklimin kaydı ve yeni bir bakış olarak okunuyor.",
+      "items": [
+        { "h": "Bir takvim", "p": "Bruegel tabloyu altı tablodan oluşan bir mevsimler dizisi için yaptı. Bu, kış: Aralık ve Ocak. Diziden beşi bugüne kaldı, biri kayıp. Ötekiler bahar başından sonbahara uzanıyor." },
+        { "h": "Bir iklim", "p": "Tablo, Küçük Buz Çağı denen uzun soğuk dönemde yapıldı. Bazı tarihçiler onu bu iklimin bir belgesi diye okur. Bir başka görüşe göre kış manzarası bir tür olarak böyle sert kışlardan doğdu." },
+        { "h": "Yukarıdan bakış", "p": "Bir tepeden, kuş bakışı bakıyoruz. Ağaçlar ve avcılar bir çapraz çiziyor; bu çaprazın gözü köye, göllere ve dağlara indirdiği söylenir. İnsanlar küçük kalıyor, asıl konu manzara ve hava." }
+      ]
+    },
+    "en": {
+      "statement": "It is read as a calendar page, a record of a climate and a new way of looking.",
+      "items": [
+        { "h": "A calendar", "p": "Bruegel painted it for a series of six seasons. This is winter: December and January. Five of the six survive; one is lost. The others run from early spring to autumn." },
+        { "h": "A climate", "p": "It was painted during the long cold spell known as the Little Ice Age. Some historians read it as a record of that climate. Others argue that hard winters like these gave rise to the winter landscape as a genre." },
+        { "h": "From above", "p": "We look from a hilltop, as if from a balcony. Trees and hunters form a diagonal that is said to lead the eye down to the village, the ponds and the mountains. The people stay small; the subject is the land and the weather." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Antwerpen’den Viyana’ya.",
+      "items": [
+        { "y": "1565", "p": "Antwerpenli tüccar Niclaes Jongelinck için yapıldı. Dizi büyük olasılıkla villasının yemek odasında asılıydı." },
+        { "y": "1594", "p": "Dizi, Habsburg Arşidükü Ernst’e hediye edildi ve böylece Habsburg koleksiyonuna girdi." },
+        { "y": "1972", "p": "Tablo, Andrey Tarkovski’nin Solaris filminde, ağırlıksızlık sahnesinde görünür." }
+      ]
+    },
+    "en": {
+      "statement": "From Antwerp to Vienna.",
+      "items": [
+        { "y": "1565", "p": "Painted for the Antwerp merchant Niclaes Jongelinck. The series probably hung in the dining room of his villa." },
+        { "y": "1594", "p": "The series was given to the Habsburg Archduke Ernst, and so entered the Habsburg collection." },
+        { "y": "1972", "p": "The painting appears in Andrei Tarkovsky’s Solaris, in the weightless scene." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Bugün Viyana’da, Kunsthistorisches Museum’da; diziden iki tablo daha aynı müzede.",
+    "en": "It hangs in the Kunsthistorisches Museum, Vienna, with two more paintings from the series."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, Wikimedia Commons üzerinden; kamu malı. Bilgiler İngilizce ve Türkçe Vikipedi, Kunsthistorisches Museum, Google Arts & Culture, CODART, The Irish Times ve JSTOR Daily’den.",
+    "en": "Scan from the Google Art Project via Wikimedia Commons, public domain. Facts from the English and Turkish Wikipedia, the Kunsthistorisches Museum, Google Arts & Culture, CODART, The Irish Times and JSTOR Daily."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+    "https://tr.wikipedia.org/wiki/Karda_Avcılar",
+    "https://khm.at/en/object/327",
+    "https://zeitendernatur.khm.at/en/chapter-ii-the-seasons-a-la-bruegel/",
+    "https://artsandculture.google.com/asset/hunters-in-the-snow-winter/WgFmzFNNN74nUg",
+    "https://canon.codart.nl/artwork/hunters-in-the-snow/",
+    "https://www.dailyartmagazine.com/pieter-bruegel-hunters-in-the-snow/",
+    "https://www.irishtimes.com/news/christmas-cards-and-carnage-from-bruegel-1.1122517",
+    "https://daily.jstor.org/climate-canvasses-of-the-little-ice-age",
+    "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg"
+  ]
+}

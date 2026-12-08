@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Dev helper: a painting preview with a labelled grid, for picking stop frames. See scripts/previews.sh. -->
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: #fff; font: 600 13px/1 Helvetica, Arial, sans-serif; }
+  .wrap { position: relative; margin: 28px 0 0 36px; }
+  img { display: block; }
+  .v, .h { position: absolute; background: rgb(255 0 80 / .55); }
+  .v { top: 0; bottom: 0; width: 1px; } .h { left: 0; right: 0; height: 1px; }
+  .v.minor, .h.minor { background: rgb(0 200 255 / .45); }
+  .lx, .ly { position: absolute; color: #d0004a; }
+  .lx { top: -20px; transform: translateX(-50%); } .ly { left: -34px; transform: translateY(-50%); }
+</style>
+<div class="wrap"><img id="i"></div>
+<script>
+  const q = new URLSearchParams(location.search), img = document.getElementById('i'), wrap = img.parentNode;
+  img.src = q.get('src'); img.width = +q.get('w'); img.height = +q.get('h');
+  for (let n = 0; n <= 20; n++) {
+    const f = n / 20, minor = n % 2 ? ' minor' : '';
+    wrap.insertAdjacentHTML('beforeend', `<i class="v${minor}" style="left:${f * 100}%"></i><i class="h${minor}" style="top:${f * 100}%"></i>`);
+    if (!minor) wrap.insertAdjacentHTML('beforeend', `<b class="lx" style="left:${f * 100}%">${f.toFixed(1)}</b><b class="ly" style="top:${f * 100}%">${f.toFixed(1)}</b>`);
+  }
+</script>

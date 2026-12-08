@@ -1,0 +1,120 @@
+{
+  "id": "arnolfini-portresi",
+  "slug": { "tr": "arnolfini-portresi", "en": "the-arnolfini-portrait" },
+  "year": 1434,
+  "artist": "Jan van Eyck",
+  "title": { "tr": "Arnolfini Portresi", "en": "The Arnolfini Portrait" },
+  "titleLines": { "tr": ["Arnolfini", "Portresi"], "en": ["The Arnolfini", "Portrait"] },
+  "museum": { "tr": "National Gallery, Londra", "en": "National Gallery, London" },
+  "palette": { "ground": "#1a140e", "paper": "#bcb6a2", "accent": "#a06d4f" },
+  "lead": {
+    "tr": "Jan van Eyck’in 1434 tarihli tablosu, yedi durakta.",
+    "en": "Jan van Eyck’s painting of 1434, in seven stops."
+  },
+  "alt": {
+    "tr": "Jan van Eyck, Arnolfini Portresi, 1434. Siyah şapkalı, koyu cüppeli bir adam ile yeşil elbiseli bir kadın, pencereli bir odada el ele duruyor. Arkada yuvarlak bir ayna, tavanda bir avize, önlerinde küçük bir köpek var.",
+    "en": "Jan van Eyck, The Arnolfini Portrait, 1434. A man in a black hat and dark robe and a woman in a green gown stand hand in hand in a room with a window. Behind them hangs a round mirror, above them a chandelier; a small dog stands at their feet."
+  },
+  "hero": { "frame": [[0, 0.05, 1, 0.45], [0.185, 0, 0.63, 1]] },
+  "stops": [
+    {
+      "id": "portakallar",
+      "frame": [[0.00, 0.39, 0.22, 0.17], [0.00, 0.385, 0.21, 0.19]],
+      "tr": { "name": "Portakallar", "lines": ["Pencerenin önünde", "dört portakal."], "body": "O dönem pahalı bir meyveydi. Burada zenginliğin işareti." },
+      "en": { "name": "Oranges", "lines": ["Four oranges", "by the window."], "body": "Oranges were expensive at the time. Here they are a sign of wealth." }
+    },
+    {
+      "id": "adam",
+      "frame": [[0.17, 0.11, 0.27, 0.24], [0.18, 0.11, 0.24, 0.24]],
+      "tr": { "name": "Adam", "lines": ["Siyah hasır şapka,", "kalkık bir el."], "body": "Brugge’de çalışan İtalyan bir tüccar, Arnolfini ailesinden. Hangi Arnolfini olduğu kesin değil." },
+      "en": { "name": "The man", "lines": ["A black straw hat,", "a raised hand."], "body": "An Italian merchant working in Bruges, one of the Arnolfini family. Which one is not certain." }
+    },
+    {
+      "id": "avize",
+      "frame": [[0.36, 0.04, 0.28, 0.17], [0.37, 0.04, 0.23, 0.18]],
+      "tr": { "name": "Avize", "lines": ["Pirinç bir avize.", "Tek mum yanıyor."], "body": "Gün ışığında yanıyor. Kadının tarafındaki mum ise sönmüş." },
+      "en": { "name": "Chandelier", "lines": ["A brass chandelier.", "One candle burns."], "body": "It burns in daylight. The candle on the woman’s side has gone out." }
+    },
+    {
+      "id": "imza",
+      "frame": [[0.385, 0.165, 0.23, 0.13], [0.39, 0.155, 0.21, 0.17]],
+      "tr": { "name": "İmza", "lines": ["Aynanın üstünde", "süslü bir yazı."], "body": "Latince “Johannes de eyck fuit hic 1434”, yani “Jan van Eyck buradaydı. 1434.”" },
+      "en": { "name": "Signature", "lines": ["Above the mirror,", "a signature."], "body": "In Latin, “Johannes de eyck fuit hic 1434”: “Jan van Eyck was here. 1434.”" }
+    },
+    {
+      "id": "ayna",
+      "frame": [[0.395, 0.225, 0.21, 0.155], [0.395, 0.22, 0.21, 0.17]],
+      "tr": { "name": "Ayna", "lines": ["Dışbükey bir ayna.", "Kapıda iki kişi daha."], "body": "Odaya giren bu iki kişiden birinin ressamın kendisi olduğu düşünülüyor." },
+      "en": { "name": "Mirror", "lines": ["A convex mirror.", "Two more at the door."], "body": "One of the two people coming in is thought to be the painter himself." }
+    },
+    {
+      "id": "kadin",
+      "frame": [[0.56, 0.16, 0.38, 0.34], [0.57, 0.17, 0.34, 0.32]],
+      "tr": { "name": "Kadın", "lines": ["Yeşil bir elbise,", "önde toplanmış etek."], "body": "Hamile değil. Bol eteği öne toplayıp tutmak dönemin modasıydı." },
+      "en": { "name": "The woman", "lines": ["A green gown,", "gathered up in front."], "body": "She is not pregnant. Holding up a full skirt like this was the fashion of the day." }
+    },
+    {
+      "id": "kopek",
+      "frame": [[0.34, 0.82, 0.27, 0.175], [0.36, 0.81, 0.22, 0.185]],
+      "tr": { "name": "Köpek", "lines": ["Küçük bir köpek.", "Bize bakan tek o."], "body": "Köpek çoğu zaman sadakatin simgesi diye okunur." },
+      "en": { "name": "Dog", "lines": ["A small dog.", "Only it looks at us."], "body": "The dog is often read as a sign of fidelity." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir oda, iki kişi,", "bir köpek, bir ayna."], "body": "Kimin portresi olduğu da, ne için yapıldığı da hâlâ tartışılıyor." },
+    "en": { "lines": ["A room, two people,", "a dog, a mirror."], "body": "Who they are, and why it was painted, are both still argued over." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablonun ne için yapıldığını bilen yok; üç okuma öne çıkıyor.",
+      "items": [
+        { "h": "Bir nikâh belgesi", "p": "Erwin Panofsky 1934’te tabloyu bir evliliğin resmî kaydı diye okudu: aynadaki iki kişi tanık, duvardaki “buradaydı” yazısı ressamın tanıklığı. Bugün herkes bu görüşte değil." },
+        { "h": "Bir anma", "p": "Giovanni di Nicolao Arnolfini’nin ilk eşi Costanza Trenta, duvardaki tarihten önce ölmüştü. Margaret Koster’e göre tablo kısmen bir anma portresi: adamın tarafındaki mum yanıyor, kadınınki sönmüş." },
+        { "h": "Bir zenginlik vitrini", "p": "Portakallar, pirinç avize, kürklü giysiler, küçük bir halı, yatakta kırmızı örtüler. Hepsi pahalıydı. Oda bir yatak odası değil, büyük olasılıkla bir kabul odası. Çift, sahip olduklarını gösteriyor." }
+      ]
+    },
+    "en": {
+      "statement": "No one knows what the painting was for; three readings stand out.",
+      "items": [
+        { "h": "A marriage record", "p": "In 1934 Erwin Panofsky read the picture as the legal record of a marriage: the two figures in the mirror as witnesses, the “was here” on the wall as the painter’s testimony. Not everyone agrees today." },
+        { "h": "A memorial", "p": "Costanza Trenta, the first wife of Giovanni di Nicolao Arnolfini, had died before the date on the wall. Margaret Koster reads the picture as partly a memorial: the candle on his side burns, the one on hers has gone out." },
+        { "h": "Wealth on show", "p": "Oranges, a brass chandelier, fur-lined clothes, a small carpet, red hangings on the bed. All of it was costly. The room is probably a reception room, not a bedroom. The couple are showing what they own." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Mechelen, Madrid, Londra.",
+      "items": [
+        { "y": "1434", "p": "Van Eyck duvara adını ve yılı yazdı. Meşe panel üzerine yağlıboya, 82,2 × 60 cm." },
+        { "y": "1516", "p": "Avusturyalı Margaret’in koleksiyon envanterine girdi. Sonra İspanya kraliyet koleksiyonuna geçti ve Madrid’deki saraylarda kaldı." },
+        { "y": "1842", "p": "National Gallery satın aldı. Tablo büyük olasılıkla Yarımada Savaşı sırasında İspanya’dan çıkmış, İskoç subay James Hay’in eline geçmişti." }
+      ]
+    },
+    "en": {
+      "statement": "Mechelen, Madrid, London.",
+      "items": [
+        { "y": "1434", "p": "Van Eyck wrote his name and the year on the wall. Oil on oak panel, 82.2 × 60 cm." },
+        { "y": "1516", "p": "Listed in the inventory of Margaret of Austria, regent of the Netherlands. It later passed to the Spanish royal collection and hung in the palaces of Madrid." },
+        { "y": "1842", "p": "Bought by the National Gallery. It had probably left Spain during the Peninsular War and come into the hands of a Scottish officer, James Hay." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Londra’daki National Gallery’de.",
+    "en": "The painting hangs today in the National Gallery, London."
+  },
+  "credits": {
+    "tr": "Tarama National Gallery’nin sitesinden, Wikimedia Commons üzerinden; kamu malı. Bilgiler National Gallery’nin sayfası ve kataloğu ile Türkçe ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the National Gallery’s website, via Wikimedia Commons; public domain. Facts from the National Gallery’s page and catalogue and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://tr.wikipedia.org/wiki/Arnolfini'nin_Evlenmesi",
+    "https://smarthistory.org/jan-van-eyck-the-arnolfini-portrait",
+    "https://eb-j.org/browse-artwork-detail/MjQ4MjM=",
+    "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg"
+  ]
+}

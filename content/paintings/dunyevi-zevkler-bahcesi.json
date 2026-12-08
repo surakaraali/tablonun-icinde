@@ -1,0 +1,118 @@
+{
+  "id": "dunyevi-zevkler-bahcesi",
+  "slug": { "tr": "dunyevi-zevkler-bahcesi", "en": "the-garden-of-earthly-delights" },
+  "year": 1490,
+  "date": { "tr": "y. 1490–1510", "en": "c. 1490–1510" },
+  "artist": "Hieronymus Bosch",
+  "title": { "tr": "Dünyevi Zevkler Bahçesi", "en": "The Garden of Earthly Delights" },
+  "titleLines": { "tr": ["Dünyevi", "Zevkler", "Bahçesi"], "en": ["The Garden", "of Earthly", "Delights"] },
+  "museum": { "tr": "Prado Müzesi, Madrid", "en": "Museo del Prado, Madrid" },
+  "palette": { "ground": "#12110e", "paper": "#e9e2cf", "accent": "#c98f80" },
+  "lead": {
+    "tr": "Hieronymus Bosch’un üç panelli tablosu, yedi durakta.",
+    "en": "Hieronymus Bosch’s three-panel painting, in seven stops."
+  },
+  "alt": {
+    "tr": "Hieronymus Bosch, Dünyevi Zevkler Bahçesi, y. 1490–1510. Üç panelli bir tablo: solda Tanrı Havva’yı Adem’e sunuyor; ortada çıplak insanlar dev meyveler, kuşlar ve hayvanlar arasında; sağda gece, yanan şehirler, dev çalgılar ve canavarlarla bir cehennem.",
+    "en": "Hieronymus Bosch, The Garden of Earthly Delights, c. 1490–1510. A painting in three panels: on the left God presents Eve to Adam; in the centre naked people among giant fruit, birds and animals; on the right a night-time Hell of burning cities, huge musical instruments and monsters."
+  },
+  "hero": { "frame": [[0, 0, 1, 1], [0.365, 0, 0.26, 1]] },
+  "stops": [
+    {
+      "id": "adem-ile-havva",
+      "frame": [[0.00, 0.55, 0.24, 0.40], [0.00, 0.50, 0.24, 0.48]],
+      "tr": { "name": "İlk çift", "lines": ["Tanrı, Havva’yı", "bileğinden tutmuş,", "Adem’e sunuyor."], "body": "Tanrı burada genç, İsa’nın yüzüyle çizilmiş." },
+      "en": { "name": "First couple", "lines": ["God holds Eve", "by the wrist and", "presents her to Adam."], "body": "God looks young here, with the face of Christ." }
+    },
+    {
+      "id": "cennet",
+      "frame": [[0.00, 0.14, 0.24, 0.42], [0.00, 0.10, 0.24, 0.50]],
+      "tr": { "name": "Cennet", "lines": ["Bir fil, bir zürafa,", "pembe bir çeşme."], "body": "Fil ve zürafa o çağda Avrupa’da pek görülmezdi. Bosch onları büyük olasılıkla kitaplardaki çizimlerden tanıyordu." },
+      "en": { "name": "Eden", "lines": ["An elephant,", "a giraffe,", "a pink fountain."], "body": "Few Europeans of Bosch’s day had seen an elephant or a giraffe. He most likely knew them from drawings in books." }
+    },
+    {
+      "id": "havuz",
+      "frame": [[0.345, 0.13, 0.30, 0.45], [0.37, 0.12, 0.26, 0.50]],
+      "tr": { "name": "Havuz", "lines": ["Havuzda kadınlar.", "Erkekler hayvan", "sırtında dönüyor."], "body": "Ufuk çizgisi soldaki Cennet panelininkiyle aynı hizada. İki manzara birbirinin devamı." },
+      "en": { "name": "The pool", "lines": ["Women in the pool,", "men riding animals", "around it."], "body": "The horizon lines up exactly with the Eden panel’s. The two landscapes run on into each other." }
+    },
+    {
+      "id": "midye",
+      "frame": [[0.28, 0.55, 0.26, 0.42], [0.29, 0.50, 0.24, 0.48]],
+      "tr": { "name": "Midye", "lines": ["Bir adamın sırtında", "dev bir midye,", "içinde bir çift."], "body": "Midyeler, balıklar, kuşlar insandan büyük. Ölçeğin bozulduğu bu ön plan, tersine dönmüş bir dünya diye okunur." },
+      "en": { "name": "Mussel", "lines": ["A giant mussel", "on a man’s back,", "a couple inside."], "body": "Mussels, fish and birds outgrow the people. Some read this foreground, where scale falls apart, as a world turned upside down." }
+    },
+    {
+      "id": "giyinik-adam",
+      "frame": [[0.525, 0.60, 0.24, 0.385], [0.525, 0.52, 0.24, 0.465]],
+      "tr": { "name": "Giyinik adam", "lines": ["Sağ altta, mağarada", "giyinik bir adam."], "body": "Paneldeki tek giyinik insan. Kimine göre Adem, kimine göre Vaftizci Yahya; kim olduğu bilinmiyor." },
+      "en": { "name": "Clothed man", "lines": ["In a cave at", "bottom right,", "a clothed man."], "body": "The only clothed figure in the panel. Some say Adam, others John the Baptist; no one knows." }
+    },
+    {
+      "id": "kus-basli",
+      "frame": [[0.75, 0.60, 0.24, 0.33], [0.75, 0.52, 0.24, 0.46]],
+      "tr": { "name": "Kuş başlı", "lines": ["Kuş başlı bir yaratık", "insanları yutuyor."], "body": "Başındaki kazan yüzünden “Cehennemin Prensi” diye anılır. Yuttuklarını altından dışarı atıyor." },
+      "en": { "name": "Bird-head", "lines": ["A bird-headed", "monster swallows", "the damned."], "body": "The cauldron on his head gives him his name, the “Prince of Hell”. What he swallows passes out beneath him." }
+    },
+    {
+      "id": "agac-adam",
+      "frame": [[0.75, 0.22, 0.24, 0.36], [0.75, 0.18, 0.24, 0.46]],
+      "tr": { "name": "Ağaç adam", "lines": ["Gövdesi kırık", "bir yumurta kabuğu,", "iki ağaca dayanıyor."], "body": "Yüzün Bosch’un kendi portresi olabileceği öne sürüldü." },
+      "en": { "name": "Tree Man", "lines": ["A torso of broken", "eggshell, set on", "two tree trunks."], "body": "Some have suggested that the face is Bosch’s own." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Soldan sağa:", "cennet, bahçe,", "cehennem."], "body": "Bugünkü adı Bosch’tan değil; çok sonra verildi." },
+    "en": { "lines": ["Left to right:", "Eden, the garden,", "Hell."], "body": "The title is not Bosch’s; it was given much later." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Bosch niyetini yazmadı. Orta panel birbirine zıt biçimlerde okunuyor.",
+      "items": [
+        { "h": "Bir uyarı", "p": "En yaygın okuma soldan sağa bir hikâye: cennette masumiyet, ortada şehvetle bozulması, sağda cezası. Bu okumada orta panel dünya zevklerinin ne kadar geçici olduğunu gösteriyor." },
+        { "h": "Bir ütopya", "p": "Wilhelm Fraenger 1947’de Bosch’un Adamitler adlı sapkın bir tarikata bağlı olduğunu, orta panelin günahsız bir mutluluğu gösterdiğini öne sürdü. Bugün çoğu araştırmacı bu tezi kabul etmiyor." },
+        { "h": "Kovulmasalardı", "p": "Bazıları orta paneli, Adem ile Havva cennetten kovulmasaydı dünyanın nasıl olacağı diye okur. Bahçede ne çocuk ne yaşlı var; Tekvin’e göre çocuklar kovulmadan sonra doğdu." }
+      ]
+    },
+    "en": {
+      "statement": "Bosch left no word of his intent. The centre panel has been read in opposite ways.",
+      "items": [
+        { "h": "A warning", "p": "The most common reading runs left to right: innocence in Eden, its corruption by lust in the centre, its punishment on the right. On this reading the centre panel shows how brief worldly pleasure is." },
+        { "h": "A utopia", "p": "In 1947 Wilhelm Fraenger argued that Bosch belonged to a heretical sect, the Adamites, and that the centre panel shows a joy without sin. Most scholars today do not accept this." },
+        { "h": "Had they stayed", "p": "Some read the centre panel as the world as it would have been had Adam and Eve not been cast out. There are no children and no old people in the garden; in Genesis, children are born only after the expulsion." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Brüksel’den İspanya’ya.",
+      "items": [
+        { "y": "1517", "p": "Antonio de Beatis tabloyu Brüksel’de, Nassau kontlarının sarayında gördü ve anlattı. Tabloya dair bilinen ilk kayıt bu." },
+        { "y": "1568", "p": "Alba Dükü tabloya el koydu ve İspanya’ya götürdü." },
+        { "y": "1593", "p": "II. Felipe tabloyu El Escorial Manastırı’na gönderdi. Teslim kaydında adı “Del Madroño”: kocayemiş tablosu." }
+      ]
+    },
+    "en": {
+      "statement": "From Brussels to Spain.",
+      "items": [
+        { "y": "1517", "p": "Antonio de Beatis saw and described it in the palace of the Counts of Nassau in Brussels: the first known record of the painting." },
+        { "y": "1568", "p": "The Duke of Alba confiscated it and took it to Spain." },
+        { "y": "1593", "p": "Philip II sent it to the monastery of El Escorial. The handover record calls it “Del Madroño”, the strawberry-tree painting." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Madrid’deki Prado Müzesi’nde.",
+    "en": "It hangs today in the Museo del Prado, Madrid."
+  },
+  "credits": {
+    "tr": "Tarama Wikimedia Commons’tan, kamu malı. Bilgiler İngilizce, İspanyolca ve Türkçe Vikipedi’den.",
+    "en": "Scan from Wikimedia Commons, public domain. Facts from the English, Spanish and Turkish Wikipedia."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://es.wikipedia.org/wiki/El_jardín_de_las_delicias",
+    "https://tr.wikipedia.org/wiki/Dünyevi_Zevkler_Bahçesi",
+    "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg"
+  ]
+}

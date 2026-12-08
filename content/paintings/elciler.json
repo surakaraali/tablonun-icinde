@@ -1,0 +1,119 @@
+{
+  "id": "elciler",
+  "slug": { "tr": "elciler", "en": "the-ambassadors" },
+  "year": 1533,
+  "artist": { "tr": "Genç Hans Holbein", "en": "Hans Holbein the Younger" },
+  "title": { "tr": "Elçiler", "en": "The Ambassadors" },
+  "titleLines": { "tr": ["Elçiler"], "en": ["The", "Ambassadors"] },
+  "museum": { "tr": "National Gallery, Londra", "en": "National Gallery, London" },
+  "palette": { "ground": "#161c05", "paper": "#cbc4b2", "accent": "#af7575" },
+  "lead": {
+    "tr": "Genç Hans Holbein’ın 1533 tarihli tablosu, yedi durakta.",
+    "en": "Hans Holbein the Younger’s painting of 1533, in seven stops."
+  },
+  "alt": {
+    "tr": "Genç Hans Holbein, Elçiler, 1533. Yeşil bir perdenin önünde iki adam ayakta duruyor. Aralarında iki raflı bir masa var: üstte gök aletleri, altta bir yerküre, bir lavta ve kitaplar. Yerde, çapraz uzanan çarpık bir kafatası.",
+    "en": "Hans Holbein the Younger, The Ambassadors, 1533. Two men stand before a green curtain. Between them is a two-shelved stand: instruments for the sky above, a globe, a lute and books below. Across the floor lies a stretched, distorted skull."
+  },
+  "hero": { "frame": [[0, 0.05, 1, 0.5], [0.28, 0, 0.45, 1]] },
+  "stops": [
+    {
+      "id": "hac",
+      "frame": [[0.00, 0.00, 0.24, 0.24], [0.00, 0.00, 0.24, 0.28]],
+      "tr": { "name": "Haç", "lines": ["Perdenin kenarında", "yarı gizli bir haç."], "body": "Bazıları onu aşağıdaki kafatasıyla birlikte okur: ölüm ve diriliş." },
+      "en": { "name": "Crucifix", "lines": ["A crucifix,", "half hidden", "by the curtain."], "body": "Some read it together with the skull below: death, and the promise of resurrection." }
+    },
+    {
+      "id": "dinteville",
+      "frame": [[0.12, 0.08, 0.30, 0.34], [0.14, 0.08, 0.26, 0.32]],
+      "tr": { "name": "Dinteville", "lines": ["Kürk yakalı pelerin,", "altın bir zincir."], "body": "Jean de Dinteville. 1533’te Londra’da, VIII. Henry’nin sarayında Fransa’nın elçisiydi." },
+      "en": { "name": "Dinteville", "lines": ["A fur-lined coat,", "a gold chain."], "body": "Jean de Dinteville. In 1533 he was France’s ambassador at the court of Henry VIII in London." }
+    },
+    {
+      "id": "aletler",
+      "frame": [[0.38, 0.15, 0.40, 0.33], [0.40, 0.15, 0.30, 0.33]],
+      "tr": { "name": "Aletler", "lines": ["Göğü ölçen aletler,", "altlarında bir halı."], "body": "Halı Anadolu’dan. Bu tür halılara bugün “Holbein halısı” deniyor." },
+      "en": { "name": "Instruments", "lines": ["Tools for the sky,", "laid on a carpet."], "body": "The carpet is Anatolian. Carpets of this kind are now called “Holbein carpets”." }
+    },
+    {
+      "id": "selve",
+      "frame": [[0.70, 0.08, 0.30, 0.32], [0.73, 0.09, 0.27, 0.32]],
+      "tr": { "name": "Selve", "lines": ["Koyu bir cüppe,", "elinde eldiven."], "body": "Georges de Selve, Lavaur piskoposu. O da Fransa adına elçilik yaptı." },
+      "en": { "name": "Selve", "lines": ["A dark gown,", "gloves in hand."], "body": "Georges de Selve, Bishop of Lavaur. He too served France as an ambassador." }
+    },
+    {
+      "id": "lavta",
+      "frame": [[0.50, 0.53, 0.28, 0.24], [0.52, 0.53, 0.25, 0.27]],
+      "tr": { "name": "Lavta", "lines": ["Bir lavta, bir kitap,", "bir kutu flüt."], "body": "Lavtanın bir teli kopuk, flütlerden biri eksik. İkisi de uyumsuzluğun işareti diye okunur." },
+      "en": { "name": "Lute", "lines": ["A lute, a book,", "a case of flutes."], "body": "One lute string is broken and one flute is missing. Both are read as signs of discord." }
+    },
+    {
+      "id": "yerkure",
+      "frame": [[0.38, 0.54, 0.24, 0.22], [0.39, 0.54, 0.24, 0.26]],
+      "tr": { "name": "Yerküre", "lines": ["Bir yerküre,", "Afrika ve Avrupa."], "body": "Üstünde küçük bir yer adı var: Dinteville’in Fransa’daki şatosu, Polisy." },
+      "en": { "name": "Globe", "lines": ["A terrestrial globe:", "Africa and Europe."], "body": "It marks one small place: Polisy, Dinteville’s château in France." }
+    },
+    {
+      "id": "kafatasi",
+      "frame": [[0.17, 0.56, 0.56, 0.44], [0.34, 0.69, 0.29, 0.31]],
+      "tr": { "name": "Kafatası", "lines": ["Yerde uzamış,", "eğri bir kafatası."], "body": "Tabloya sağ yandan, yüzeyine paralel bakınca şekil düzelir ve kafatası olur." },
+      "en": { "name": "Skull", "lines": ["Across the floor,", "a stretched skull."], "body": "Seen from the right, looking along the surface, the shape corrects itself into a skull." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["İki elçi, bir masa,", "ayaklarında ölüm."], "body": "Tablonun bir kapı ya da merdiven yanına asılmak için yapıldığı düşünülür: geçen kişi kafatasını bir an görür." },
+    "en": { "lines": ["Two envoys, a table,", "death at their feet."], "body": "Some think it was made to hang by a door or a stair, so that a passer-by would catch the skull for a moment." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Masadaki nesneler çoğunlukla üç başlıkta okunuyor.",
+      "items": [
+        { "h": "Gök ve yer", "p": "Bir okumaya göre üst raf göğü gösterir: gök küresi, güneş saatleri, zamanı ölçen aletler. Alt raf yaşayan dünyayı: yerküre, müzik, bir aritmetik kitabı. Yerdeki kafatası da ölümü." },
+        { "h": "Bölünme", "p": "Lavtanın kopuk teli uyumsuzluk diye okunur. Yanındaki kitap Luther’in ilahilerinden; Almanca “Gel, Kutsal Ruh” ve On Emir sayfalarında açık. Bazılarına göre bu, Reform çağında Hristiyanlar arasında uzlaşma çağrısı." },
+        { "h": "Ölümü unutma", "p": "Dinteville’in düsturu “memento mori”ydi: ölümü unutma. Kafatası bu düsturu taşıyor. Sol üstteki yarı gizli haç ise bazılarına göre dirilişin sözü." }
+      ]
+    },
+    "en": {
+      "statement": "The objects are usually read under three headings.",
+      "items": [
+        { "h": "Heaven and earth", "p": "One reading has the upper shelf stand for the heavens: a celestial globe, sundials, tools for measuring time. The lower shelf is the living world: a globe of the earth, music, an arithmetic book. The skull on the floor is death." },
+        { "h": "Discord", "p": "The broken lute string is read as discord. The book beside it is a Lutheran hymnal, open at “Come, Holy Ghost” and the Ten Commandments, in German. Some see it as a plea for harmony among Christians in the age of the Reformation." },
+        { "h": "Remember death", "p": "Dinteville’s motto was “memento mori”: remember you must die. The skull carries it. The half-hidden crucifix at the top left is read by some as the promise of resurrection." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Fransa’dan Londra’ya.",
+      "items": [
+        { "y": "1533", "p": "Holbein, Fransız elçisi Dinteville’i ve dostu Selve’yi resmetti. Tablo büyük olasılıkla Dinteville’le birlikte Fransa’ya, Polisy’ye gitti." },
+        { "y": "1792", "p": "İki buçuk yüzyıl Fransa’da kaldıktan sonra İngiltere’ye geçti." },
+        { "y": "1890", "p": "Radnor kontu tabloyu National Gallery’ye sattı." }
+      ]
+    },
+    "en": {
+      "statement": "From France to London.",
+      "items": [
+        { "y": "1533", "p": "Holbein painted the French ambassador Dinteville and his friend Selve. The picture probably went back to France with Dinteville, to Polisy." },
+        { "y": "1792", "p": "After two and a half centuries in France, it reached England." },
+        { "y": "1890", "p": "The Earl of Radnor sold it to the National Gallery." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Londra’daki National Gallery’de.",
+    "en": "The painting hangs today in the National Gallery, London."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, Wikimedia Commons üzerinden; kamu malı. Bilgiler National Gallery’nin sayfası ve Google Arts & Culture anlatısı ile Türkçe ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the Google Art Project, via Wikimedia Commons; public domain. Facts from the National Gallery’s page and its Google Arts & Culture story, and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+    "https://artsandculture.google.com/story/life-death-and-our-place-in-the-universe-the-ambassadors/LwJyE5U3Vl1xIg",
+    "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)",
+    "https://tr.wikipedia.org/wiki/Elçiler_(tablo)",
+    "https://tr.wikipedia.org/wiki/Holbein_halısı",
+    "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+  ]
+}

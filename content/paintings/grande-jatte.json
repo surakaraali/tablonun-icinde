@@ -1,0 +1,130 @@
+{
+  "id": "grande-jatte",
+  "slug": { "tr": "grande-jatte-adasinda-bir-pazar", "en": "a-sunday-on-la-grande-jatte" },
+  "year": 1884,
+  "date": { "tr": "1884–1886", "en": "1884–1886" },
+  "artist": "Georges Seurat",
+  "title": { "tr": "Grande Jatte Adası’nda Bir Pazar Öğleden Sonrası", "en": "A Sunday on La Grande Jatte" },
+  "titleLines": { "tr": ["Grande Jatte", "Adası’nda Bir Pazar", "Öğleden Sonrası"], "en": ["A Sunday on", "La Grande Jatte"] },
+  "museum": { "tr": "Chicago Sanat Enstitüsü, Chicago", "en": "Art Institute of Chicago, Chicago" },
+  "palette": { "ground": "#222c24", "paper": "#ddd6c4", "accent": "#c8683a" },
+  "lead": {
+    "tr": "Georges Seurat’nın 1884–86 tarihli tablosu, yedi durakta.",
+    "en": "Georges Seurat’s painting of 1884–86, in seven stops."
+  },
+  "alt": {
+    "tr": "Georges Seurat, Grande Jatte Adası’nda Bir Pazar Öğleden Sonrası, 1884–1886. Seine kıyısında bir parkta onlarca kişi ağaçların gölgesinde oturuyor, yürüyor, suya bakıyor. Sağda şemsiyeli bir kadın ve silindir şapkalı bir adam, kadının ayağının dibinde tasmalı bir maymun.",
+    "en": "Georges Seurat, A Sunday on La Grande Jatte, 1884–1886. Dozens of people sit, stroll and look at the water in a park on the Seine, many in the shade of trees. On the right, a woman with a parasol and a man in a top hat, a monkey on a leash at her feet."
+  },
+  "hero": { "frame": [[0, 0.03, 1, 0.94], [0.68, 0, 0.30, 1]] },
+  "stops": [
+    {
+      "id": "cift",
+      "frame": [[0.70, 0.10, 0.26, 0.42], [0.71, 0.10, 0.25, 0.45]],
+      "tr": { "name": "Çift", "lines": ["Şapkalı bir adam,", "şemsiyeli bir kadın.", "İkisi de profilden."], "body": "Tablo yaklaşık 2 × 3 metre. Bu çift neredeyse gerçek boyda." },
+      "en": { "name": "The couple", "lines": ["A man in a top hat,", "a woman, a parasol.", "Both in profile."], "body": "The canvas is about 2 by 3 metres. This couple is close to life size." }
+    },
+    {
+      "id": "maymun",
+      "frame": [[0.60, 0.62, 0.26, 0.36], [0.61, 0.58, 0.24, 0.40]],
+      "tr": { "name": "Maymun", "lines": ["Tasmalı bir maymun,", "önünde koşan", "bir köpek."], "body": "Maymun eski bir şehvet simgesiydi; bazıları kadını bu yüzden bir fahişe olarak okur. Kimine göre ise sadece bir moda." },
+      "en": { "name": "Monkey", "lines": ["A monkey on a leash,", "a small dog", "running ahead."], "body": "The monkey was an old symbol of lust, so some read the woman as a prostitute. Others see only a fashionable pet." }
+    },
+    {
+      "id": "cimen",
+      "frame": [[0.50, 0.36, 0.26, 0.40], [0.52, 0.36, 0.24, 0.42]],
+      "tr": { "name": "Çimen", "lines": ["Güneşli çimende", "iki kadın oturuyor."], "body": "Seurat çimendeki güneşi o yıllarda yeni bir boya olan çinko sarısıyla yaptı. Bu sarı zamanla kahverengiye döndü." },
+      "en": { "name": "Grass", "lines": ["Two women sit", "on the sunlit grass."], "body": "Seurat painted this sunlight with zinc yellow, then a new pigment. It has since darkened to brown." }
+    },
+    {
+      "id": "kiz",
+      "frame": [[0.37, 0.18, 0.24, 0.43], [0.38, 0.18, 0.24, 0.44]],
+      "tr": { "name": "Kız", "lines": ["Beyazlı bir kız,", "bir kadının elinden", "tutmuş yürüyor."], "body": "Seurat tuvale 1885 ekiminde geri döndü. Bu küçük, eşit noktalar o ikinci dönemden." },
+      "en": { "name": "The girl", "lines": ["A girl in white", "walks, holding", "a woman’s hand."], "body": "Seurat went back to the canvas in October 1885. The small, even dots belong to that second campaign." }
+    },
+    {
+      "id": "trompet",
+      "frame": [[0.26, 0.17, 0.24, 0.32], [0.27, 0.16, 0.24, 0.40]],
+      "tr": { "name": "Trompet", "lines": ["Biri trompet çalıyor,", "iki asker dimdik."], "body": "Ada, Paris’in hemen dışında, Seine’in ortasında. 1884’te kırsal bir mesire yeriydi; bugün park ve konutlar var." },
+      "en": { "name": "Trumpet", "lines": ["A trumpet player,", "two soldiers", "at attention."], "body": "The island lies in the Seine just outside Paris. In 1884 it was a rural retreat; today it holds a park and housing." }
+    },
+    {
+      "id": "olta",
+      "frame": [[0.01, 0.13, 0.28, 0.48], [0.02, 0.14, 0.25, 0.48]],
+      "tr": { "name": "Olta", "lines": ["Şık giyimli bir kadın", "suya olta uzatıyor."], "body": "Seurat 1884’te aynı nehir kesitini karşı kıyıdan boyamıştı: Asnières’de Yıkananlar, bugün Londra’da." },
+      "en": { "name": "Fishing", "lines": ["A well-dressed woman", "holds a fishing rod", "over the water."], "body": "In 1884 Seurat painted this stretch of river from the opposite bank: Bathers at Asnières, now in London." }
+    },
+    {
+      "id": "pipo",
+      "frame": [[0.04, 0.50, 0.36, 0.46], [0.12, 0.50, 0.28, 0.46]],
+      "tr": { "name": "Pipo", "lines": ["Biri uzanmış,", "pipo tüttürüyor.", "Öteki bastonlu."], "body": "Seurat büyük tuvalden önce birçok çizim ve yağlı boya eskiz yaptı, figürleri tek tek denedi." },
+      "en": { "name": "Pipe", "lines": ["One man sprawls", "with a pipe,", "one sits with a cane."], "body": "Before the big canvas Seurat made many drawings and oil sketches, trying out the figures one by one." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Kalabalık bir pazar.", "Neredeyse kimse", "kimseye bakmıyor."], "body": "Seurat 1888–89’da tuvali genişletip çevresine noktalı bir kenar boyadı. Yeni bir çerçeve yapamadan, 31 yaşında öldü." },
+    "en": { "lines": ["A crowded Sunday.", "Almost no one looks", "at anyone else."], "body": "In 1888–89 Seurat widened the canvas and painted a dotted border around it. He died at 31, before he could make a new frame." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo üç yoldan okunuyor.",
+      "items": [
+        { "h": "Bir friz", "p": "Seurat, eleştirmen Gustave Kahn’a modelinin Parthenon frizindeki Panathenaia alayı olduğunu söyledi. Antik Atinalıları değil, kendi çağının insanlarını öyle, özleriyle sıralamak istiyordu." },
+        { "h": "Bir hiciv", "p": "Kaskatı, profilden duran figürler bazılarına göre burjuva gösterişiyle alay ediyor. 1950’lerde filozof Ernst Bloch bu durağanlığı dönemin Fransız toplumu üzerine bir yorum olarak okudu." },
+        { "h": "Bir bilim", "p": "Seurat renkleri paletinde karıştırmadı. Saf renkleri küçük noktalar halinde yan yana koydu, karışımı göze bıraktı. Chevreul ve Rood’un renk kuramlarından yola çıktı. Bu tekniğe bugün noktacılık deniyor." }
+      ]
+    },
+    "en": {
+      "statement": "The painting is read in three ways.",
+      "items": [
+        { "h": "A frieze", "p": "Seurat told the critic Gustave Kahn that his model was the Panathenaic procession on the Parthenon frieze. He wanted not ancient Athenians but the people of his own day to file past in the same way, in their essential form." },
+        { "h": "A satire", "p": "To some, the stiff figures in profile mock bourgeois pretension. In the 1950s the philosopher Ernst Bloch read their stillness as a comment on French society of the time." },
+        { "h": "A science", "p": "Seurat did not mix colours on his palette. He set pure colours side by side in small dots and left the mixing to the eye, drawing on the colour theories of Chevreul and Rood. The technique is now called pointillism." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Paris’ten Chicago’ya.",
+      "items": [
+        { "y": "1886", "p": "Mayıs’ta sekizinci ve son Empresyonist sergide gösterildi. Bazı eleştirmenler alay etti, genç yazarlar savundu." },
+        { "y": "1924", "p": "Chicagolu koleksiyoncular Frederic Clay ve Helen Birch Bartlett satın aldı. 1926’da Chicago Sanat Enstitüsü’ne bağışlandı." },
+        { "y": "1958", "p": "İlk ve tek kez ödünç verildi, New York’taki MoMA’ya. 15 Nisan’da orada yangın çıktı; tablo taşınarak kurtarıldı, zarar görmedi." }
+      ]
+    },
+    "en": {
+      "statement": "From Paris to Chicago.",
+      "items": [
+        { "y": "1886", "p": "Shown in May at the eighth and last Impressionist exhibition. Some critics mocked it; young writers defended it." },
+        { "y": "1924", "p": "Bought by the Chicago collectors Frederic Clay and Helen Birch Bartlett. It was given to the Art Institute of Chicago in 1926." },
+        { "y": "1958", "p": "Lent for the first and only time, to MoMA in New York. When fire broke out there on 15 April, it was carried out unharmed." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Chicago Sanat Enstitüsü’nde; 1958’den beri şehirden çıkmadı.",
+    "en": "The painting hangs today in the Art Institute of Chicago and has not left the city since 1958."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, kamu malı. Bilgiler Chicago Sanat Enstitüsü, Londra Ulusal Galeri, Fitzwilliam Müzesi ve Türkçe, İngilizce, Fransızca Vikipedi’den.",
+    "en": "The scan is from the Google Art Project, public domain. Facts from the Art Institute of Chicago, the National Gallery London, the Fitzwilliam Museum and the Turkish, English and French Wikipedia."
+  },
+  "sources": [
+    "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
+    "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884",
+    "https://api.artic.edu/api/v1/artworks/27992",
+    "https://www.artic.edu/articles/969",
+    "https://www.artic.edu/articles/807",
+    "https://www.artic.edu/articles/826",
+    "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+    "https://tr.wikipedia.org/wiki/Grande_Jatte_Adası'nda_Bir_Pazar_Öğleden_Sonrası",
+    "https://fr.wikipedia.org/wiki/Un_dimanche_après-midi_à_l'île_de_la_Grande_Jatte",
+    "https://www.nationalgallery.org.uk/paintings/georges-seurat-bathers-at-asnieres",
+    "https://www.nationalgallery.org.uk/paintings/georges-seurat-study-for-la-grande-jatte-1",
+    "https://french-impressionists.fitzmuseum.cam.ac.uk/artists/seurat/la-grande-jatte",
+    "https://colourlex.com/project/seurat-la-grande-jatte/",
+    "https://content.time.com/time/subscriber/article/0,33009,868439-1,00.html",
+    "https://www.britannica.com/topic/A-Sunday-on-La-Grande-Jatte-1884",
+    "https://news.artnet.com/art-world/three-things-seurats-a-sunday-on-la-grande-jatte-2127114"
+  ]
+}

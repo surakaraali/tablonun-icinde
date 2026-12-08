@@ -1,0 +1,91 @@
+{
+  "url": "https://tablo.surakaraali.dev",
+  "tr": {
+    "name": "Tablonun İçinde",
+    "nameLines": ["Tablonun", "İçinde"],
+    "description": "Kamu malı on bir tablonun içinde, kaydırarak yapılan turlar. Her tablo yedi durakta, Türkçe ve İngilizce.",
+    "nav": { "label": "Site", "paintings": "Tablolar", "suggest": "Öner", "contact": "İletişim", "menu": "Menü", "close": "Kapat", "switch": "English" },
+    "skipHome": "Tablolara geç",
+    "skipTour": "Turu atla",
+    "home": {
+      "title": "Tablonun İçinde — on bir tablo, yedi durak",
+      "lead": "On bir tablo, her birinde yedi durak. Kaydırdıkça kamera tablonun içine girer, gözden kaçan detayları tek tek gösterir.",
+      "wall": "Tablolar, eskiden yeniye"
+    },
+    "tour": {
+      "hint": "Kaydırdıkça tablonun içine girersiniz.",
+      "label": "Tablonun içinde yedi durak",
+      "next": "Sıradaki tablo"
+    },
+    "suggest": {
+      "h": "Sıradaki tabloyu siz seçin.",
+      "why": "Hangi tablonun içine girmek istersiniz? Ressamı en az 70 yıl önce ölmüş, yani kamu malı olan tablolar önce gelir.",
+      "fields": { "title": "Tablo", "artist": "Ressam (isteğe bağlı)", "reason": "Neden bu tablo? (isteğe bağlı)" },
+      "send": "Öneriyi gönder",
+      "done": "Öneriniz alındı. Teşekkürler."
+    },
+    "contact": {
+      "h": "Bir yanlış mı gördünüz, bir sorunuz mu var?",
+      "why": "Düzeltme, soru ya da iş birliği için yazın. Genellikle birkaç gün içinde dönüş yapılır.",
+      "fields": { "name": "Adınız", "email": "E-posta adresiniz", "message": "Mesajınız" },
+      "send": "Mesajı gönder",
+      "done": "Mesajınız gönderildi. Teşekkürler.",
+      "note": "Adınız ve e-posta adresiniz yalnızca size dönüş yapmak için saklanır, başka bir amaçla kullanılmaz."
+    },
+    "errors": {
+      "missing": "Lütfen zorunlu alanları doldurun.",
+      "email": "E-posta adresini kontrol edin.",
+      "rate": "Kısa sürede çok fazla gönderim yapıldı. Biraz sonra tekrar deneyin.",
+      "network": "Gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin."
+    },
+    "foot": {
+      "about": "Kamu malı tabloların içinde, kaydırarak yapılan turlar.",
+      "fine": "Görseller Wikimedia Commons’tan, kamu malı. Her tablonun kaynakları kendi sayfasının sonunda. Tasarım ve kod: Şura Karaali."
+    },
+    "notFound": { "title": "Sayfa bulunamadı", "h": "Bu duvarda böyle bir tablo yok.", "back": "Tablolara dön" }
+  },
+  "en": {
+    "name": "Inside the Painting",
+    "nameLines": ["Inside the", "Painting"],
+    "description": "Scroll-driven tours inside eleven public-domain paintings. Seven stops in each, in English and Turkish.",
+    "nav": { "label": "Site", "paintings": "Paintings", "suggest": "Suggest", "contact": "Contact", "menu": "Menu", "close": "Close", "switch": "Türkçe" },
+    "skipHome": "Skip to the paintings",
+    "skipTour": "Skip the tour",
+    "home": {
+      "title": "Inside the Painting — eleven paintings, seven stops",
+      "lead": "Eleven paintings, seven stops in each. As you scroll, the camera moves into the painting and shows the details one by one.",
+      "wall": "The paintings, oldest first"
+    },
+    "tour": {
+      "hint": "Scroll to move into the painting.",
+      "label": "Seven stops inside the painting",
+      "next": "Next painting"
+    },
+    "suggest": {
+      "h": "Choose the next painting.",
+      "why": "Which painting would you like to step into? Paintings in the public domain, by artists who died at least 70 years ago, come first.",
+      "fields": { "title": "Painting", "artist": "Artist (optional)", "reason": "Why this one? (optional)" },
+      "send": "Send suggestion",
+      "done": "Thank you, your suggestion has arrived."
+    },
+    "contact": {
+      "h": "Spotted a mistake, or have a question?",
+      "why": "Write for corrections, questions or collaboration. Replies usually come within a few days.",
+      "fields": { "name": "Your name", "email": "Your email", "message": "Your message" },
+      "send": "Send message",
+      "done": "Thank you, your message has been sent.",
+      "note": "Your name and email are kept only to reply to you and are not used for anything else."
+    },
+    "errors": {
+      "missing": "Please fill in the required fields.",
+      "email": "Please check the email address.",
+      "rate": "Too many messages in a short time. Please try again a little later.",
+      "network": "Could not send. Check your connection and try again."
+    },
+    "foot": {
+      "about": "Scroll-driven tours inside public-domain paintings.",
+      "fine": "Images from Wikimedia Commons, public domain. Each painting’s sources are at the end of its page. Design and code: Şura Karaali."
+    },
+    "notFound": { "title": "Page not found", "h": "There is no such painting on this wall.", "back": "Back to the paintings" }
+  }
+}

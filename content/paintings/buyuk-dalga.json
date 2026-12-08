@@ -1,0 +1,124 @@
+{
+  "id": "buyuk-dalga",
+  "slug": { "tr": "buyuk-dalga", "en": "the-great-wave" },
+  "year": 1830,
+  "date": { "tr": "y. 1830–1832", "en": "c. 1830–1832" },
+  "artist": "Katsushika Hokusai",
+  "title": { "tr": "Kanagawa Açıklarında Büyük Dalga", "en": "The Great Wave off Kanagawa" },
+  "titleLines": { "tr": ["Kanagawa", "Açıklarında", "Büyük Dalga"], "en": ["The Great Wave", "off Kanagawa"] },
+  "museum": { "tr": "Metropolitan Sanat Müzesi, New York", "en": "The Metropolitan Museum of Art, New York" },
+  "palette": { "ground": "#162a45", "paper": "#f2debd", "accent": "#e5b293" },
+  "lead": {
+    "tr": "Hokusai’nin renkli tahta baskısı, yedi durakta.",
+    "en": "Hokusai’s colour woodblock print, in seven stops."
+  },
+  "alt": {
+    "tr": "Katsushika Hokusai, Kanagawa Açıklarında Büyük Dalga, renkli tahta baskı, y. 1830–1832. Soldan yükselen dev bir dalga, köpüklü tepesiyle üç kayığın üstüne kıvrılıyor. Arkada, dalganın altında küçük, karlı Fuji Dağı.",
+    "en": "Katsushika Hokusai, The Great Wave off Kanagawa, colour woodblock print, c. 1830–1832. A huge wave rises from the left and curls its foaming crest over three boats. Behind, beneath the wave, a small snow-capped Mount Fuji."
+  },
+  "hero": { "frame": [[0, 0.05, 1, 0.9], [0.29, 0, 0.30, 1]] },
+  "stops": [
+    {
+      "id": "baslik",
+      "frame": [[0.0, 0.02, 0.26, 0.38], [0.0, 0.03, 0.24, 0.42]],
+      "tr": { "name": "Başlık", "lines": ["Sol üstte başlık,", "yanında imza."], "body": "“Fuji’nin Otuz Altı Görünümü / Kanagawa açıkları, dalganın altı.” İmza: “Eski adı Hokusai olan Iitsu’nun fırçasından.”" },
+      "en": { "name": "Title", "lines": ["The title, top left;", "the signature beside."], "body": "“Thirty-six Views of Fuji / Off Kanagawa, under the wave.” Signed: “From the brush of Iitsu, formerly Hokusai.”" }
+    },
+    {
+      "id": "tepe",
+      "frame": [[0.27, 0.07, 0.36, 0.44], [0.31, 0.07, 0.30, 0.52]],
+      "tr": { "name": "Tepe", "lines": ["Dalganın tepesi", "köpükten parmaklara", "ayrılıyor."], "body": "Bazıları bu köpük uçlarını pençe diye okur: kayıklara uzanan canavar gibi bir dalga." },
+      "en": { "name": "Crest", "lines": ["The crest breaks up", "into fingers", "of foam."], "body": "Some read the foam tips as claws: a monster of a wave reaching for the boats." }
+    },
+    {
+      "id": "mavi",
+      "frame": [[0.14, 0.24, 0.32, 0.46], [0.18, 0.24, 0.27, 0.50]],
+      "tr": { "name": "Mavi", "lines": ["Dalganın içi", "koyu mavi,", "beyaz beneklerle."], "body": "Bu mavi, yeni ucuzlamış ithal bir boyaydı: Prusya mavisi. Eski bitkisel maviler gibi solmuyordu." },
+      "en": { "name": "Blue", "lines": ["Inside the wave,", "deep blue flecked", "with white."], "body": "A newly affordable imported pigment: Prussian blue. Unlike the older plant blues, it did not fade." }
+    },
+    {
+      "id": "kayik",
+      "frame": [[0.0, 0.42, 0.30, 0.42], [0.02, 0.42, 0.26, 0.46]],
+      "tr": { "name": "Kayık", "lines": ["Dalganın altında", "bir kayık."], "body": "Oshiokuri-bune denen hızlı kayıklardan biri. Taze balığı Edo’nun pazarlarına taşırlardı." },
+      "en": { "name": "Boat", "lines": ["Under the wave,", "a boat."], "body": "An oshiokuri-bune, one of the fast boats that carried fresh fish to the markets of Edo." }
+    },
+    {
+      "id": "kurekciler",
+      "frame": [[0.52, 0.62, 0.32, 0.378], [0.58, 0.56, 0.25, 0.438]],
+      "tr": { "name": "Kürekçiler", "lines": ["Kürekçiler", "kayığa kapanmış."], "body": "Dalga çoğu zaman tsunami sanılır. Japonca başlık ise açık denizde, Kanagawa açıklarında bir dalgadan söz ediyor." },
+      "en": { "name": "Rowers", "lines": ["The rowers", "crouch low", "in the boat."], "body": "The wave is often called a tsunami. The Japanese title speaks of a wave out at sea, off Kanagawa." }
+    },
+    {
+      "id": "fuji",
+      "frame": [[0.48, 0.50, 0.28, 0.40], [0.50, 0.48, 0.25, 0.46]],
+      "tr": { "name": "Fuji", "lines": ["Dalganın çukurunda", "küçük bir üçgen:", "Fuji Dağı."], "body": "Serinin her baskısında Fuji var. Otuz altı görünüme sonradan on baskı daha eklendi." },
+      "en": { "name": "Fuji", "lines": ["In the wave’s hollow,", "a small triangle:", "Mount Fuji."], "body": "Fuji appears in every print of the series. Ten more prints were later added to the thirty-six views." }
+    },
+    {
+      "id": "ucuncu-kayik",
+      "frame": [[0.66, 0.42, 0.32, 0.42], [0.70, 0.40, 0.26, 0.46]],
+      "tr": { "name": "Üçüncü kayık", "lines": ["Üçüncü kayık", "öbür dalganın", "sırtında."] , "body": "Kanagawa bugün Yokohama’nın bir semti. Kayıklar onun açıklarında." },
+      "en": { "name": "Third boat", "lines": ["A third boat", "on the back of", "the next wave."], "body": "Kanagawa is now a district of Yokohama. The boats are off its coast." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Dalga kırılmak üzere.", "Fuji kıpırdamıyor."], "body": "Hokusai bu baskıyı yaptığında yetmiş yaşlarındaydı." },
+    "en": { "lines": ["The wave", "is about to break.", "Fuji does not move."], "body": "Hokusai was about seventy when he made this print." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Bir baskı bu, ve birkaç türlü okunuyor.",
+      "items": [
+        { "h": "Bir baskı", "p": "Bu bir tablo değil, tahta baskı. Hokusai tasarladı; her renk ayrı oyulmuş bir tahta kalıptan kâğıda basıldı. Yayıncı Nishimuraya Yohachi binlerce kopya bastırıp sattı." },
+        { "h": "Sağdan sola", "p": "Japonca yazı sağdan sola okunur. Bazılarına göre baskı da öyle okunmalı: göz sağdaki kayıktan dalgaya doğru gider. Başka bir okumada dalga bu yöne karşı, soldan sağa, izleyicinin üstüne kıvrılıyor." },
+        { "h": "Dalga ve dağ", "p": "Fuji, Japonya’nın en yüksek dağı ve serinin asıl konusu. Burada dalganın çukurunda küçük bir üçgen. Bu, dalganın gücünün dağı bile küçülttüğü bir ölçek oyunu diye okunur." }
+      ]
+    },
+    "en": {
+      "statement": "It is a print, and it is read in more than one way.",
+      "items": [
+        { "h": "A print", "p": "This is not a painting but a woodblock print. Hokusai designed it; each colour was printed onto paper from its own carved block. The publisher, Nishimuraya Yohachi, had thousands of copies printed and sold them." },
+        { "h": "Right to left", "p": "Japanese script is read from right to left. Some say the print should be read that way too, so the eye travels from the boat on the right to the wave. On another reading, the wave runs against that direction, curling from left to right towards the viewer." },
+        { "h": "Wave and mountain", "p": "Fuji is Japan’s highest mountain and the true subject of the series. Here it is a small triangle in the hollow of the wave. This is read as a play of scale, in which the wave’s force dwarfs even the mountain." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Edo’dan New York’a.",
+      "items": [
+        { "y": "1760", "p": "Hokusai Edo’da doğdu. Hayatı boyunca en az otuz ad kullandı; imzadaki Iitsu bunlardan biri." },
+        { "y": "1830", "p": "Fuji’nin Otuz Altı Görünümü serisine başladı. Büyük Dalga bu serinin bir baskısı." },
+        { "y": "1929", "p": "Bu kopya, Bayan H. O. Havemeyer’in vasiyetiyle Metropolitan Sanat Müzesi’ne geçti." }
+      ]
+    },
+    "en": {
+      "statement": "From Edo to New York.",
+      "items": [
+        { "y": "1760", "p": "Hokusai was born in Edo. He used at least thirty names in his life; Iitsu, in the signature, is one of them." },
+        { "y": "1830", "p": "He began the series Thirty-six Views of Mount Fuji. The Great Wave is one of its prints." },
+        { "y": "1929", "p": "This impression came to the Metropolitan Museum of Art as a bequest of Mrs. H. O. Havemeyer." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Bu kopya New York’taki Metropolitan Sanat Müzesi’nde; ışıkta solduğu için sürekli sergilenmiyor.",
+    "en": "This impression is at the Metropolitan Museum of Art in New York; because light fades it, it is not always on view."
+  },
+  "credits": {
+    "tr": "Tarama Metropolitan Sanat Müzesi’nden (JP1847), Wikimedia Commons aracılığıyla; kamu malı. Bilgiler Met, British Museum, Art Institute of Chicago, NGV ve Türkçe ile İngilizce Vikipedi’den.",
+    "en": "The scan is from the Metropolitan Museum of Art (JP1847), via Wikimedia Commons; public domain. Facts from the Met, the British Museum, the Art Institute of Chicago, the NGV and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Kanagawa_Oki_Nami_Ura",
+    "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+    "https://tr.wikipedia.org/wiki/Hokusai",
+    "https://en.wikipedia.org/wiki/Hokusai",
+    "https://www.metmuseum.org/art/collection/search/45434",
+    "https://www.metmuseum.org/articles/great-wave",
+    "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "https://artsandculture.google.com/asset/hokusai-s-the-great-wave/lwFOIObpzzqtrA",
+    "https://www.artic.edu/artworks/24645",
+    "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/"
+  ]
+}

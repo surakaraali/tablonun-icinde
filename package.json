@@ -1,0 +1,17 @@
+{
+  "name": "tablonun-icinde",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "cut": "python3 -I scripts/cut.py",
+    "dev": "npm run build && wrangler d1 migrations apply tablonun-icinde-db --local && wrangler dev --port 8790",
+    "db:migrate:remote": "wrangler d1 migrations apply tablonun-icinde-db --remote",
+    "deploy": "npm run build && wrangler deploy",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.157.0"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "kaplumbaga-terbiyecisi",
+  "slug": { "tr": "kaplumbaga-terbiyecisi", "en": "the-tortoise-trainer" },
+  "year": 1906,
+  "artist": "Osman Hamdi Bey",
+  "title": { "tr": "Kaplumbağa Terbiyecisi", "en": "The Tortoise Trainer" },
+  "titleLines": { "tr": ["Kaplumbağa", "Terbiyecisi"], "en": ["The Tortoise", "Trainer"] },
+  "museum": { "tr": "Pera Müzesi, İstanbul", "en": "Pera Museum, Istanbul" },
+  "palette": { "ground": "#0e1824", "paper": "#e8e2d4", "accent": "#b9412c" },
+  "lead": {
+    "tr": "Osman Hamdi Bey’in 1906 tarihli tablosu, yedi durakta.",
+    "en": "Osman Hamdi Bey’s painting of 1906, in seven stops."
+  },
+  "alt": {
+    "tr": "Osman Hamdi Bey, Kaplumbağa Terbiyecisi, 1906. Kırmızı cübbeli yaşlı bir adam, çinili bir odada, ayaklarının dibinde yaprak yiyen beş kaplumbağaya bakıyor.",
+    "en": "Osman Hamdi Bey, The Tortoise Trainer, 1906. An old man in a red robe stands in a tiled room, looking down at five tortoises eating leaves at his feet."
+  },
+  "hero": { "frame": [[0, 0.15, 1, 0.5], [0, 0, 1, 1]] },
+  "stops": [
+    {
+      "id": "yazi",
+      "frame": [[0.15, 0.00, 0.62, 0.19], [0.17, 0.02, 0.60, 0.17]],
+      "tr": { "name": "Yazı", "lines": ["Kemerin üstünde", "bir dilek yazılı."], "body": "“Kalplerin şifası sevgiliye kavuşmaktır.” Oda, Bursa’daki Yeşil Cami’nin üst katı." },
+      "en": { "name": "Inscription", "lines": ["Above the arch,", "a wish is written."], "body": "“The cure of hearts is meeting the beloved.” The room is the upper floor of the Green Mosque in Bursa." }
+    },
+    {
+      "id": "duvar",
+      "frame": [[0.70, 0.00, 0.30, 0.30], [0.72, 0.02, 0.28, 0.24]],
+      "tr": { "name": "Duvar", "lines": ["Sıva dökülmüş,", "altından tuğla", "görünüyor."], "body": "Çiniler yer yer düşmüş. Eşyasız, bakımsız bir oda." },
+      "en": { "name": "Wall", "lines": ["The plaster", "has fallen;", "brick shows through."], "body": "Tiles have dropped away in places. A bare, neglected room." }
+    },
+    {
+      "id": "adam",
+      "frame": [[0.37, 0.225, 0.26, 0.20], [0.36, 0.23, 0.28, 0.18]],
+      "tr": { "name": "Adam", "lines": ["Başında sarık,", "üstünde kırmızı cübbe."], "body": "Festen ve Batı tarzı giyimden önceki bir çağın kıyafeti. Yüzün, ressamın kendi yüzü olduğu düşünülüyor." },
+      "en": { "name": "The man", "lines": ["A turban on his head,", "a red robe."], "body": "Dress from an age before the fez and Western clothes. The face is thought to be the painter’s own." }
+    },
+    {
+      "id": "nakkare",
+      "frame": [[0.46, 0.37, 0.36, 0.16], [0.55, 0.38, 0.28, 0.13]],
+      "tr": { "name": "Nakkare", "lines": ["Sırtında bir davul,", "boynunda mızrabı."], "body": "Bazılarına göre sırttaki bir nakkare değil, dervişlerin taşıdığı hindistan cevizinden bir keşkül." },
+      "en": { "name": "Drum", "lines": ["A drum on his back,", "its stick at his neck."], "body": "Some say it is not a nakkare drum at all but a keşkül, the coconut-shell bowl dervishes carried." }
+    },
+    {
+      "id": "ney",
+      "frame": [[0.62, 0.48, 0.38, 0.22], [0.63, 0.48, 0.37, 0.22]],
+      "tr": { "name": "Ney", "lines": ["Elinde bir ney.", "Üflemiyor."], "body": "Ellerini arkasında kavuşturmuş, bekliyor." },
+      "en": { "name": "Ney", "lines": ["A reed flute", "in his hands.", "He is not playing."], "body": "His hands are clasped behind his back. He waits." }
+    },
+    {
+      "id": "kaplumbagalar",
+      "frame": [[0.06, 0.79, 0.46, 0.21], [0.06, 0.79, 0.40, 0.21]],
+      "tr": { "name": "Kaplumbağalar", "lines": ["Beş kaplumbağa.", "Hiçbiri ona bakmıyor."], "body": "Üçü burada, ikisi sağda. Yerdeki yaprakları yiyorlar." },
+      "en": { "name": "Tortoises", "lines": ["Five tortoises.", "None looks at him."], "body": "Three here, two on the right. They are eating the leaves on the floor." }
+    },
+    {
+      "id": "pencere",
+      "frame": [[0.12, 0.52, 0.32, 0.28], [0.12, 0.53, 0.30, 0.26]],
+      "tr": { "name": "Pencere", "lines": ["Odadaki tek ışık", "alçak bir pencereden."], "body": "Tablonun tek ışık kaynağı, adamın önündeki bu pencere." },
+      "en": { "name": "Window", "lines": ["The room’s one light:", "a low window."], "body": "The only light source in the painting is this window in front of him." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir adam bekliyor,", "kaplumbağalar yiyor."], "body": "Osman Hamdi Bey bu sahneyi neden çizdiğini hiç açıklamadı." },
+    "en": { "lines": ["A man waits,", "the tortoises eat."], "body": "Osman Hamdi Bey never explained why he painted this scene." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Ressam niyetini yazmadı. Tablo yüz yıldır üç türlü okunuyor.",
+      "items": [
+        { "h": "Bir hiciv", "p": "Sanayi-i Nefise’yi ve Asar-ı Atika Müzesi’ni kuran Osman Hamdi, kendini terbiyeci, söz dinlemeyen astlarını kaplumbağa olarak çizmiş olabilir. Daha geniş okumada konu, imparatorluğun yavaş ve sonuçsuz reformları." },
+        { "h": "Bir sabır", "p": "Kaplumbağa terbiye etmek sabır ister. Terbiyeci bunu ney ve nakkareyle, yani müzikle başarmayı umuyor. Osman Hamdi’nin okul ve müze kurarak sanatla yol açma çabası gibi." },
+        { "h": "Bir vazgeçiş", "p": "Ney üflenmiyor, arkada tutuluyor. Bu okumaya göre terbiyeci artık denemiyor. Derviş sabrının da bir sonu var." }
+      ]
+    },
+    "en": {
+      "statement": "The painter left no word of his intent. For a century it has been read three ways.",
+      "items": [
+        { "h": "A satire", "p": "Osman Hamdi, who founded the School of Fine Arts and the Imperial Museum, may have painted himself as the trainer and his unheeding staff as the tortoises. Read more widely, the subject is the empire’s slow, fruitless reforms." },
+        { "h": "Patience", "p": "Training tortoises takes patience. The trainer hopes to manage it with the ney and the drum, that is, with music. Much like Osman Hamdi’s own effort to open a way through art by founding a school and a museum." },
+        { "h": "Giving up", "p": "The ney is not being played; it is held behind his back. On this reading the trainer has stopped trying. Even a dervish’s patience has an end." }
+      ]
+    }
+  },
+  "figures": [
+    {
+      "kind": "source",
+      "images": [{ "src": "gravur-1869.webp", "w": 930, "h": 1200,
+        "alt": { "tr": "Charmeur de tortues gravürü: yaşlı bir adam küçük bir davulla kaplumbağaları bir masaya çıkarmaya çalışıyor.", "en": "The engraving Charmeur de tortues: an old man tries to coax tortoises onto a table with a small drum." } }],
+      "tr": { "h": "Belki her şey bir dergiyle başladı.", "ps": [
+        "1869’da Fransız gezi dergisi Le Tour du Monde, L. Crépon’un bir Japon gravüründen çizdiği “Charmeur de tortues”u yayımladı: küçük bir davulla kaplumbağaları bir masaya çıkarmaya çalışan yaşlı bir adam.",
+        "Aynı yıl Bağdat’ta bulunan Osman Hamdi, 13 Temmuz’da babasına “bana yollamış olduğunuz Tour du Monde’u okudum” diye yazıyordu. Bu bağlantı ilk kez 2009’da öne sürüldü."
+      ] },
+      "en": { "h": "Perhaps it all began with a magazine.", "ps": [
+        "In 1869 the French travel magazine Le Tour du Monde published “Charmeur de tortues”, drawn by L. Crépon after a Japanese print: an old man trying to coax tortoises onto a table with a small drum.",
+        "That year Osman Hamdi was in Baghdad. On 13 July he wrote to his father that he had read the Tour du Monde his father had sent. The link was first proposed in 2009."
+      ] }
+    },
+    {
+      "kind": "versions",
+      "images": [
+        { "src": "base.webp", "caption": "1906", "alt": { "tr": "Kaplumbağa Terbiyecisi, 1906 versiyonu.", "en": "The Tortoise Trainer, the 1906 version." } },
+        { "src": "tablo-1907.webp", "w": 681, "h": 1200, "caption": "1907", "alt": { "tr": "Kaplumbağa Terbiyecisi, 1907 versiyonu: altı kaplumbağa ve duvarda çerçeveli bir hat.", "en": "The Tortoise Trainer, the 1907 version: six tortoises and a framed calligraphy on the wall." } }
+      ],
+      "tr": { "h": "Bir yıl sonra, altı kaplumbağa.", "ps": [
+        "Osman Hamdi tabloyu 1907’de yeniden çizdi. Kompozisyon neredeyse aynı. Farklar küçük: kaplumbağalar altı tane, terbiyecinin sağındaki duvarda çerçeveli bir hat, pencerenin kenarında bir testi var."
+      ] },
+      "en": { "h": "A year later, six tortoises.", "ps": [
+        "Osman Hamdi painted the picture again in 1907. The composition is almost the same. The differences are small: six tortoises, a framed calligraphy on the wall to the trainer’s right, a jug at the edge of the window."
+      ] }
+    }
+  ],
+  "extras": [
+    { "src": "extra/gravur.jpg", "out": "gravur-1869.webp", "long": 1200 },
+    { "src": "extra/1907.jpg", "out": "tablo-1907.webp", "long": 1200 }
+  ],
+  "timeline": {
+    "tr": {
+      "statement": "Paris’ten Pera’ya.",
+      "items": [
+        { "y": "1906", "p": "Paris’te Grand Palais’deki Salon’da “L’homme aux tortues” adıyla sergilendi." },
+        { "y": "2004", "p": "Aralık’taki açık artırmada Pera Müzesi aldı: 5 trilyon lira, yaklaşık 3,5 milyon dolar. O güne kadar bir Türk resmine ödenen en yüksek fiyattı." },
+        { "y": "2024", "p": "1907 versiyonu Türkiye İş Bankası koleksiyonuna girdi ve İstiklal Caddesi’ndeki Resim Heykel Müzesi’nde sergilenmeye başladı." }
+      ]
+    },
+    "en": {
+      "statement": "From Paris to Pera.",
+      "items": [
+        { "y": "1906", "p": "Shown at the Salon in the Grand Palais, Paris, as “L’homme aux tortues”." },
+        { "y": "2004", "p": "Bought by the Pera Museum at a December auction for 5 trillion lira, about 3.5 million dollars: the highest price paid for a Turkish painting up to then." },
+        { "y": "2024", "p": "The 1907 version entered the Türkiye İş Bankası collection and went on show at its Painting and Sculpture Museum on İstiklal Avenue." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "1906 versiyonu bugün Pera Müzesi’nde, Beyoğlu’nda.",
+    "en": "The 1906 version hangs today in the Pera Museum, in Beyoğlu."
+  },
+  "credits": {
+    "tr": "1906 taraması Google Art Project’ten, kamu malı. Bilgiler Türkçe ve İngilizce Vikipedi’den.",
+    "en": "The 1906 scan is from the Google Art Project, public domain. Facts from the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Kaplumbağa_Terbiyecisi",
+    "https://en.wikipedia.org/wiki/The_Tortoise_Trainer",
+    "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
+  ]
+}

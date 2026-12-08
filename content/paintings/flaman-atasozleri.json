@@ -1,0 +1,128 @@
+{
+  "id": "flaman-atasozleri",
+  "slug": { "tr": "flaman-atasozleri", "en": "netherlandish-proverbs" },
+  "year": 1559,
+  "artist": { "tr": "Yaşlı Pieter Bruegel", "en": "Pieter Bruegel the Elder" },
+  "title": { "tr": "Flaman Atasözleri", "en": "Netherlandish Proverbs" },
+  "titleLines": { "tr": ["Flaman", "Atasözleri"], "en": ["Netherlandish", "Proverbs"] },
+  "museum": { "tr": "Gemäldegalerie, Berlin", "en": "Gemäldegalerie, Berlin" },
+  "palette": { "ground": "#282016", "paper": "#f4d393", "accent": "#88a893" },
+  "lead": {
+    "tr": "Yaşlı Pieter Bruegel’in 1559 tarihli tablosu, yedi atasözünde.",
+    "en": "Pieter Bruegel the Elder’s painting of 1559, in seven proverbs."
+  },
+  "alt": {
+    "tr": "Yaşlı Pieter Bruegel, Flaman Atasözleri, 1559. Nehir kıyısındaki bir köyde onlarca insan atasözlerini harfi harfine canlandırıyor. Ortada kırmızı elbiseli bir kadın, yaşlı kocasına mavi bir pelerin geçiriyor.",
+    "en": "Pieter Bruegel the Elder, Netherlandish Proverbs, 1559. In a riverside village, dozens of people act out proverbs word for word. At the centre a woman in red puts a blue cloak over her old husband."
+  },
+  "hero": { "frame": [[0, 0.1, 1, 0.8], [0.29, 0, 0.33, 1]] },
+  "stops": [
+    {
+      "id": "cati",
+      "frame": [[0.08, 0.02, 0.22, 0.26], [0.105, 0.02, 0.165, 0.25]],
+      "tr": { "name": "Çatı", "lines": ["Çatı kiremit", "yerine turtayla", "kaplı."], "body": "Deyişte bolluğun ve zenginliğin resmi. Bazı okumalara göre ise bir ahmaklar cenneti." },
+      "en": { "name": "Roof", "lines": ["The roof is tiled", "with tarts."], "body": "In the saying, a picture of plenty and wealth. Some read it instead as a fool’s paradise." }
+    },
+    {
+      "id": "kure",
+      "frame": [[0.0, 0.30, 0.19, 0.24], [0.0, 0.31, 0.165, 0.25]],
+      "tr": { "name": "Küre", "lines": ["Küre ters dönmüş,", "haçı aşağıda."], "body": "Ters dönmüş dünya: her şey olması gerekenin tersi. Tablo bu adla da anılır." },
+      "en": { "name": "Globe", "lines": ["The globe is", "upside down,", "its cross below."], "body": "The world turned upside down: everything is the opposite of what it should be. The painting also goes by this name." }
+    },
+    {
+      "id": "direk",
+      "frame": [[0.0, 0.66, 0.17, 0.25], [0.0, 0.66, 0.16, 0.26]],
+      "tr": { "name": "Direk", "lines": ["Bir adam direğe", "sarılmış."], "body": "Deyişteki adıyla “direk ısıran”: dindar görünen bir ikiyüzlü." },
+      "en": { "name": "Pillar", "lines": ["A man clings", "to a pillar."], "body": "The saying calls him a “pillar-biter”: a hypocrite who makes a show of piety." }
+    },
+    {
+      "id": "kirkma",
+      "frame": [[0.22, 0.74, 0.19, 0.25], [0.23, 0.74, 0.16, 0.25]],
+      "tr": { "name": "Kırkım", "lines": ["Biri koyun kırkıyor,", "öteki domuz."], "body": "Deyişin anlamı: birinin her avantajı var, ötekinin hiçbiri. Biri yün toplar, öteki eli boş kalır." },
+      "en": { "name": "Shearing", "lines": ["One shears a sheep,", "the other a pig."], "body": "The saying means one has every advantage and the other none. One gets wool; the other gets nothing." }
+    },
+    {
+      "id": "pelerin",
+      "frame": [[0.36, 0.63, 0.20, 0.27], [0.385, 0.64, 0.16, 0.25]],
+      "tr": { "name": "Mavi pelerin", "lines": ["Kadın, kocasına", "mavi bir pelerin", "geçiriyor."], "body": "Mavi pelerin aldatmanın simgesi: genç kadın, yaşlı kocasını aldatıyor." },
+      "en": { "name": "Blue cloak", "lines": ["A woman puts", "a blue cloak", "on her husband."], "body": "The blue cloak stands for deceit: the young wife is cheating on her old husband." }
+    },
+    {
+      "id": "sakal",
+      "frame": [[0.64, 0.56, 0.18, 0.24], [0.66, 0.57, 0.16, 0.25]],
+      "tr": { "name": "Keten sakal", "lines": ["Bir keşiş, haleli", "bir figüre takma", "sakal bağlıyor."], "body": "Deyiş: Rab’be keten sakal takmak. Yani aldatmacayı dindarlık kılığında gizlemek." },
+      "en": { "name": "Flaxen beard", "lines": ["A monk ties", "a false beard", "on a haloed figure."], "body": "The saying: to tie a flaxen beard on the Lord. That is, to hide deceit behind a show of piety." }
+    },
+    {
+      "id": "su",
+      "frame": [[0.66, 0.25, 0.20, 0.24], [0.69, 0.26, 0.16, 0.24]],
+      "tr": { "name": "Su", "lines": ["Biri parasını suya", "atıyor. Öteki sudaki", "güneşe kızgın."], "body": "Parayı suya atmak: savurganlık. Sudaki güneşe katlanamamak: başkasının başarısını kıskanmak." },
+      "en": { "name": "Water", "lines": ["Coins tossed", "into the water;", "a fan against glare."], "body": "Throwing money into the water: waste. Not bearing to see the sun shine on the water: envy of another’s success." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Yüzü aşkın deyiş,", "tek bir köyde."], "body": "Ortadaki mavi pelerin, tabloya uzun süre adını verdi: “Mavi Pelerin”." },
+    "en": { "lines": ["Over a hundred", "sayings, one village."], "body": "The blue cloak at the centre long gave the painting its name: The Blue Cloak." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo tek tek deyişlerden çok, insan ahmaklığının bir kataloğu diye okunur.",
+      "items": [
+        { "h": "Ters dünya", "p": "Köydeki herkes bir deyişi harfi harfine oynuyor. Berlin müzesine göre sahneleri bağlayan fikir ters dönmüş dünya: köy bütün toplumun yerine geçiyor ve izleyiciyi kendine bakmaya çağırıyor." },
+        { "h": "Kaç deyiş?", "p": "Kesin bir sayı yok. Bir sahne birden çok deyişe uyabiliyor, bazı deyişler de dil değiştikçe unutuldu. Sayımların çoğu yüzü aşıyor." },
+        { "h": "Oğlunun kopyaları", "p": "Oğlu Genç Pieter Brueghel, babasının tablosunu birçok kez kopyaladı. Kaç kopya olduğu tartışmalı; sayılar, hangilerinin onun elinden çıktığına göre değişiyor." }
+      ]
+    },
+    "en": {
+      "statement": "It is read less as a set of sayings than as a catalogue of human folly.",
+      "items": [
+        { "h": "Upside down", "p": "Everyone in the village acts out a saying word for word. For the Berlin museum, the idea that ties the scenes together is the world turned upside down: the village stands for society, and invites viewers to look at themselves." },
+        { "h": "How many?", "p": "There is no exact count. One scene can fit more than one saying, and some sayings have been forgotten as the language changed. Most counts come to over a hundred." },
+        { "h": "The son’s copies", "p": "His son, Pieter Brueghel the Younger, copied the painting many times. How many copies there are is disputed; the number depends on which ones are counted as his own work." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Gravürden müzeye.",
+      "items": [
+        { "y": "1558", "p": "Bu yıllarda Frans Hogenberg, kırk kadar atasözünü benzer bir düzende gösteren bir gravür yaptı. Bruegel’e ilham vermiş olabilir." },
+        { "y": "1559", "p": "Bruegel tabloyu meşe bir panele yaptı: 117 × 163 cm." },
+        { "y": "1914", "p": "Berlin müzeleri tabloyu satın aldı." }
+      ]
+    },
+    "en": {
+      "statement": "From print to museum.",
+      "items": [
+        { "y": "1558", "p": "Around this time Frans Hogenberg made an engraving of some forty proverbs in a similar layout. It may have inspired Bruegel." },
+        { "y": "1559", "p": "Bruegel painted it on an oak panel, 117 × 163 cm." },
+        { "y": "1914", "p": "The Berlin museums bought the painting." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Bugün Berlin’de, Gemäldegalerie’de.",
+    "en": "It hangs today in the Gemäldegalerie, Berlin."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, Wikimedia Commons üzerinden; kamu malı. Bilgiler İngilizce Vikipedi, Berlin Devlet Müzeleri’nin Google Arts & Culture sayfaları, Columbia Üniversitesi’nin Bruegel sayfaları, Deutsche Digitale Bibliothek ve Frans Hals Müzesi’nden.",
+    "en": "Scan from the Google Art Project via Wikimedia Commons, public domain. Facts from the English Wikipedia, the Berlin State Museums’ Google Arts & Culture pages, Columbia University’s Bruegel pages, the Deutsche Digitale Bibliothek and the Frans Hals Museum."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Netherlandish_Proverbs",
+    "https://artsandculture.google.com/asset/the-dutch-proverbs/CwGkTFwDGMmq9w",
+    "https://artsandculture.google.com/story/the-proverbs/OgKCUsSHOXLXIQ",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/main",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group1",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group4",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group5",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group6",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group10",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group11",
+    "https://projects.mcah.columbia.edu/bruegel2/htm/group12",
+    "https://www.deutsche-digitale-bibliothek.de/item/FNPUPBK2XI7L4EC7JLAC2LF7NXOAP44J",
+    "https://franshalsmuseum.nl/en/collection/proverbs",
+    "https://www.christies.com.cn/lot/lot-6182743",
+    "https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg"
+  ]
+}

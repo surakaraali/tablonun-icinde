@@ -1,0 +1,390 @@
+/* Each page sets --ground, --paper and --accent from its painting (scripts/build.mjs); cream text and dark ink stay. */
+:root {
+  --ground: #3a1916;
+  --paper: #e8e2d4;
+  --accent: #c8a25a;
+  --cream: #e8e2d4;
+  --ink: #1d1a16;
+  --muted: color-mix(in oklab, var(--cream) 80%, var(--ground));
+
+  /* Headlines: Bodoni Moda, weight 500, one optical size below its finest so hairlines hold and letters widen a little.
+     Running text: Libre Bodoni, a Bodoni drawn for text sizes, with sturdier hairlines than Bodoni Moda. */
+  --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --text: "Libre Bodoni", "Bodoni 72", Georgia, serif;
+
+  --gutter: clamp(24px, 6vw, 96px);
+  --cue-w: min(30rem, 30vw); /* scene text column */
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--ground); scroll-padding-top: 80px; }
+body {
+  /* 0 = ground, 1 = paper; tour.js sets --t on body while the paper section passes */
+  --t: 0;
+  --bg: color-mix(in oklab, var(--ground), var(--paper) calc(var(--t) * 100%));
+  --fg: color-mix(in oklab, var(--cream), var(--ink) calc(var(--t) * 100%));
+  --fg-soft: color-mix(in oklab, var(--muted), #4f4a42 calc(var(--t) * 100%));
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 1.1875rem/1.6 var(--text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, p, ol, ul, figure { margin: 0; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.skip {
+  position: fixed; left: 16px; top: 16px; z-index: 40;
+  padding: 10px 16px; background: var(--cream); color: var(--ink);
+  transform: translateY(-200%);
+}
+.skip:focus-visible { transform: none; }
+
+/* ───────── Navigation ───────── */
+
+.nav {
+  position: fixed; inset: 0 0 auto; z-index: 30;
+  display: flex; align-items: center; gap: 2rem;
+  padding: 18px var(--gutter);
+  color: var(--cream);
+  font-size: 1.0625rem;
+  transition: transform .5s var(--ease), background-color .3s;
+}
+/* site.js: solid once the page has scrolled, out of the way while scrolling down */
+.nav.solid { background: color-mix(in srgb, var(--ground) 92%, transparent); }
+.nav.away { transform: translateY(-100%); }
+.nav a { text-decoration: none; }
+.nav a:hover, .nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; }
+.brand { font-family: var(--display); font-size: 1.25rem; font-variation-settings: "opsz" 28; margin-right: auto; }
+.links { display: flex; gap: 1.75rem; list-style: none; padding: 0; }
+.lang { min-width: 2ch; }
+.menu { display: none; }
+
+/* ───────── Tour ───────── */
+
+.tour {
+  position: relative;
+  /* --units comes from tour.js: timeline length in scroll units of 75svh */
+  height: calc(var(--units, 17) * 75svh + 100svh);
+}
+.stage {
+  position: sticky; top: 0;
+  height: 100svh;
+  overflow: hidden;
+  contain: strict;
+}
+.paint {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  z-index: 2;
+}
+/* veil: the opening's shade, so the title reads over the painting; scrim: the tour's, behind the scene text.
+   tour.js crossfades them on the first scroll. */
+.veil, .scrim { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.veil {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--ground) 82%, transparent) 0, color-mix(in srgb, var(--ground) 55%, transparent) 30%, transparent 60%),
+    linear-gradient(0deg, color-mix(in srgb, var(--ground) 60%, transparent) 0, transparent 45%);
+}
+.scrim {
+  opacity: 0;
+  background: linear-gradient(90deg, var(--ground) 0, var(--ground) 28%, color-mix(in srgb, var(--ground) 82%, transparent) 36%, transparent 46%);
+}
+
+/* The one timed moment: the painting fades in and settles, then the title rises through its mask (tour.js). */
+.paint { opacity: 0; transition: opacity 1.4s var(--ease); }
+.ready .paint { opacity: 1; }
+
+.cues { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+.cue {
+  position: absolute;
+  left: var(--gutter); top: 50%;
+  width: var(--cue-w);
+  transform: translateY(-50%);
+  visibility: hidden;
+}
+.cue .meta {
+  display: flex; gap: .75em;
+  margin-bottom: 1.5rem;
+  font-size: .9375rem; font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.cue .meta span { color: var(--accent); }
+.cue h2 {
+  /* 10.5em: the widest headline line measured (10.21em, 22 characters at weight 500) still fits the column, so no designed line wraps */
+  font: 500 min(clamp(2rem, 3.1vw, 3.5rem), calc(var(--cue-w) / 10.5))/1.06 var(--display);
+  font-variation-settings: "opsz" 48;
+  letter-spacing: -.015em;
+}
+/* masked lines: the outer span clips, the inner one travels */
+/* padding keeps Ü, Ğ, ş and ç inside the mask at rest */
+.l { display: block; overflow: clip; padding: .16em 0 .12em; margin: -.16em 0 -.12em; }
+.l > span { display: block; transform: translate3d(0, 130%, 0); will-change: transform; }
+.cue .body {
+  margin-top: 1.5rem;
+  max-width: 34ch;
+  color: var(--muted);
+  opacity: 0;
+}
+
+/* The opening is the first cue: same masks, larger, anchored where the progress line will be. */
+.cue.hero { top: auto; bottom: clamp(24px, 6svh, 56px); transform: none; width: auto; }
+.hero h1 {
+  width: max-content; /* tour.js reads the longest line's width from this */
+  font: 500 var(--hero-size, 8vw)/.92 var(--display);
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.02em;
+}
+.hero .body { margin-top: clamp(1.5rem, 4svh, 2.5rem); max-width: none; color: var(--cream); }
+.hero .lead { max-width: 21em; text-wrap: balance; font-size: clamp(1.25rem, 1.75vw, 1.625rem); line-height: 1.35; }
+.hero .hint { margin-top: 1rem; font-size: 1.0625rem; color: color-mix(in srgb, var(--cream) 80%, transparent); }
+
+.progress {
+  position: absolute; z-index: 4;
+  left: var(--gutter); bottom: clamp(24px, 6svh, 56px);
+  width: var(--cue-w); height: 1px;
+  background: color-mix(in srgb, var(--cream) 16%, transparent);
+  opacity: 0;
+}
+.progress span {
+  display: block; height: 100%;
+  background: var(--cream);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+/* ───────── After the tour ───────── */
+
+.readings, .paper, .end { padding: clamp(96px, 18svh, 200px) var(--gutter); }
+
+.statement {
+  max-width: 17ch;
+  font: 500 clamp(2.4rem, 5.6vw, 5.75rem)/1.02 var(--display);
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.three {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: clamp(32px, 4vw, 64px);
+  margin-top: clamp(64px, 12svh, 128px);
+  max-width: 1280px;
+  list-style: none; padding: 0;
+}
+.three h3 {
+  font: 500 1.75rem/1.15 var(--display);
+  font-variation-settings: "opsz" 36;
+  margin-bottom: 1rem;
+}
+.three p { color: var(--fg-soft); max-width: 38ch; }
+
+.paper { display: grid; gap: clamp(120px, 22svh, 240px); }
+.pair {
+  display: grid; grid-template-columns: 5fr 6fr;
+  gap: clamp(40px, 7vw, 120px);
+  align-items: center;
+  max-width: 1280px;
+}
+.pair h2 {
+  font: 500 clamp(2rem, 3.6vw, 3.5rem)/1.06 var(--display);
+  font-variation-settings: "opsz" 48;
+  letter-spacing: -.015em;
+  margin-bottom: 1.75rem;
+  text-wrap: balance;
+}
+.pair .copy p { max-width: 40ch; color: var(--fg-soft); }
+.pair .copy p + p { margin-top: 1em; }
+.plate img { box-shadow: 0 1px 0 rgb(0 0 0 / .08); }
+.versions { grid-template-columns: 5fr 7fr; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.5vw, 40px); align-items: end; }
+.duo img { width: 100%; object-fit: cover; }
+.duo figcaption { margin-top: .75rem; font-size: .9375rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.timeline {
+  list-style: none; padding: 0;
+  margin-top: clamp(64px, 12svh, 128px);
+  max-width: 1280px;
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: clamp(32px, 4vw, 64px);
+}
+.timeline .y {
+  display: block;
+  font: 500 clamp(3rem, 6vw, 6rem)/1 var(--display);
+  font-variation-settings: "opsz" 72;
+  font-variant-numeric: lining-nums;
+  margin-bottom: 1.25rem;
+}
+.timeline p { color: var(--fg-soft); max-width: 34ch; }
+
+.end { display: grid; gap: 2rem; padding-bottom: clamp(64px, 12svh, 120px); }
+.end .visit {
+  max-width: 18ch;
+  font: 500 clamp(2rem, 4.4vw, 4.25rem)/1.05 var(--display);
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.015em;
+}
+.end .credits { font-size: .9375rem; color: var(--fg-soft); max-width: 60ch; }
+.next {
+  display: grid; gap: .5rem; justify-self: start;
+  margin-top: clamp(32px, 8svh, 80px);
+  text-decoration: none;
+}
+.next span { font-size: .9375rem; color: var(--fg-soft); }
+.next strong {
+  font: 500 clamp(1.75rem, 3vw, 2.75rem)/1.1 var(--display);
+  font-variation-settings: "opsz" 48;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+}
+.next:hover strong { text-decoration-color: var(--accent); }
+
+/* ───────── Home ───────── */
+
+.intro {
+  min-height: 78svh;
+  display: grid; align-content: end; gap: clamp(24px, 4svh, 48px);
+  padding: 140px var(--gutter) clamp(56px, 10svh, 112px);
+}
+.display {
+  font: 500 clamp(min(4rem, 17vw), 15vw, 15.5rem)/1.2 var(--display); /* the dot of İ rises 1.05em: it must sit nearer its own line than the one above */
+  padding-bottom: .06em;
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.035em;
+}
+.display span { display: block; }
+.display span + span { padding-left: .62em; } /* the second word steps in, like a hanging caption */
+.intro .lead { max-width: 30ch; font-size: clamp(1.25rem, 1.9vw, 1.625rem); line-height: 1.4; text-wrap: pretty; }
+
+/* The wall: every painting at one height and its true proportions, rows justified edge to edge (salon hang).
+   --a is the painting's width / height, set per item by build.mjs. */
+.wall { padding: 0 var(--gutter) clamp(96px, 16svh, 180px); }
+.wall-h {
+  font: 500 clamp(1.375rem, 2.2vw, 2rem)/1.2 var(--display);
+  font-variation-settings: "opsz" 36;
+  margin-bottom: clamp(28px, 4svh, 48px);
+  color: var(--muted);
+}
+.hang {
+  --row: clamp(170px, 24vw, 340px);
+  display: flex; flex-wrap: wrap; gap: clamp(28px, 3.4vw, 56px) clamp(16px, 2.2vw, 36px);
+  list-style: none; padding: 0;
+}
+.hang::after { content: ""; flex: 1e6 1 0; } /* the last row keeps the row height instead of stretching */
+.hang li { flex: var(--a) 1 calc(var(--a) * var(--row)); min-width: 0; }
+.hang a { display: block; text-decoration: none; }
+.hang img { width: 100%; aspect-ratio: var(--a); object-fit: cover; background: color-mix(in srgb, var(--cream) 8%, transparent); }
+.hang .cap { display: grid; gap: .15rem; margin-top: .9rem; }
+.hang .t { font-size: clamp(1.0625rem, 1.3vw, 1.25rem); line-height: 1.25; }
+.hang .m { font-size: .9375rem; color: var(--muted); font-variant-numeric: lining-nums; }
+.hang a:hover .t, .hang a:focus-visible .t { text-decoration: underline; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+
+/* ───────── Forms ───────── */
+
+.ask {
+  display: grid; grid-template-columns: 5fr 6fr;
+  gap: clamp(40px, 7vw, 120px);
+  padding: clamp(80px, 14svh, 160px) var(--gutter);
+  border-top: 1px solid color-mix(in srgb, var(--cream) 14%, transparent);
+}
+.ask h2 {
+  font: 500 clamp(2.2rem, 4.4vw, 4.25rem)/1.04 var(--display);
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.ask .why { margin-top: 1.5rem; max-width: 36ch; color: var(--muted); }
+.ask form { display: grid; gap: 1.75rem; align-content: start; max-width: 36rem; }
+.field { display: grid; gap: .4rem; }
+.field label { font-size: .9375rem; color: var(--muted); }
+.field input, .field textarea {
+  font: inherit; color: var(--cream);
+  background: transparent;
+  border: 0; border-bottom: 1px solid color-mix(in srgb, var(--cream) 35%, transparent);
+  padding: .35rem 0 .5rem;
+  border-radius: 0;
+}
+.field textarea { resize: vertical; min-height: 6.5rem; line-height: 1.5; }
+.field input:focus, .field textarea:focus { outline: none; border-bottom-color: var(--accent); }
+.field input:focus-visible, .field textarea:focus-visible { outline: none; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.send {
+  justify-self: start;
+  font: inherit; color: var(--ink);
+  background: var(--cream);
+  border: 0; border-radius: 0;
+  padding: .7rem 1.5rem .8rem;
+  cursor: pointer;
+}
+.send:hover { background: color-mix(in oklab, var(--cream), var(--accent) 30%); }
+.send[disabled] { opacity: .6; cursor: progress; }
+.note { font-size: .9375rem; color: var(--muted); max-width: 44ch; }
+.status { min-height: 1.6em; }
+.status.err { color: #f0a493; }
+
+/* ───────── Site footer ───────── */
+
+.site-foot {
+  display: grid; grid-template-columns: 5fr 6fr; gap: 2rem clamp(40px, 7vw, 120px);
+  padding: clamp(56px, 10svh, 96px) var(--gutter) 40px;
+  border-top: 1px solid color-mix(in srgb, var(--cream) 14%, transparent);
+  background: var(--ground); color: var(--cream);
+}
+.site-foot .brand-line { font: 500 clamp(1.75rem, 3vw, 2.5rem)/1.1 var(--display); font-variation-settings: "opsz" 48; }
+.site-foot .about { margin-top: .75rem; max-width: 32ch; color: var(--muted); }
+.site-foot ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; align-content: start; }
+.site-foot a { text-decoration-thickness: 1px; text-underline-offset: .25em; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+.site-foot a:hover { text-decoration-color: var(--accent); }
+.site-foot .fine { grid-column: 1 / -1; font-size: .9375rem; color: var(--muted); max-width: 70ch; }
+
+/* ───────── Phones and portrait tablets ───────── */
+
+@media (max-width: 819px), (max-aspect-ratio: 4/5) {
+  :root { --cue-w: calc(100vw - 2 * var(--gutter)); }
+  .veil { background: linear-gradient(0deg, color-mix(in srgb, var(--ground) 92%, transparent) 0, color-mix(in srgb, var(--ground) 72%, transparent) 30%, transparent 58%); }
+  .scrim { background: linear-gradient(0deg, var(--ground) 0, var(--ground) 34%, color-mix(in srgb, var(--ground) 80%, transparent) 42%, transparent 54%); }
+  .cue {
+    top: auto; transform: none;
+    left: var(--gutter); right: var(--gutter); width: auto;
+    bottom: calc(max(20px, env(safe-area-inset-bottom)) + 28px);
+  }
+  .cue .meta { margin-bottom: 1rem; }
+  .cue h2 { font-size: min(clamp(1.75rem, 7.6vw, 2.4rem), calc(var(--cue-w) / 10.5)); }
+  .cue .body { margin-top: 1rem; font-size: 1.0625rem; }
+  .progress { width: auto; right: var(--gutter); bottom: max(20px, env(safe-area-inset-bottom)); }
+  .cue.hero { bottom: max(20px, env(safe-area-inset-bottom)); }
+  .hero h1 { font-size: var(--hero-size, 15vw); }
+  .hero .body { margin-top: 1.25rem; }
+
+  .three, .timeline { grid-template-columns: 1fr; gap: 48px; }
+  .pair, .versions, .ask, .site-foot { grid-template-columns: 1fr; gap: 40px; }
+  .source .plate { max-width: 420px; }
+}
+
+@media (max-width: 719px) {
+  .nav { gap: 1rem; padding: 14px var(--gutter); }
+  .menu {
+    display: block;
+    font: inherit; color: inherit; background: none; border: 0; padding: .25rem 0; cursor: pointer;
+  }
+  .links {
+    display: none;
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0;
+    padding: .5rem var(--gutter) 1.25rem;
+    background: color-mix(in srgb, var(--ground) 96%, transparent);
+  }
+  .links a { display: block; padding: .6rem 0; font-size: 1.375rem; }
+  .nav.open { background: color-mix(in srgb, var(--ground) 96%, transparent); }
+  .nav.open .links { display: flex; }
+  .hang { --row: 38vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .l > span { will-change: auto; }
+  .nav { transition: none; }
+}

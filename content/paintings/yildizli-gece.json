@@ -1,0 +1,129 @@
+{
+  "id": "yildizli-gece",
+  "slug": { "tr": "yildizli-gece", "en": "the-starry-night" },
+  "year": 1889,
+  "artist": "Vincent van Gogh",
+  "title": { "tr": "Yıldızlı Gece", "en": "The Starry Night" },
+  "titleLines": { "tr": ["Yıldızlı", "Gece"], "en": ["The Starry", "Night"] },
+  "museum": { "tr": "Modern Sanat Müzesi (MoMA), New York", "en": "Museum of Modern Art, New York" },
+  "palette": { "ground": "#212432", "paper": "#cecaa3", "accent": "#c5aa1b" },
+  "lead": {
+    "tr": "Vincent van Gogh’un 1889 tarihli tablosu, yedi durakta.",
+    "en": "Vincent van Gogh’s painting of 1889, in seven stops."
+  },
+  "alt": {
+    "tr": "Vincent van Gogh, Yıldızlı Gece, 1889. Girdaplarla dalgalanan bir gece göğü, sağ üstte sarı bir hilal, gökte büyük yıldızlar. Solda alev biçimli koyu bir servi; aşağıda sivri kuleli bir kilise, ışıkları yanan küçük bir köy ve arkasında tepeler.",
+    "en": "Vincent van Gogh, The Starry Night, 1889. A night sky rolling with swirls, a yellow crescent moon at top right, large stars. On the left a dark, flame-shaped cypress; below, a church with a pointed steeple, a small village with lit windows, and hills behind."
+  },
+  "hero": { "frame": [[0, 0.055, 1, 0.79], [0.23, 0, 0.30, 1]] },
+  "stops": [
+    {
+      "id": "ay",
+      "frame": [[0.755, 0.03, 0.235, 0.32], [0.78, 0.04, 0.21, 0.32]],
+      "tr": { "name": "Ay", "lines": ["Sağ üstte bir hilal,", "çevresinde sarı", "bir hale."], "body": "Van Gogh tabloya “gece etüdü” dedi. Theo ise bir mektubunda ondan “ay ışığında köy” diye söz etti." },
+      "en": { "name": "Moon", "lines": ["A crescent moon", "inside a ring", "of yellow light."], "body": "Van Gogh called it a “night study”. In a letter, Theo called it “the village in the moonlight”." }
+    },
+    {
+      "id": "girdap",
+      "frame": [[0.36, 0.14, 0.32, 0.40], [0.40, 0.16, 0.24, 0.36]],
+      "tr": { "name": "Girdap", "lines": ["Gökyüzünün ortası", "bir girdap gibi", "dönüyor."], "body": "Kasım 1889’da Émile Bernard’a, yine “fazla büyük yıldızlar” yapmaya kapıldığını yazdı ve bunu bir başarısızlık saydı." },
+      "en": { "name": "Swirl", "lines": ["The middle", "of the sky turns", "like a whirlpool."], "body": "In November 1889 he wrote to Émile Bernard that he had again let himself paint “stars too big”, and counted it a failure." }
+    },
+    {
+      "id": "sabah-yildizi",
+      "frame": [[0.25, 0.40, 0.21, 0.27], [0.26, 0.39, 0.18, 0.28]],
+      "tr": { "name": "Sabah yıldızı", "lines": ["Servinin sağında", "en parlak yıldız."], "body": "O günlerde Theo’ya, gün doğmadan çok önce penceresinden çok büyük görünen sabah yıldızını gördüğünü yazdı. Bunun Venüs olduğu düşünülüyor." },
+      "en": { "name": "Morning star", "lines": ["Right of the cypress,", "the brightest star."], "body": "Around then he told Theo he had seen the morning star from his window, long before sunrise, looking very big. It is thought to be Venus." }
+    },
+    {
+      "id": "servi",
+      "frame": [[0.10, 0.04, 0.26, 0.40], [0.11, 0.04, 0.22, 0.44]],
+      "tr": { "name": "Servi", "lines": ["Önde bir servi,", "alev gibi göğe", "uzanıyor."], "body": "25 Haziran 1889’da Theo’ya “Serviler hep aklımda” diye yazdı. Onlarla ayçiçeği tabloları gibi bir şey yapmak istiyordu." },
+      "en": { "name": "Cypress", "lines": ["A cypress in front", "rises like a flame."], "body": "On 25 June 1889 he wrote to Theo: “The cypresses are always occupying my thoughts.” He wanted to make something of them like his sunflowers." }
+    },
+    {
+      "id": "kilise",
+      "frame": [[0.44, 0.62, 0.24, 0.33], [0.47, 0.62, 0.18, 0.32]],
+      "tr": { "name": "Kilise", "lines": ["Köyün ortasında", "sivri bir kule."], "body": "Bazı tarihçilere göre bu kule Provence’tan çok, Van Gogh’un memleketi Hollanda’nın kiliselerine benziyor." },
+      "en": { "name": "Church", "lines": ["In the village,", "a pointed steeple."], "body": "Some historians see in this steeple less of Provence than the churches of his native Netherlands." }
+    },
+    {
+      "id": "koy",
+      "frame": [[0.62, 0.72, 0.26, 0.27], [0.64, 0.70, 0.20, 0.29]],
+      "tr": { "name": "Köy", "lines": ["Birkaç pencerede", "ışık yanıyor."], "body": "Köy, odasının penceresinden görünmüyordu. Van Gogh onu başka bir manzaradan alıp tabloya ekledi." },
+      "en": { "name": "Village", "lines": ["A few windows", "are lit."], "body": "The village could not be seen from his window. Van Gogh took it from another view and added it." }
+    },
+    {
+      "id": "tepeler",
+      "frame": [[0.66, 0.46, 0.33, 0.36], [0.72, 0.46, 0.27, 0.40]],
+      "tr": { "name": "Tepeler", "lines": ["Sağdan inen", "koyu mavi tepeler."], "body": "Bu tepeler odasının penceresinden görünüyordu. Van Gogh bu manzarayı orada kaldığı yıl farklı saatlerde ve havalarda defalarca boyadı." },
+      "en": { "name": "Hills", "lines": ["Dark blue hills", "slope in from", "the right."], "body": "These hills could be seen from his window. In his year there he painted the view again and again, at different hours and in different weather." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir gece manzarası,", "ama gündüz boyandı."], "body": "Hastanedeki odasında resim yapmasına izin verilmiyordu. Tabloyu Haziran 1889’da, atölye olarak kullandığı başka bir odada yaptı." },
+    "en": { "lines": ["A night scene,", "painted by day."], "body": "He was not allowed to paint in his bedroom at the asylum. He made the picture in June 1889 in another room he used as a studio." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Van Gogh tablo üzerine çok az yazdı; gerisi yorum.",
+      "items": [
+        { "h": "Bir bulutsu", "p": "Sanat tarihçisi Albert Boime ve gökbilimci Charles Whitney, ortadaki girdabı dönemin popüler kitaplarında basılan sarmal bulutsu çizimlerine bağlar. En sık anılan örnek, Lord Rosse’un 1845’te çizdiği Girdap Bulutsusu (M51)." },
+        { "h": "Bir ölüm", "p": "Servi, mezarlık ve yasla anılan bir ağaç. Van Gogh 1888’de “Tarascon’a trenle gittiğimiz gibi, bir yıldıza da ölümle gideriz” diye yazmıştı. Bazıları serviyi bu yüzden yeryüzüyle gök, yaşamla ölüm arasında bir köprü olarak okur." },
+        { "h": "Bir üslup", "p": "Theo bir mektubunda yeni tablolar için “üslup arayışı, şeylerin gerçek duygusunu alıp götürüyor” diye yazdı. Vincent üslup aramaya güçlü bir istek duyduğunu söyledi. Tablo, doğadan resim yapmayı seçen ressamın hayal gücüne en çok yaslandığı işlerden biri olarak okunur." }
+      ]
+    },
+    "en": {
+      "statement": "Van Gogh wrote little about the painting; the rest is interpretation.",
+      "items": [
+        { "h": "A nebula", "p": "The art historian Albert Boime and the astronomer Charles Whitney link the central swirl to drawings of spiral nebulae printed in popular books of the time. The example most often cited is Lord Rosse’s 1845 drawing of the Whirlpool (M51)." },
+        { "h": "Death", "p": "The cypress is a tree of graveyards and mourning. In 1888 Van Gogh had written: “If we take the train to get to Tarascon or Rouen, we take death to reach a star.” Some read the cypress as a bridge between earth and sky, life and death." },
+        { "h": "A style", "p": "Theo wrote of the new canvases that “the search for style takes away the real sentiment of things.” Vincent answered that he felt greatly driven to seek style. The painting is read as one of the works in which a painter who chose nature leaned most on imagination." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Saint-Rémy’den New York’a.",
+      "items": [
+        { "y": "1889", "p": "Haziran ortasında, Saint-Rémy’deki akıl hastanesinde boyandı. Van Gogh 8 Mayıs’ta oraya kendi isteğiyle yatmıştı." },
+        { "y": "1890", "p": "Van Gogh 29 Temmuz’da, 37 yaşında öldü. Tablo kardeşi Theo’ya, onun Ocak 1891’deki ölümünden sonra da Theo’nun eşi Jo’ya kaldı." },
+        { "y": "1941", "p": "MoMA, Lillie P. Bliss’in müzeye bıraktığı üç tabloyla takas ederek satıcı Paul Rosenberg’den aldı." }
+      ]
+    },
+    "en": {
+      "statement": "From Saint-Rémy to New York.",
+      "items": [
+        { "y": "1889", "p": "Painted in mid-June at the asylum in Saint-Rémy, where Van Gogh had admitted himself on 8 May." },
+        { "y": "1890", "p": "Van Gogh died on 29 July, aged 37. The painting passed to his brother Theo and, after Theo’s death in January 1891, to Theo’s wife Jo." },
+        { "y": "1941", "p": "MoMA acquired it from the dealer Paul Rosenberg in exchange for three paintings from the Lillie P. Bliss bequest." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün New York’taki Modern Sanat Müzesi’nde (MoMA).",
+    "en": "The painting hangs today in the Museum of Modern Art in New York."
+  },
+  "credits": {
+    "tr": "Tarama, Wikimedia Commons’taki “Van Gogh - Starry Night - Google Art Project.jpg” dosyasının (Google Art Project, MoMA, kamu malı) dört parçası birleştirilerek hazırlandı. Bilgiler MoMA, Van Gogh’un mektupları, The Art Newspaper ve Türkçe, İngilizce Vikipedi’den.",
+    "en": "The scan was assembled from the four tiles of “Van Gogh - Starry Night - Google Art Project.jpg” on Wikimedia Commons (Google Art Project, MoMA, public domain). Facts from MoMA, Van Gogh’s letters, The Art Newspaper and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "https://www.moma.org/collection/works/79802",
+    "https://artsandculture.google.com/asset/the-starry-night/bgEuwDxel93-Pg",
+    "https://en.wikipedia.org/wiki/The_Starry_Night",
+    "https://tr.wikipedia.org/wiki/Yıldızlı_Gece",
+    "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "https://tr.wikipedia.org/wiki/Vincent_van_Gogh",
+    "https://www.theartnewspaper.com/2023/06/09/ten-surprises-about-van-goghs-starry-night",
+    "https://webexhibits.org/vangogh/letter/20/593.htm",
+    "https://webexhibits.org/vangogh/letter/20/595.htm",
+    "https://webexhibits.org/vangogh/letter/20/596.htm",
+    "https://webexhibits.org/vangogh/letter/18/506.htm",
+    "https://vangoghletters.org/vg/letters/let822/letter.html",
+    "https://theworld.org/stories/2015-01-29/was-van-goghs-starry-night-inspired-scientific-drawing",
+    "https://arxiv.org/abs/2411.16320",
+    "https://www.britannica.com/topic/The-Starry-Night"
+  ]
+}
