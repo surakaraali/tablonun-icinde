@@ -173,7 +173,7 @@ function draw(cam, view) {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, W, H);
   if (!base.complete || !base.naturalWidth) return;
-  ctx.imageSmoothingQuality = 'high';
+  ctx.imageSmoothingQuality = 'medium'; // 'high' drops one frame in seven on a Retina Mac in Chrome, and looks the same
   const k = cam.k, kh = k / A;
   const ox = cam.fx - cam.cu * k, oy = cam.fy - cam.cv * kh;
   const layers = [[base, 0, 0, 1, 1, 1]];
@@ -274,7 +274,7 @@ function frame(now) {
   if (reduced) cur = target;
   else {
     // critically damped spring: a wheel step starts the camera gently instead of with a jolt
-    const w = mobile ? 26 : 13, x = cur - target, e = Math.exp(-w * dt), j = (vel + w * x) * dt;
+    const w = mobile ? 26 : 10, x = cur - target, e = Math.exp(-w * dt), j = (vel + w * x) * dt;
     cur = target + (x + j) * e;
     vel = (vel - w * j) * e;
     if (Math.abs(target - cur) < 0.0004 && Math.abs(vel) < 0.004) { cur = target; vel = 0; }

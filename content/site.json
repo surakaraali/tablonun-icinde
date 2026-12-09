@@ -50,7 +50,6 @@
     "notFound": { "title": "Sayfa bulunamadı", "h": "Bu duvarda böyle bir tablo yok.", "back": "Tablolara dön" },
     "rooms": {
       "title": "Tablolar",
-      "count": "{from}–{to} arası {n} tablo",
       "description": "Sitedeki bütün tablolar, eskiden yeniye. Her birinin içinde yedi duraklı bir tur var."
     }
   },
@@ -104,7 +103,6 @@
     "notFound": { "title": "Page not found", "h": "There is no such painting on this wall.", "back": "Back to the paintings" },
     "rooms": {
       "title": "The paintings",
-      "count": "{n} paintings, {from} to {to}",
       "description": "Every painting on the site, oldest first. Each one has a seven-stop tour inside."
     }
   }

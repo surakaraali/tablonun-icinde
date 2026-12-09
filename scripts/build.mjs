@@ -250,7 +250,7 @@ function homePage(lang) {
 // Every painting on its own screen and wall colour, oldest first: the home page's old rooms.
 function roomsPage(lang) {
   const t = site[lang], id = ids[lang], other = roomsPath(lang === 'tr' ? 'en' : 'tr');
-  const n = paintings.length, years = paintings.map((p) => p.year);
+  const n = paintings.length;
   const rooms = paintings.map((p, i) => {
     const { w, h } = p.meta.base;
     return `<article class="room" id="${esc(p.slug[lang])}-${lang === 'tr' ? 'oda' : 'room'}" aria-labelledby="room-${i}" data-title="${esc(p.title[lang])}" style="--ground:${p.palette.ground};--accent:${p.palette.accent};--a:${(w / h).toFixed(4)}">
@@ -275,10 +275,7 @@ function roomsPage(lang) {
   <a class="skip" href="#main">${esc(t.skipHome)}</a>
   ${nav(lang, other)}
   <main id="main">
-    <header class="wall-head">
-      <h1>${esc(t.home.wall)}</h1>
-      <p>${esc(t.rooms.count.replace('{n}', n).replace('{from}', Math.min(...years)).replace('{to}', Math.max(...years)))}</p>
-    </header>
+    <h1 class="hidden">${esc(t.home.wall)}</h1>
     <div class="rooms" id="${id.wall}" aria-label="${esc(t.home.wall)}">
     ${rooms}
     </div>
