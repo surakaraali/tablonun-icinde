@@ -1,0 +1,124 @@
+{
+  "id": "kanadaki-dugun",
+  "slug": { "tr": "kanadaki-dugun", "en": "the-wedding-at-cana" },
+  "year": 1563,
+  "artist": "Paolo Veronese",
+  "title": { "tr": "Kana’daki Düğün", "en": "The Wedding at Cana" },
+  "titleLines": { "tr": ["Kana’daki", "Düğün"], "en": ["The Wedding", "at Cana"] },
+  "museum": { "tr": "Louvre Müzesi, Paris", "en": "Musée du Louvre, Paris" },
+  "palette": { "ground": "#1c140b", "paper": "#dcd2b8", "accent": "#c8743a" },
+  "lead": {
+    "tr": "Paolo Veronese’nin 1563 tarihli tablosu, yedi durakta.",
+    "en": "Paolo Veronese’s painting of 1563, in seven stops."
+  },
+  "alt": {
+    "tr": "Paolo Veronese, Kana’daki Düğün, 1563. Sütunlu bir avluda uzun bir ziyafet masası, çevresinde kalabalık bir konuk ve hizmetkâr topluluğu. Ortada başı haleli İsa ve yanında Meryem; önde çalgı çalanlar ve iki köpek; solda gelin ile damat, sağda testiden şarap döken bir hizmetkâr. Yukarıda bir korkuluk, onun ardında bulutlu bir gökyüzü.",
+    "en": "Paolo Veronese, The Wedding at Cana, 1563. A long banquet table in a colonnaded courtyard, crowded with guests and servants. In the middle, Christ with a halo and Mary beside him; in front, musicians and two dogs; on the left the bride and groom, on the right a servant pouring wine from a jar. Above, a balustrade and a cloudy sky."
+  },
+  "focus": "isa",
+  "hero": { "frame": [[0, 0.35, 1, 0.6], [0.35, 0, 0.3, 1]] },
+  "stops": [
+    {
+      "id": "gelin",
+      "frame": [[0.00, 0.58, 0.28, 0.36], [0.02, 0.58, 0.24, 0.40]],
+      "tr": { "name": "Gelin", "lines": ["Masanın ucunda", "gelin ile damat."], "body": "Düğün onların, ama ortadaki onur yeri İsa’ya bırakılmış. Gelin ile damat sofranın en kenarında oturuyor." },
+      "en": { "name": "Couple", "lines": ["At the table’s end,", "bride and groom."], "body": "It is their wedding, yet the place of honour in the middle goes to Christ. The couple sit at the very edge of the table." }
+    },
+    {
+      "id": "muzisyenler",
+      "frame": [[0.35, 0.63, 0.29, 0.37], [0.37, 0.60, 0.25, 0.40]],
+      "tr": { "name": "Müzisyenler", "lines": ["Beyazlı ve kırmızılı", "iki çalgıcı."], "body": "Bir geleneğe göre çalgıcılar Venedikli ressamlar: beyazlar içinde Veronese, kırmızılar içinde Titian; yanlarında Tintoretto ve Bassano." },
+      "en": { "name": "Musicians", "lines": ["Musicians in white", "and in red."], "body": "Tradition makes the players Venetian painters: Veronese in white, Titian in red, with Tintoretto and Bassano beside them." }
+    },
+    {
+      "id": "kum-saati",
+      "frame": [[0.39, 0.70, 0.24, 0.30], [0.39, 0.62, 0.235, 0.38]],
+      "tr": { "name": "Kum saati", "lines": ["Masada bir kum saati,", "önünde iki köpek."], "body": "Kum saati, geçip giden zamanın işareti diye okunur. Bir başka okuma onu İsa’nın Kana’daki sözüne bağlar: “Saatim daha gelmedi.”" },
+      "en": { "name": "Hourglass", "lines": ["An hourglass,", "two dogs below."], "body": "The hourglass is read as a sign of passing time. Another reading ties it to Christ’s words at Cana: “My hour has not yet come.”" }
+    },
+    {
+      "id": "isa",
+      "frame": [[0.38, 0.52, 0.25, 0.30], [0.39, 0.49, 0.235, 0.39]],
+      "tr": { "name": "İsa", "lines": ["Ortada İsa,", "yanında Meryem."], "body": "Yuhanna İncili’ne göre şarap bitince Meryem bunu İsa’ya söyler. İsa suyu şaraba çevirir: ilk mucizesi." },
+      "en": { "name": "Christ", "lines": ["Christ in the middle,", "Mary at his side."], "body": "In John’s Gospel, Mary tells Jesus the wine has run out. He turns water into wine, his first miracle." }
+    },
+    {
+      "id": "kasap",
+      "frame": [[0.39, 0.32, 0.25, 0.30], [0.40, 0.29, 0.235, 0.39]],
+      "tr": { "name": "Kasap", "lines": ["Korkulukta bir kasap", "satırını kaldırmış."], "body": "Tam İsa’nın başının üstünde duruyor. Kestiği kuzu, İsa’nın kurban edilişine işaret diye okunur." },
+      "en": { "name": "Carver", "lines": ["On the balcony,", "a carver lifts", "his cleaver."], "body": "He stands right above Christ’s head. The lamb he cuts is read as a sign of Christ’s coming sacrifice." }
+    },
+    {
+      "id": "sarap",
+      "frame": [[0.62, 0.64, 0.27, 0.36], [0.66, 0.60, 0.24, 0.40]],
+      "tr": { "name": "Şarap", "lines": ["Beyaz bir testiden", "kırmızı şarap akıyor."], "body": "Testilere su doldurulmuştu. Şarap Veronese’nin ücretine de dahildi: sözleşme ona 324 duka ve bir fıçı şarap veriyordu." },
+      "en": { "name": "Wine", "lines": ["Red wine poured", "from a white jar."], "body": "The jars had been filled with water. Wine was part of Veronese’s fee too: the contract gave him 324 ducats and a barrel of it." }
+    },
+    {
+      "id": "kedi",
+      "frame": [[0.75, 0.70, 0.25, 0.30], [0.765, 0.62, 0.235, 0.38]],
+      "tr": { "name": "Kedi", "lines": ["Bir vazonun dibinde", "bir kedi."], "body": "Tablo 6,77 metreye 9,94 metre; Louvre’daki en büyük resim. Kedi bu yüzeyin sağ alt köşesinde." },
+      "en": { "name": "Cat", "lines": ["At the foot", "of a vase, a cat."], "body": "The canvas is 6.77 by 9.94 metres, the largest painting in the Louvre. The cat sits in its bottom right corner." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir düğün,", "yüz otuz kişi,", "ortada İsa."], "body": "Tablo, San Giorgio Maggiore keşişlerinin Palladio’ya yaptırdığı yemekhane için yapıldı ve arka duvarı baştan sona kaplıyordu." },
+    "en": { "lines": ["A wedding,", "some 130 people,", "Christ in the middle."], "body": "It was made for the monks of San Giorgio Maggiore, for their refectory designed by Palladio, and it filled the whole end wall." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Bir İncil sahnesi, bir Venedik ziyafetine dönüşüyor.",
+      "items": [
+        { "h": "Venedik ziyafeti", "p": "Yuhanna İncili’ndeki Kana düğünü burada 16. yüzyıl Venedik’inin bir ziyafeti olur. Gelin ile damat dönemin Venedik giysileri içinde; masada konuktan çok hizmetkâr var. Sahnede yaklaşık 130 kişi." },
+        { "h": "Kurban", "p": "Bir okumaya göre kasap, İsa’nın başı ve kum saati aynı dikey çizgi üzerinde. Kesilen kuzu ve akan zaman, ziyafetin ortasında İsa’nın yaklaşan ölümünü anar." },
+        { "h": "Ressamlar", "p": "Önde çalanların Venedikli ressamlar olduğu söylenir: Veronese, Titian, Tintoretto ve Jacopo Bassano. Bu tanımlama bir gelenekten geliyor; kimin hangi çalgıyı çaldığı bile kaynaktan kaynağa değişiyor." }
+      ]
+    },
+    "en": {
+      "statement": "A Gospel story turned into a Venetian feast.",
+      "items": [
+        { "h": "A Venetian feast", "p": "The wedding at Cana from John’s Gospel becomes a banquet in sixteenth-century Venice. The bride and groom wear Venetian dress of the day, and servants outnumber the guests. Some 130 people fill the scene." },
+        { "h": "Sacrifice", "p": "One reading puts the carver, Christ’s head and the hourglass on one vertical line. The lamb being cut and the running sand recall Christ’s coming death in the middle of the feast." },
+        { "h": "Painters", "p": "The musicians in front are said to be Venetian painters: Veronese, Titian, Tintoretto and Jacopo Bassano. The identification is a tradition; sources do not even agree on who plays which instrument." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Venedik’ten Paris’e.",
+      "items": [
+        { "y": "1563", "p": "Veronese tabloyu Venedik’teki San Giorgio Maggiore manastırının yemekhanesi için bitirdi." },
+        { "y": "1815", "p": "Napolyon’un askerlerinin Paris’e götürdüğü tablo, Napolyon’un düşüşünden sonra da Fransa’da kaldı. Venedik’e karşılığında Charles Le Brun’ün bir tablosu gönderildi." },
+        { "y": "2007", "p": "Tablonun gerçek boyutlu bir kopyası, aslının bir zamanlar asılı olduğu yemekhane duvarına yerleştirildi." }
+      ]
+    },
+    "en": {
+      "statement": "From Venice to Paris.",
+      "items": [
+        { "y": "1563", "p": "Veronese finished the painting for the refectory of the monastery of San Giorgio Maggiore in Venice." },
+        { "y": "1815", "p": "Taken to Paris by Napoleon’s troops, it stayed in France after his fall. Venice received a painting by Charles Le Brun in its place." },
+        { "y": "2007", "p": "A full-size facsimile was hung on the refectory wall where the original once was." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Paris’te, Louvre’un Salle des États salonunda, Mona Lisa’nın karşısında asılı.",
+    "en": "The painting hangs today in the Louvre’s Salle des États in Paris, facing the Mona Lisa."
+  },
+  "credits": {
+    "tr": "Tarama Louvre’dan, Wikimedia Commons üzerinden; kamu malı. Bilgiler Louvre’un sayfası, Google Arts & Culture, Kate Hanson’ın In[]Visible Culture makalesi, Aleteia, arte.it, Factum Arte, Küre Ansiklopedi ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the Louvre, via Wikimedia Commons; public domain. Facts from the Louvre’s page, Google Arts & Culture, Kate Hanson’s article in In[]Visible Culture, Aleteia, arte.it, Factum Arte, Küre Ansiklopedi and the English Wikipedia."
+  },
+  "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/wedding-feast-cana",
+    "https://artsandculture.google.com/asset/7AEwlrXUn2yPcw",
+    "https://en.wikipedia.org/wiki/The_Wedding_at_Cana_(Veronese)",
+    "https://en.wikipedia.org/wiki/The_Wedding_at_Cana",
+    "https://www.rochester.edu/in_visible_culture/Issue_14/hanson/index.html",
+    "https://fr.aleteia.org/2018/04/18/les-noces-de-cana-de-veronese-mais-ou-sont-passes-les-maries/",
+    "https://www.arte.it/notizie/mondo/una-scena-biblica-trasferita-in-un-banchetto-veneziano-rinascimentale-le-nozze-di-cana-17027",
+    "https://kureansiklopedi.com/tr/detay/kanada-dugun-tablo-62647",
+    "https://www.factum-arte.com/pag/38/A-facsimile-of-the-Wedding-at-Cana-by-Paolo-Veronese",
+    "https://commons.wikimedia.org/wiki/File:Veronese,_The_Marriage_at_Cana_(1563).jpg"
+  ]
+}

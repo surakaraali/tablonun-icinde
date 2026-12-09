@@ -15,6 +15,7 @@
     "tr": "Vincent van Gogh, Yıldızlı Gece, 1889. Girdaplarla dalgalanan bir gece göğü, sağ üstte sarı bir hilal, gökte büyük yıldızlar. Solda alev biçimli koyu bir servi; aşağıda sivri kuleli bir kilise, ışıkları yanan küçük bir köy ve arkasında tepeler.",
     "en": "Vincent van Gogh, The Starry Night, 1889. A night sky rolling with swirls, a yellow crescent moon at top right, large stars. On the left a dark, flame-shaped cypress; below, a church with a pointed steeple, a small village with lit windows, and hills behind."
   },
+  "focus": "girdap",
   "hero": { "frame": [[0, 0.055, 1, 0.79], [0.23, 0, 0.30, 1]] },
   "stops": [
     {

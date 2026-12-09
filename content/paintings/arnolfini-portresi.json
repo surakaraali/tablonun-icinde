@@ -15,6 +15,7 @@
     "tr": "Jan van Eyck, Arnolfini Portresi, 1434. Siyah şapkalı, koyu cüppeli bir adam ile yeşil elbiseli bir kadın, pencereli bir odada el ele duruyor. Arkada yuvarlak bir ayna, tavanda bir avize, önlerinde küçük bir köpek var.",
     "en": "Jan van Eyck, The Arnolfini Portrait, 1434. A man in a black hat and dark robe and a woman in a green gown stand hand in hand in a room with a window. Behind them hangs a round mirror, above them a chandelier; a small dog stands at their feet."
   },
+  "focus": "ayna",
   "hero": { "frame": [[0, 0.05, 1, 0.45], [0.185, 0, 0.63, 1]] },
   "stops": [
     {

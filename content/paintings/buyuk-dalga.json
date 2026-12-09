@@ -16,6 +16,7 @@
     "tr": "Katsushika Hokusai, Kanagawa Açıklarında Büyük Dalga, renkli tahta baskı, y. 1830–1832. Soldan yükselen dev bir dalga, köpüklü tepesiyle üç kayığın üstüne kıvrılıyor. Arkada, dalganın altında küçük, karlı Fuji Dağı.",
     "en": "Katsushika Hokusai, The Great Wave off Kanagawa, colour woodblock print, c. 1830–1832. A huge wave rises from the left and curls its foaming crest over three boats. Behind, beneath the wave, a small snow-capped Mount Fuji."
   },
+  "focus": "tepe",
   "hero": { "frame": [[0, 0.05, 1, 0.9], [0.29, 0, 0.30, 1]] },
   "stops": [
     {

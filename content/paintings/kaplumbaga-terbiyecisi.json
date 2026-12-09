@@ -15,6 +15,7 @@
     "tr": "Osman Hamdi Bey, Kaplumbağa Terbiyecisi, 1906. Kırmızı cübbeli yaşlı bir adam, çinili bir odada, ayaklarının dibinde yaprak yiyen beş kaplumbağaya bakıyor.",
     "en": "Osman Hamdi Bey, The Tortoise Trainer, 1906. An old man in a red robe stands in a tiled room, looking down at five tortoises eating leaves at his feet."
   },
+  "focus": "adam",
   "hero": { "frame": [[0, 0.15, 1, 0.5], [0, 0, 1, 1]] },
   "stops": [
     {

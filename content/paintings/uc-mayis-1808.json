@@ -1,0 +1,122 @@
+{
+  "id": "uc-mayis-1808",
+  "slug": { "tr": "uc-mayis-1808", "en": "the-third-of-may-1808" },
+  "year": 1814,
+  "artist": "Francisco de Goya",
+  "title": { "tr": "3 Mayıs 1808", "en": "The Third of May 1808" },
+  "titleLines": { "tr": ["3 Mayıs", "1808"], "en": ["The Third", "of May 1808"] },
+  "museum": { "tr": "Prado Müzesi, Madrid", "en": "Museo del Prado, Madrid" },
+  "palette": { "ground": "#151513", "paper": "#c8b59b", "accent": "#c9a674" },
+  "lead": {
+    "tr": "Francisco de Goya’nın 1814 tarihli tablosu, yedi durakta.",
+    "en": "Francisco de Goya’s painting of 1814, in seven stops."
+  },
+  "alt": {
+    "tr": "Francisco de Goya, 3 Mayıs 1808, 1814. Gece, çıplak bir tepenin önünde bir grup adam kurşuna dizilmek üzere. Ortada beyaz gömlekli bir adam kollarını açmış. Sağda sırtı dönük askerler tüfeklerini doğrultmuş; aralarında, yerde büyük bir fener. Önde kanlar içinde ölüler, arkada karanlık bir kasaba.",
+    "en": "Francisco de Goya, The Third of May 1808, 1814. At night, in front of a bare hill, a group of men are about to be shot. At the centre a man in a white shirt throws open his arms. On the right, soldiers seen from behind level their rifles; a large lantern stands on the ground between the groups. Dead men lie in blood in front, and a dark town rises behind."
+  },
+  "focus": "beyaz-gomlek",
+  "hero": { "frame": [[0.15, 0.3, 0.6, 0.55], [0.14, 0.2, 0.34, 0.7]] },
+  "stops": [
+    {
+      "id": "kasaba",
+      "frame": [[0.42, 0.12, 0.36, 0.47], [0.47, 0.12, 0.26, 0.44]],
+      "tr": { "name": "Kasaba", "lines": ["Arkada karanlık", "bir kasaba,", "bir çan kulesi."], "body": "Kurşuna dizmeler 3 Mayıs sabahı, gün doğmadan yapıldı. Binaları tek tek tanımaya çalışanlar oldu; hiçbiri kesin değil." },
+      "en": { "name": "Town", "lines": ["Behind, a dark town", "and a bell tower."], "body": "The shootings took place before dawn on 3 May. Some have tried to name the buildings; none is certain." }
+    },
+    {
+      "id": "siradakiler",
+      "frame": [[0.33, 0.38, 0.3, 0.39], [0.34, 0.38, 0.24, 0.42]],
+      "tr": { "name": "Sıradakiler", "lines": ["Sırada bekleyenler", "yüzlerini kapatıyor."], "body": "Resim bir sıra gibi okunur: önde ölüler, ortada vurulanlar, arkada sırasını bekleyenler." },
+      "en": { "name": "Next", "lines": ["Those next in line", "hide their faces."], "body": "The picture is read as a queue: the dead in front, the men being shot, and behind them those waiting their turn." }
+    },
+    {
+      "id": "beyaz-gomlek",
+      "frame": [[0.16, 0.36, 0.32, 0.42], [0.19, 0.36, 0.25, 0.45]],
+      "tr": { "name": "Beyaz gömlek", "lines": ["Beyaz gömlekli adam", "kollarını açmış."], "body": "Avucunda çivi yarasına benzeyen bir iz var. Duruşu çoğunlukla İsa’nın çarmıha gerilişine bir gönderme diye okunur." },
+      "en": { "name": "White shirt", "lines": ["A man in white", "throws open his arms."], "body": "His palm bears a mark like a nail wound. His pose is often read as an echo of the Crucifixion." }
+    },
+    {
+      "id": "kesis",
+      "frame": [[0.12, 0.46, 0.3, 0.39], [0.15, 0.46, 0.25, 0.42]],
+      "tr": { "name": "Keşiş", "lines": ["Bir keşiş diz çökmüş,", "elleri kenetli."], "body": "Goya’nın kaynaklarından biri, beş keşişin kurşuna dizilişini gösteren 1813 tarihli bir baskı olabilir." },
+      "en": { "name": "Monk", "lines": ["A monk kneels,", "hands clasped."], "body": "One of Goya’s sources may have been a print of 1813 showing five monks being shot." }
+    },
+    {
+      "id": "olu",
+      "frame": [[0.05, 0.6, 0.36, 0.4], [0.1, 0.56, 0.3, 0.44]],
+      "tr": { "name": "Ölü", "lines": ["Önde, kanın içinde", "kolları açık", "bir ölü."], "body": "Goya’nın kurşuna dizmeleri kendi gözüyle görüp görmediği bilinmiyor. Gördüğünü anlatan hikâyeler sonradan ortaya çıktı." },
+      "en": { "name": "Dead", "lines": ["In front, in blood,", "a dead man", "with arms spread."], "body": "It is not known whether Goya saw the shootings himself. The stories that place him there came later." }
+    },
+    {
+      "id": "fener",
+      "frame": [[0.46, 0.5, 0.32, 0.42], [0.48, 0.5, 0.26, 0.44]],
+      "tr": { "name": "Fener", "lines": ["İki grubun arasında", "yerde bir fener."], "body": "Eski resimlerde böyle bir ışık çoğu zaman tanrısal varlığın işaretiydi. Bir okumaya göre burada yalnızca öldürmeyi aydınlatıyor." },
+      "en": { "name": "Lantern", "lines": ["Between the groups,", "a lantern", "on the ground."], "body": "In older painting, such light often stood for the divine. Here, one reading goes, it only lights the killing." }
+    },
+    {
+      "id": "askerler",
+      "frame": [[0.6, 0.36, 0.4, 0.52], [0.66, 0.36, 0.32, 0.56]],
+      "tr": { "name": "Askerler", "lines": ["Sırtı dönük askerler", "nişan almış."], "body": "Yüzleri görünmüyor. Prado onları bir öldürme makinesi olarak okur." },
+      "en": { "name": "Soldiers", "lines": ["Soldiers, backs", "turned, take aim."], "body": "Their faces are not shown. The Prado reads them as a killing machine." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Madrid, 3 Mayıs 1808,", "gün doğmadan."], "body": "Goya bu sahneyi altı yıl sonra, Fransızlar İspanya’dan çıktıktan sonra resmetti." },
+    "en": { "lines": ["Madrid, 3 May 1808,", "before dawn."], "body": "Goya painted the scene six years later, after the French had left Spain." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla üç başlıkta okunuyor.",
+      "items": [
+        { "h": "Kahramansız bir ölüm", "p": "Goya’dan önce savaş resimleri kahramanlığı öne çıkarırdı. Burada kurbanlar da katiller kadar adsız ve ölüm bir sıra hâlinde ilerliyor. Bu yüzden tablo, savaşın dehşetini anlatan ilk modern resimlerden biri sayılır." },
+        { "h": "Çarmıh", "p": "Kollarını açan adam, avucundaki yara benzeri izle birlikte İsa’ya benzetilir. Fener de İsa’yı tutuklayan askerlerin geleneksel aletidir. Ama burada bir mucize yok; ışık yalnızca kurşuna dizmeyi gösteriyor." },
+        { "h": "Sonraki resimler", "p": "Manet’nin İmparator Maximilian’ın İnfazı ve Picasso’nun Guernica’sı bu tabloya bağlanır. 2006’da Prado ve Reina Sofía, üçünü aynı salonda gösterdi." }
+      ]
+    },
+    "en": {
+      "statement": "The picture is usually read under three headings.",
+      "items": [
+        { "h": "Death without heroes", "p": "Before Goya, war painting dwelt on heroism. Here the victims are as anonymous as the killers, and death comes as a queue. That is why the picture is counted among the first modern images of the horror of war." },
+        { "h": "Crucifixion", "p": "The man with open arms and a wound-like mark in his palm is compared to Christ. The lantern was a traditional attribute of the soldiers who arrested Christ. But there is no miracle here: the light only shows the shooting." },
+        { "h": "Later paintings", "p": "Manet’s Execution of Emperor Maximilian and Picasso’s Guernica are both traced back to this picture. In 2006 the Prado and the Reina Sofía showed all three in one room." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Ayaklanmadan müzeye.",
+      "items": [
+        { "y": "1808", "p": "2 Mayıs’ta Madrid halkı Fransız işgaline karşı ayaklandı. Ertesi sabah, gün doğmadan, yüzlerce kişi kurşuna dizildi." },
+        { "y": "1814", "p": "Fransızlar gittikten sonra Goya, ayaklanmayı resmetmeyi geçici hükümete kendisi önerdi. Tablo, eşi 2 Mayıs 1808 ile birlikte yapıldı." },
+        { "y": "1938", "p": "İspanya İç Savaşı sırasında tabloyu taşıyan kamyon Benicarló’da kaza yaptı ve tablo hasar gördü. Son büyük restorasyonu 2008’de bitti." }
+      ]
+    },
+    "en": {
+      "statement": "From uprising to museum.",
+      "items": [
+        { "y": "1808", "p": "On 2 May the people of Madrid rose against the French occupation. The next morning, before dawn, hundreds were shot." },
+        { "y": "1814", "p": "After the French had gone, Goya himself proposed to the provisional government that he paint the uprising. The picture was made with its pair, The Second of May 1808." },
+        { "y": "1938", "p": "During the Spanish Civil War, the truck carrying it crashed at Benicarló and the canvas was damaged. Its last major restoration ended in 2008." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Madrid’deki Prado Müzesi’nde. Eşi 2 Mayıs 1808 de orada.",
+    "en": "It hangs today in the Museo del Prado, Madrid, as does its pair, The Second of May 1808."
+  },
+  "credits": {
+    "tr": "Tarama Prado’nun Google Earth için hazırladığı görüntüden, Wikimedia Commons üzerinden; kenardaki ince siyah pay kırpıldı; kamu malı. Bilgiler Prado’dan, Web Gallery of Art’tan, Türkçe, İngilizce ve İspanyolca Vikipedi’den.",
+    "en": "The scan is from the Prado’s images for Google Earth, via Wikimedia Commons, with the thin black margin trimmed; public domain. Facts from the Prado, the Web Gallery of Art, and the Turkish, English and Spanish Wikipedia."
+  },
+  "sources": [
+    "https://www.museodelprado.es/en/the-collection/art-work/the-3-of-may-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c",
+    "https://www.museodelprado.es/en/the-collection/art-work/wd/5e177409-2993-4240-97fb-847a02c6496c",
+    "https://www.museodelprado.es/en/easy-to-read/the-third-of-may-1808-or-the-executions-goya/9cd56487-45e7-5345-b265-f42ce572115a",
+    "https://www.wga.hu/html_m/g/goya/7/714goya.html",
+    "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
+    "https://tr.wikipedia.org/wiki/3_Mayıs_1808",
+    "https://es.wikipedia.org/wiki/El_3_de_mayo_en_Madrid",
+    "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+  ]
+}

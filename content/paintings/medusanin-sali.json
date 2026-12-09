@@ -1,0 +1,121 @@
+{
+  "id": "medusanin-sali",
+  "slug": { "tr": "medusanin-sali", "en": "the-raft-of-the-medusa" },
+  "year": 1818,
+  "date": { "tr": "1818–1819", "en": "1818–1819" },
+  "artist": "Théodore Géricault",
+  "title": { "tr": "Medusa’nın Salı", "en": "The Raft of the Medusa" },
+  "titleLines": { "tr": ["Medusa’nın", "Salı"], "en": ["The Raft of", "the Medusa"] },
+  "museum": { "tr": "Louvre Müzesi, Paris", "en": "Musée du Louvre, Paris" },
+  "palette": { "ground": "#0f0d0c", "paper": "#c6b294", "accent": "#d3a97c" },
+  "lead": {
+    "tr": "Théodore Géricault’nun 1818–1819 tarihli tablosu, yedi durakta.",
+    "en": "Théodore Géricault’s painting of 1818–1819, in seven stops."
+  },
+  "alt": {
+    "tr": "Théodore Géricault, Medusa’nın Salı, 1818–1819. Fırtınalı denizde, yelkeni şişmiş bir salın üstünde yarı çıplak adamlar. Önde ölüler ve ölmek üzere olanlar yatıyor; solda yaşlı bir adam dizlerinde bir cesetle oturuyor. Sağda adamlar birbirinin üstüne tırmanmış; en tepedeki, bir fıçının üstünde bir bez sallıyor. Ufukta minicik bir gemi.",
+    "en": "Théodore Géricault, The Raft of the Medusa, 1818–1819. Half-naked men on a raft with a billowing sail, in a stormy sea. The dead and dying lie in front; on the left an old man sits with a body across his knees. On the right men climb over one another; the one at the top, on a barrel, waves a cloth. A tiny ship is on the horizon."
+  },
+  "focus": "isaret",
+  "hero": { "frame": [[0.2, 0.1, 0.7, 0.7], [0.46, 0, 0.32, 1]] },
+  "stops": [
+    {
+      "id": "dalga",
+      "frame": [[0, 0.06, 0.32, 0.47], [0.03, 0.08, 0.26, 0.5]],
+      "tr": { "name": "Dalga", "lines": ["Yelken şişmiş,", "solda bir dalga", "kabarıyor."], "body": "Kurtarıldıkları sabah hava güneşli, deniz durgundu. Géricault sahneyi fırtınaya çevirdi." },
+      "en": { "name": "Wave", "lines": ["The sail fills;", "on the left,", "a wave rises."], "body": "On the morning of the rescue the sun was out and the sea was calm. Géricault painted a storm." }
+    },
+    {
+      "id": "direk",
+      "frame": [[0.36, 0.2, 0.33, 0.48], [0.4, 0.2, 0.27, 0.5]],
+      "tr": { "name": "Direk", "lines": ["Direğin dibinde,", "gölgede iki adam."], "body": "İkisi de kazadan sağ çıktı: cerrah Henri Savigny ve mühendis Alexandre Corréard. Géricault olayı onlardan dinledi." },
+      "en": { "name": "Mast", "lines": ["At the foot of the", "mast, two men", "in shadow."], "body": "Both survived the wreck: the surgeon Henri Savigny and the engineer Alexandre Corréard. Géricault heard the story from them." }
+    },
+    {
+      "id": "baba",
+      "frame": [[0.1, 0.46, 0.34, 0.5], [0.14, 0.46, 0.27, 0.52]],
+      "tr": { "name": "Baba", "lines": ["Yaşlı bir adam,", "dizlerinde ölü", "bir genç."], "body": "Ölü genellikle onun oğlu diye anlatılır. Figür, Dante’nin anlattığı Ugolino’ya bir gönderme olarak da okunur." },
+      "en": { "name": "Father", "lines": ["An old man, a dead", "youth across", "his knees."], "body": "The dead youth is usually described as his son. The figure is also read as a nod to Ugolino, from Dante." }
+    },
+    {
+      "id": "delacroix",
+      "frame": [[0.33, 0.52, 0.33, 0.48], [0.37, 0.5, 0.26, 0.5]],
+      "tr": { "name": "Delacroix", "lines": ["Ortada yüzüstü", "bir genç, kolu", "kalasa sarkmış."], "body": "Bu figüre genç ressam Eugène Delacroix poz verdi. Géricault arkadaşlarını model olarak kullanıyordu." },
+      "en": { "name": "Delacroix", "lines": ["Face down,", "an arm hanging", "over a beam."], "body": "The young painter Eugène Delacroix posed for this figure. Géricault used his friends as models." }
+    },
+    {
+      "id": "sal",
+      "frame": [[0.6, 0.52, 0.33, 0.48], [0.64, 0.5, 0.26, 0.5]],
+      "tr": { "name": "Sal", "lines": ["Halatla bağlı", "kalaslar, üstünde", "cesetler."], "body": "Géricault salın küçük bir maketini kazazedelerle birlikte yaptı. Kalasların arasındaki boşluklar bile tuvalde var." },
+      "en": { "name": "Raft", "lines": ["Planks lashed", "with rope,", "bodies across them."], "body": "Géricault built a scale model of the raft with survivors. Even the gaps between the planks are on the canvas." }
+    },
+    {
+      "id": "isaret",
+      "frame": [[0.53, 0.04, 0.33, 0.48], [0.57, 0.04, 0.26, 0.5]],
+      "tr": { "name": "İşaret", "lines": ["Bir fıçının üstünde", "bir adam bez", "sallıyor."], "body": "Modeli Haitili Joseph’ti. En tepeye siyah bir adamı koyması, Géricault’nun köleliğe karşı tavrı olarak okunur." },
+      "en": { "name": "Signal", "lines": ["On a barrel,", "a man waves", "a cloth."], "body": "The model was Joseph, from Haiti. Placing a Black man at the top is read as Géricault’s stand against slavery." }
+    },
+    {
+      "id": "gemi",
+      "frame": [[0.66, 0.16, 0.33, 0.48], [0.68, 0.15, 0.27, 0.5]],
+      "tr": { "name": "Gemi", "lines": ["Ufukta, güçlükle", "seçilen bir gemi."], "body": "Argus. Kazazedelerden birine göre gemi önce gözden kayboldu; iki saat sonra geri dönüp sağ kalanları kurtardı." },
+      "en": { "name": "Ship", "lines": ["On the horizon,", "a ship, barely", "visible."], "body": "The Argus. A survivor recalled that it vanished, then came back two hours later and rescued those still alive." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Salda yaklaşık", "150 kişi vardı;", "15’i sağ kaldı."], "body": "Méduse fırkateyni 1816 yazında Batı Afrika açıklarında karaya oturdu. Filikalara sığmayanlar bu sala bindirildi." },
+    "en": { "lines": ["About 150 people", "on the raft;", "15 survived."], "body": "The frigate Méduse ran aground off West Africa in the summer of 1816. Those who could not fit in the boats were put on this raft." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla üç başlıkta okunuyor.",
+      "items": [
+        { "h": "Skandal", "p": "Kaza, Bourbon yönetiminin atadığı ve yirmi yıldır neredeyse denize çıkmamış kaptanın beceriksizliğine bağlandı. Tablo bu yüzden monarşiye bir eleştiri olarak da okundu; eleştirmenler siyasi görüşlerine göre ikiye ayrıldı." },
+        { "h": "Kahramansız tarih", "p": "Tarih resmine özgü büyük boyutlar, ama ne kral ne savaş var: sıradan insanlar ve gazetelerden bilinen bir olay. Bu yüzden tablo, Fransız romantizminin başlangıç noktalarından sayılır." },
+        { "h": "Kararan boya", "p": "Géricault boyalarında bitüm kullandı. Bitüm ilk sürüldüğünde parlak durur, ama zamanla kararır ve kırışır. Tablonun geniş bölümlerinde ayrıntılar bugün güçlükle seçiliyor." }
+      ]
+    },
+    "en": {
+      "statement": "The picture is usually read under three headings.",
+      "items": [
+        { "h": "Scandal", "p": "The wreck was blamed on the captain, appointed by the restored Bourbons after hardly sailing in twenty years. The painting was read as a charge against the monarchy, and critics split along political lines." },
+        { "h": "History without heroes", "p": "It has the size of a history painting, but no king and no battle: ordinary people in an event from the newspapers. That is why it is counted among the starting points of French Romanticism." },
+        { "h": "Darkening paint", "p": "Géricault used bitumen, which looks rich when fresh but turns black and wrinkles over time. In large areas of the canvas, details can hardly be made out today." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Kazadan Louvre’a.",
+      "items": [
+        { "y": "1816", "p": "Méduse 2 Temmuz’da karaya oturdu. Sal, 17 Temmuz’da Argus tarafından bulundu." },
+        { "y": "1819", "p": "Tablo Salon’da “Bir Kaza Sahnesi” adıyla sergilendi. Ertesi yıl Londra’da gösterildi." },
+        { "y": "1824", "p": "Géricault öldü. Tablo aynı yıl Louvre için satın alındı." }
+      ]
+    },
+    "en": {
+      "statement": "From the wreck to the Louvre.",
+      "items": [
+        { "y": "1816", "p": "The Méduse ran aground on 2 July. On 17 July the Argus found the raft." },
+        { "y": "1819", "p": "Shown at the Salon as “Shipwreck Scene”. The next year it was shown in London." },
+        { "y": "1824", "p": "Géricault died. The same year the painting was bought for the Louvre." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Paris’teki Louvre Müzesi’nde.",
+    "en": "It hangs today in the Louvre, Paris."
+  },
+  "credits": {
+    "tr": "Taramanın kaynağı Wikimedia Commons’ta belirtilmemiş; kamu malı. Bilgiler Louvre’un koleksiyon kaydından ve sayfasından, Türkçe, İngilizce ve Fransızca Vikipedi’den.",
+    "en": "The scan is from Wikimedia Commons, where its source is not given; public domain. Facts from the Louvre’s collection record and website, and the Turkish, English and French Wikipedia."
+  },
+  "sources": [
+    "https://collections.louvre.fr/en/ark:/53355/cl010059199",
+    "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+    "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+    "https://fr.wikipedia.org/wiki/Le_Radeau_de_la_Méduse",
+    "https://tr.wikipedia.org/wiki/Medusa'nın_Salı",
+    "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+  ]
+}

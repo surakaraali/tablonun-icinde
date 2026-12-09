@@ -1,0 +1,121 @@
+{
+  "id": "yagmurlu-gun",
+  "slug": { "tr": "paris-sokagi-yagmurlu-gun", "en": "paris-street-rainy-day" },
+  "year": 1877,
+  "artist": "Gustave Caillebotte",
+  "title": { "tr": "Paris Sokağı; Yağmurlu Gün", "en": "Paris Street; Rainy Day" },
+  "titleLines": { "tr": ["Paris Sokağı;", "Yağmurlu Gün"], "en": ["Paris Street;", "Rainy Day"] },
+  "museum": { "tr": "Chicago Sanat Enstitüsü, Chicago", "en": "Art Institute of Chicago, Chicago" },
+  "palette": { "ground": "#2e2d22", "paper": "#e3dcc2", "accent": "#bdc6c5" },
+  "lead": {
+    "tr": "Gustave Caillebotte’un 1877 tarihli tablosu, yedi durakta.",
+    "en": "Gustave Caillebotte’s painting of 1877, in seven stops."
+  },
+  "alt": {
+    "tr": "Gustave Caillebotte, Paris Sokağı; Yağmurlu Gün, 1877. Yağmurda ıslak parke taşlı geniş bir kavşak; arkada sivri köşeli bir apartman. Ortada yeşil bir sokak feneri resmi ikiye bölüyor. Sağ önde, tek şemsiyenin altında kol kola yürüyen şık giyimli bir çift; şemsiyeli yayalar karşıdan karşıya geçiyor.",
+    "en": "Gustave Caillebotte, Paris Street; Rainy Day, 1877. A wide crossing paved with wet cobblestones, a wedge-shaped apartment block behind. A green street lamp splits the picture in two. In the right foreground a well-dressed couple walk arm in arm under one umbrella, while other people with umbrellas cross the street."
+  },
+  "focus": "cift",
+  "hero": { "frame": [[0.1, 0.15, 0.8, 0.7], [0.45, 0.05, 0.35, 0.9]] },
+  "stops": [
+    {
+      "id": "kavsak",
+      "frame": [[0.12, 0.04, 0.34, 0.44], [0.17, 0.04, 0.28, 0.50]],
+      "tr": { "name": "Kavşak", "lines": ["Uzakta sivri köşeli", "bir apartman."], "body": "Burası rue de Turin, rue de Moscou ve rue de Saint-Pétersbourg’un buluştuğu kavşak, Caillebotte’un evinin yakını." },
+      "en": { "name": "Crossing", "lines": ["In the distance,", "a wedge-shaped", "apartment block."], "body": "This is the crossing of the rue de Turin, rue de Moscou and rue de Saint-Pétersbourg, close to Caillebotte’s home." }
+    },
+    {
+      "id": "araba",
+      "frame": [[0.00, 0.34, 0.30, 0.42], [0.00, 0.34, 0.25, 0.44]],
+      "tr": { "name": "Araba", "lines": ["Bir şemsiye,", "kırmızı tekerlekli", "bir araba."], "body": "Bu geniş caddeler ve yeni apartmanlar o yıllarda yapılmıştı: İkinci İmparatorluk döneminde Paris dar sokaklardan bulvarlara geçti." },
+      "en": { "name": "Carriage", "lines": ["An umbrella,", "a carriage", "with red wheels."], "body": "These wide streets and new buildings were recent: under the Second Empire, Paris was rebuilt from narrow lanes into a city of boulevards." }
+    },
+    {
+      "id": "parke",
+      "frame": [[0.02, 0.58, 0.32, 0.42], [0.04, 0.54, 0.26, 0.46]],
+      "tr": { "name": "Parke", "lines": ["Islak parke taşları,", "köşede imza ve tarih."], "body": "Tablo 1877’de üçüncü izlenimci sergisinde gösterildi. Caillebotte o sırada 28 yaşındaydı." },
+      "en": { "name": "Cobbles", "lines": ["Wet cobblestones,", "a signature", "and a date."], "body": "The painting was shown at the third Impressionist exhibition in 1877. Caillebotte was 28 at the time." }
+    },
+    {
+      "id": "yaya",
+      "frame": [[0.30, 0.36, 0.26, 0.40], [0.31, 0.36, 0.24, 0.42]],
+      "tr": { "name": "Yaya", "lines": ["Başı önde bir adam", "yağmurda yürüyor."], "body": "Caillebotte bu tabloya kurşun kalem çizimler ve yağlı boya eskizlerle hazırlandı; bunların bir kısmı bugün de duruyor." },
+      "en": { "name": "Walker", "lines": ["A man walks", "in the rain,", "head down."], "body": "Caillebotte prepared the painting with pencil drawings and oil sketches, some of which survive." }
+    },
+    {
+      "id": "fener",
+      "frame": [[0.36, 0.00, 0.28, 0.42], [0.38, 0.00, 0.24, 0.44]],
+      "tr": { "name": "Fener", "lines": ["Yeşil bir fener", "resmi ikiye böler."], "body": "Fener resmi dikine ikiye ayırır; Smarthistory’ye göre ufuk çizgisiyle birlikte dört parçaya." },
+      "en": { "name": "Lamppost", "lines": ["A green lamppost", "splits the picture."], "body": "The lamppost cuts the picture in two; with the horizon, Smarthistory notes, it divides it into four." }
+    },
+    {
+      "id": "merdiven",
+      "frame": [[0.54, 0.26, 0.26, 0.36], [0.55, 0.26, 0.24, 0.42]],
+      "tr": { "name": "Merdiven", "lines": ["Arkada merdiven", "taşıyan bir adam."], "body": "Bir ev boyacısı: tablodaki az sayıdaki çalışan insandan biri." },
+      "en": { "name": "Ladder", "lines": ["Behind them, a man", "carries a ladder."], "body": "A house painter: one of the few working people in the picture." }
+    },
+    {
+      "id": "cift",
+      "frame": [[0.50, 0.32, 0.38, 0.50], [0.54, 0.30, 0.32, 0.56]],
+      "tr": { "name": "Çift", "lines": ["Tek şemsiye altında", "kol kola bir çift."], "body": "İkisi de modaya uygun giyinmiş: kadında kürk bir başlık, bir peçe ve bir küpe var." },
+      "en": { "name": "Couple", "lines": ["Under one umbrella,", "a couple arm in arm."], "body": "Both are dressed in the latest fashion: the woman wears a fur hat, a veil and an earring." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Yağmurlu bir gün,", "yeni bir şehir."], "body": "Kavşak bugün de yerinde, Paris’in 8. bölgesinde." },
+    "en": { "lines": ["A rainy day,", "a new city."], "body": "The crossing is still there, in Paris’s 8th arrondissement." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo yeni Paris’in bir resmi olarak okunuyor.",
+      "items": [
+        { "h": "Yeni şehir", "p": "İkinci İmparatorluk döneminde III. Napolyon ve Haussmann, Paris’i geniş bulvarlar ve yeni apartmanlarla yeniden kurdu. Caillebotte’un kavşağı bu dönüşümün yeni yüzünü gösterir." },
+        { "h": "Uzak duranlar", "p": "Art Institute figürlerin birbirine ilgisiz duruşunu vurgular. Öndeki çift bile resmin dışında kalan bir şeye bakıyor." },
+        { "h": "Gözlem ve kurgu", "p": "Art Institute tablonun gerçekçiliğini ve kurgusunu birlikte vurgular. Caillebotte kavşağı iki kaçış noktalı, titiz bir perspektifle kurdu." }
+      ]
+    },
+    "en": {
+      "statement": "The painting is read as a picture of the new Paris.",
+      "items": [
+        { "h": "A new city", "p": "Under the Second Empire, Napoleon III and Haussmann rebuilt Paris with wide boulevards and new apartment blocks. Caillebotte’s crossing shows the new face of that change." },
+        { "h": "Keeping apart", "p": "The Art Institute stresses how detached the figures are. Even the couple in front gaze at something outside the picture." },
+        { "h": "Seen and staged", "p": "The Art Institute points to the picture’s mix of realism and staging. Caillebotte built the crossing in careful two-point perspective." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Yeni bulvarlardan Chicago’ya.",
+      "items": [
+        { "y": "1852–70", "p": "İkinci İmparatorluk döneminde Paris geniş bulvarlarla yeniden kuruldu." },
+        { "y": "1877", "p": "Caillebotte tabloyu boyadı ve üçüncü izlenimci sergisinde gösterdi." },
+        { "y": "1964", "p": "Tablo Art Institute of Chicago’nun koleksiyonuna girdi." }
+      ]
+    },
+    "en": {
+      "statement": "From boulevards to Chicago.",
+      "items": [
+        { "y": "1852–70", "p": "Under the Second Empire, Paris was rebuilt around wide boulevards." },
+        { "y": "1877", "p": "Caillebotte painted the picture and showed it at the third Impressionist exhibition." },
+        { "y": "1964", "p": "The painting entered the collection of the Art Institute of Chicago." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Art Institute of Chicago’da.",
+    "en": "The painting hangs today in the Art Institute of Chicago."
+  },
+  "credits": {
+    "tr": "Tarama Google Arts & Culture’dan, Wikimedia Commons üzerinden; kamu malı. Bilgiler Art Institute of Chicago’nun sayfaları ve Caillebotte kataloğu, Smarthistory ve İngilizce Vikipedi’den.",
+    "en": "The scan is from Google Arts & Culture, via Wikimedia Commons; public domain. Facts from the Art Institute of Chicago’s pages and its Caillebotte catalogue, Smarthistory and the English Wikipedia."
+  },
+  "sources": [
+    "https://www.artic.edu/artworks/20684/paris-street-rainy-day",
+    "https://artsandculture.google.com/asset/5wEUCOlEf-EaVQ",
+    "https://www.artic.edu/digital-publications/44/caillebotte-paintings-and-drawings-at-the-art-institute-of-chicago",
+    "https://www.artic.edu/artworks/210484/study-for-paris-street-rainy-day",
+    "https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day",
+    "https://smarthistory.org/gustave-caillebotte-paris-street-rainy-day/",
+    "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "yilan-oynaticisi",
+  "slug": { "tr": "yilan-oynaticisi", "en": "the-snake-charmer" },
+  "year": 1879,
+  "date": { "tr": "y. 1879", "en": "c. 1879" },
+  "artist": "Jean-Léon Gérôme",
+  "title": { "tr": "Yılan Oynatıcısı", "en": "The Snake Charmer" },
+  "titleLines": { "tr": ["Yılan", "Oynatıcısı"], "en": ["The Snake", "Charmer"] },
+  "museum": { "tr": "Clark Art Institute, Williamstown", "en": "Clark Art Institute, Williamstown" },
+  "palette": { "ground": "#1b1811", "paper": "#cbe0dc", "accent": "#8fb8bf" },
+  "lead": {
+    "tr": "Jean-Léon Gérôme’un 1879 dolaylarında yaptığı tablo, yedi durakta.",
+    "en": "Jean-Léon Gérôme’s painting of about 1879, in seven stops."
+  },
+  "alt": {
+    "tr": "Jean-Léon Gérôme, Yılan Oynatıcısı, y. 1879. Mavi çinilerle kaplı yüksek bir duvarın önünde, küçük bir halının üstünde çıplak bir çocuk duruyor; bedenine bir yılan dolanmış. Sağında yaşlı bir adam flüt çalıyor. Solda duvarın dibine oturmuş silahlı adamlar onları izliyor.",
+    "en": "Jean-Léon Gérôme, The Snake Charmer, c. 1879. Before a high wall covered in blue tiles, a naked boy stands on a small rug with a snake coiled around his body. An old man plays a flute beside him. On the left, armed men sit along the wall and watch."
+  },
+  "focus": "yilan",
+  "hero": { "frame": [[0.1, 0.2, 0.8, 0.7], [0.5, 0.1, 0.2, 0.9]] },
+  "stops": [
+    {
+      "id": "cini",
+      "frame": [[0.00, 0.02, 0.32, 0.46], [0.02, 0.02, 0.26, 0.50]],
+      "tr": { "name": "Çiniler", "lines": ["Duvar baştan sona", "mavi çiniyle kaplı."], "body": "Çiniler İstanbul’daki Topkapı Sarayı’nın İznik çinilerine dayanır: Altın Yol’dan ve Bağdat Köşkü’nden." },
+      "en": { "name": "Tiles", "lines": ["A wall covered", "in blue tiles."], "body": "The tiles are based on Iznik panels in Istanbul’s Topkapı Palace, from the Golden Road and the Baghdad Kiosk." }
+    },
+    {
+      "id": "kalkan",
+      "frame": [[0.30, 0.12, 0.30, 0.44], [0.32, 0.14, 0.25, 0.50]],
+      "tr": { "name": "Kalkan", "lines": ["Duvarda bir kalkan,", "bir mızrak,", "sivri bir kemer."], "body": "Clark’ın kataloğu odayı Osmanlı Türkiyesi ile Mısır’ın karıştığı kurmaca bir mekân diye okur. Smarthistory de ayrıntıların farklı yerlerden geldiğini yazar." },
+      "en": { "name": "Shield", "lines": ["A shield on the wall,", "a spear,", "a pointed arch."], "body": "The Clark’s catalogue reads the room as a fictional blend of Ottoman Turkey and Egypt. Smarthistory also notes details taken from different places." }
+    },
+    {
+      "id": "seyirciler",
+      "frame": [[0.05, 0.44, 0.32, 0.44], [0.07, 0.42, 0.26, 0.50]],
+      "tr": { "name": "İzleyenler", "lines": ["Duvarın dibinde", "silahlı adamlar", "yere oturmuş."], "body": "Giysileri ve silahları birbirinden farklı: farklı yörelerden insanlar gibi giydirilmişler." },
+      "en": { "name": "Onlookers", "lines": ["Armed men", "sit on the floor", "along the wall."], "body": "Their clothes and weapons differ: they are dressed as men from different regions." }
+    },
+    {
+      "id": "sarikli",
+      "frame": [[0.30, 0.44, 0.30, 0.44], [0.33, 0.44, 0.25, 0.50]],
+      "tr": { "name": "Yaşlı adam", "lines": ["Yeşil sarıklı", "yaşlı bir adam,", "yanında bir kılıç."], "body": "Linda Nochlin 1983’te bu tabloyu 19. yüzyıl sömürgeci ideolojisinin görsel bir belgesi diye okudu." },
+      "en": { "name": "Elder", "lines": ["An old man", "in a green turban,", "a sword at his side."], "body": "In 1983 Linda Nochlin read the painting as a visual document of nineteenth-century colonialist ideology." }
+    },
+    {
+      "id": "yilan",
+      "frame": [[0.47, 0.28, 0.27, 0.40], [0.49, 0.28, 0.24, 0.46]],
+      "tr": { "name": "Yılan", "lines": ["Yılanın başı havada,", "gövdesi çocuğun", "omzunda."], "body": "Clark’ın kataloğunda görüşü aktarılan bir sürüngen uzmanına göre yılan en çok bir Güney Amerika boasına benziyor." },
+      "en": { "name": "Snake", "lines": ["The snake’s head up,", "its body coiled", "on the boy."], "body": "A herpetologist quoted in the Clark’s catalogue thought it looked most like a South American boa constrictor." }
+    },
+    {
+      "id": "cocuk",
+      "frame": [[0.50, 0.40, 0.30, 0.54], [0.52, 0.38, 0.26, 0.58]],
+      "tr": { "name": "Çocuk", "lines": ["Küçük bir halıda", "çıplak bir çocuk,", "sırtı bize dönük."], "body": "Çıplaklığı iki türlü okunur: Clark’ın kataloğuna göre hile olmadığını göstermek için, Smarthistory’ye göre izleyenlerin bakışı için." },
+      "en": { "name": "Boy", "lines": ["On a small rug,", "a naked boy,", "his back to us."], "body": "His nakedness is read two ways: by the Clark’s catalogue as proof against trickery, by Smarthistory as a display for the watching men." }
+    },
+    {
+      "id": "flut",
+      "frame": [[0.64, 0.46, 0.30, 0.46], [0.66, 0.46, 0.25, 0.50]],
+      "tr": { "name": "Flütçü", "lines": ["Yaşlı bir adam", "flüt çalıyor."], "body": "Gérôme’un satıcısı Goupil tabloyu 1880’de Amerikalı koleksiyoncu Albert Spencer’a sattı. Tablo o günden beri ABD’de." },
+      "en": { "name": "Flute player", "lines": ["An old man", "plays a flute."], "body": "Gérôme’s dealer Goupil sold the painting in 1880 to the American collector Albert Spencer. It has been in the United States ever since." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir gösteri,", "mavi bir duvar,", "bakan gözler."], "body": "Gérôme İstanbul’a ilk kez 1853’te geldi. Çiniler sarayın duvarlarından alındı; sahnenin kendisi ise birçok yerin karışımı diye okunur." },
+    "en": { "lines": ["A performance,", "a blue wall,", "watching eyes."], "body": "Gérôme first came to Istanbul in 1853. The tiles come from palace walls; the scene itself is read as a blend of many places." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo bugün çoğunlukla Şarkiyatçılık tartışmasıyla birlikte okunuyor.",
+      "items": [
+        { "h": "Kurmaca mekân", "p": "Clark’ın kataloğu odayı Osmanlı Türkiyesi ile Mısır’ın karıştığı kurmaca bir mekân sayar. Smarthistory’ye göre kemerli panolar bir mihrabı andırır ve bir camiyi düşündürür; böyle bir yerde bu gösteri pek olası değildir." },
+        { "h": "Belge görüntüsü", "p": "Linda Nochlin 1983 tarihli “Hayali Doğu” yazısında bu tabloyu ele aldı. Ona göre fotoğraf kadar titiz işçilik, uydurma bir sahneyi Doğu’nun gerçek bir görüntüsü gibi sunar." },
+        { "h": "Kitap kapağı", "p": "Edward Said’in 1978’de çıkan “Şarkiyatçılık” kitabı bu tabloyu kapağında kullandı. Kitap, Batı’nın Doğu’yu nasıl anlattığını inceler ve eleştirir." }
+      ]
+    },
+    "en": {
+      "statement": "Today the painting is mostly read within the debate on Orientalism.",
+      "items": [
+        { "h": "An invented room", "p": "The Clark’s catalogue treats the room as a fictional blend of Ottoman Turkey and Egypt. Smarthistory notes that the arched panels recall a mihrab and suggest a mosque, an unlikely place for such a show." },
+        { "h": "Looking like evidence", "p": "Linda Nochlin discussed the painting in her 1983 essay “The Imaginary Orient”. In her reading, its near-photographic finish presents an invented scene as a true picture of the East." },
+        { "h": "A book cover", "p": "Edward Said’s “Orientalism”, published in 1978, used the painting on its cover. The book examines and criticises how the West has described the East." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Paris’ten Williamstown’a.",
+      "items": [
+        { "y": "y. 1879", "p": "Gérôme tabloyu boyadı; ertesi yıl satıcısı Goupil aracılığıyla bir Amerikan koleksiyonuna girdi." },
+        { "y": "1942", "p": "Koleksiyoncu Robert Sterling Clark tabloyu satın aldı." },
+        { "y": "1955", "p": "Tablo o yıldan beri Williamstown’daki Clark Art Institute’ta." }
+      ]
+    },
+    "en": {
+      "statement": "From Paris to Williamstown.",
+      "items": [
+        { "y": "c. 1879", "p": "Gérôme painted the picture; the next year his dealer Goupil sold it to an American collector." },
+        { "y": "1942", "p": "The collector Robert Sterling Clark bought it." },
+        { "y": "1955", "p": "It has been at the Clark Art Institute in Williamstown ever since." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Williamstown’daki (Massachusetts) Clark Art Institute’ta.",
+    "en": "The painting hangs today in the Clark Art Institute, Williamstown, Massachusetts."
+  },
+  "credits": {
+    "tr": "Tarama Wikimedia Commons’tan; sayfada kaynak olarak Clark Art Institute, Bridgeman ve ArtDaily gösteriliyor; kamu malı. Bilgiler Clark’ın koleksiyon kaydı ve kataloğu, Pera Müzesi, Smarthistory ve İngilizce Vikipedi’den.",
+    "en": "The scan is from Wikimedia Commons, which lists the Clark Art Institute, Bridgeman and ArtDaily as sources; public domain. Facts from the Clark’s collection record and catalogue, the Pera Museum, Smarthistory and the English Wikipedia."
+  },
+  "sources": [
+    "https://www.clarkart.edu/ArtPiece/Detail/Snake-Charmer",
+    "https://media.clarkart.edu/1955.51_EuroCat.pdf",
+    "https://en.wikipedia.org/wiki/The_Snake_Charmer",
+    "https://en.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me",
+    "https://www.peramuseum.org/blog/jean-leon-gerome-cultural-interactions-in-the-age-of-change/1549",
+    "https://smarthistory.org/jean-leon-gerome-snake-charmer/",
+    "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Le_charmeur_de_serpents.jpg"
+  ]
+}

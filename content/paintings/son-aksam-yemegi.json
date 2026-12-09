@@ -1,0 +1,123 @@
+{
+  "id": "son-aksam-yemegi",
+  "slug": { "tr": "son-aksam-yemegi", "en": "the-last-supper" },
+  "year": 1495,
+  "date": { "tr": "y. 1495–1498", "en": "c. 1495–1498" },
+  "artist": "Leonardo da Vinci",
+  "title": { "tr": "Son Akşam Yemeği", "en": "The Last Supper" },
+  "titleLines": { "tr": ["Son Akşam", "Yemeği"], "en": ["The Last", "Supper"] },
+  "museum": { "tr": "Santa Maria delle Grazie, Milano", "en": "Santa Maria delle Grazie, Milan" },
+  "palette": { "ground": "#2b1c10", "paper": "#e1ddce", "accent": "#d2866a" },
+  "lead": {
+    "tr": "Leonardo da Vinci’nin Milano’daki duvar resmi, yedi durakta.",
+    "en": "Leonardo da Vinci’s wall painting in Milan, in seven stops."
+  },
+  "alt": {
+    "tr": "Leonardo da Vinci, Son Akşam Yemeği, y. 1495–1498. Uzun bir masanın arkasında, yüzü bize dönük on üç kişi oturuyor. Ortada kollarını açmış İsa, arkasında üç pencere ve dışarıda bir manzara. İki yanında havariler üçerli gruplar hâlinde birbirine dönmüş, el kol hareketleriyle konuşuyor. Masanın altında, ortada, sonradan açılmış bir kapının kemerli izi.",
+    "en": "Leonardo da Vinci, The Last Supper, c. 1495–1498. Thirteen men sit behind a long table, facing us. In the centre is Jesus, arms spread, with three windows and a landscape behind him. On either side the apostles turn to one another in groups of three, talking and gesturing. Under the table, in the middle, is the arched trace of a door cut in later."
+  },
+  "focus": "yahuda",
+  "hero": { "frame": [[0, 0.3, 1, 0.5], [0.35, 0, 0.3, 1]] },
+  "stops": [
+    {
+      "id": "sol-uc",
+      "frame": [[0.04, 0.36, 0.25, 0.48], [0.05, 0.36, 0.24, 0.56]],
+      "tr": { "name": "Sol uç", "lines": ["Masanın sol ucunda", "üç havari, biri", "ellerini kaldırmış."], "body": "Soldan: Bartalmay, Küçük Yakup ve Andreas. İsa, aralarından birinin ona ihanet edeceğini az önce söyledi." },
+      "en": { "name": "Left end", "lines": ["At the left end,", "three apostles;", "one raises his hands."], "body": "From the left: Bartholomew, James the Less and Andrew. Jesus has just said that one of them will betray him." }
+    },
+    {
+      "id": "yahuda",
+      "frame": [[0.17, 0.34, 0.235, 0.45], [0.17, 0.32, 0.235, 0.56]],
+      "tr": { "name": "Yahuda", "lines": ["Gölgede bir yüz,", "elinde bir kese."], "body": "Yüzü gölgede kalan tek havari Yahuda. Kese, ihanetin karşılığı olan otuz gümüşü hatırlatır." },
+      "en": { "name": "Judas", "lines": ["A face in shadow,", "a purse in hand."], "body": "Judas, the only apostle whose face is in shadow. The purse recalls the thirty pieces of silver he was paid." }
+    },
+    {
+      "id": "petrus",
+      "frame": [[0.23, 0.34, 0.235, 0.45], [0.23, 0.32, 0.235, 0.56]],
+      "tr": { "name": "Petrus", "lines": ["Beyaz saçlı Petrus", "Yuhanna’ya eğilmiş."], "body": "Elindeki bıçak, İsa yakalanırken Petrus’un bir askerin kulağını keseceği anı haber verir." },
+      "en": { "name": "Peter", "lines": ["White-haired Peter", "leans to John."], "body": "The knife in his hand looks ahead to Jesus’s arrest, when Peter cuts off a soldier’s ear." }
+    },
+    {
+      "id": "isa",
+      "frame": [[0.37, 0.34, 0.26, 0.50], [0.385, 0.34, 0.235, 0.56]],
+      "tr": { "name": "İsa", "lines": ["Ortada İsa,", "kolları masaya", "açılmış."], "body": "Resmin perspektif çizgileri İsa’nın başında birleşir. Gövdesi bir üçgen çizer." },
+      "en": { "name": "Jesus", "lines": ["Jesus at the centre,", "arms spread", "on the table."], "body": "The painting’s lines of perspective meet at his head. His body forms a triangle." }
+    },
+    {
+      "id": "kapi",
+      "frame": [[0.36, 0.52, 0.28, 0.48], [0.38, 0.44, 0.24, 0.56]],
+      "tr": { "name": "Kapı", "lines": ["Masanın altında,", "kemerli bir kapının", "izi."], "body": "Kapı 17. yüzyılda açıldı ve İsa’nın ayaklarını götürdü. Ayaklar, Leonardo’nun öğrencilerinin yaptığı bir kopyada duruyor." },
+      "en": { "name": "Door", "lines": ["Under the table,", "the trace of", "an arched door."], "body": "The door was cut in the 17th century and took Jesus’s feet with it. They survive in a copy by Leonardo’s pupils." }
+    },
+    {
+      "id": "tomas",
+      "frame": [[0.49, 0.34, 0.24, 0.46], [0.50, 0.34, 0.235, 0.56]],
+      "tr": { "name": "Tomas", "lines": ["İsa’nın arkasında", "havaya kalkmış", "bir parmak."], "body": "Tomas’ın parmağı. Dirilişten şüphe edip İsa’nın yaralarına dokunacağı anı haber verir diye okunur." },
+      "en": { "name": "Thomas", "lines": ["Behind Jesus,", "a finger raised."], "body": "Thomas’s finger. It is read as a sign of his later doubt, when he touches the wounds of the risen Jesus." }
+    },
+    {
+      "id": "sag-uc",
+      "frame": [[0.73, 0.38, 0.26, 0.48], [0.745, 0.38, 0.24, 0.56]],
+      "tr": { "name": "Sağ uç", "lines": ["Sağ uçta üç havari", "kendi aralarında", "konuşuyor."], "body": "Soldan: Matta, Taday ve Simun. Matta’nın elleri İsa’yı gösteriyor, yüzü ise öbür ikisine dönük." },
+      "en": { "name": "Right end", "lines": ["At the right end,", "three apostles", "talk it over."], "body": "From the left: Matthew, Thaddeus and Simon. Matthew’s hands point to Jesus while he turns to the other two." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["On üç kişi,", "bir masa, bir an."], "body": "Leonardo fresk yerine kuru duvara boyadı. Resim, bitmesinden kısa süre sonra bozulmaya başladı." },
+    "en": { "lines": ["Thirteen men,", "one table,", "one moment."], "body": "Leonardo painted on a dry wall instead of in fresco. The picture began to decay soon after it was finished." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Duvar resmi çoğunlukla üç başlıkta anlatılır.",
+      "items": [
+        { "h": "An", "p": "Leonardo, İsa’nın havarilerinden birinin ona ihanet edeceğini söylediği anın hemen sonrasını resmetti. On iki havari üçerli dört grup oluşturuyor; her biri haberi başka bir el ve yüz hareketiyle karşılıyor." },
+        { "h": "Kuru duvar", "p": "Fresk, yaş sıvaya boyanır ve sıvayla birlikte kurur. Leonardo bunun yerine kuru duvara boyadı. Boya duvara iyi tutunmadı; resim kısa sürede dökülmeye başladı ve yüzyıllar boyunca defalarca onarıldı." },
+        { "h": "Bomba ve onarım", "p": "Ağustos 1943’te bir bomba manastırı vurdu ve yemekhanenin çatısını yıktı. Resimli duvar kum torbalarının arkasında ayakta kaldı. Yaklaşık yirmi yıl süren son büyük onarım 1999’da bitti." }
+      ]
+    },
+    "en": {
+      "statement": "The painting is usually told under three headings.",
+      "items": [
+        { "h": "The moment", "p": "Leonardo painted the moment just after Jesus says that one of his apostles will betray him. The twelve fall into four groups of three, and each man meets the news with a different gesture and face." },
+        { "h": "A dry wall", "p": "Fresco is painted into wet plaster and dries with it. Leonardo painted on a dry wall instead. The paint did not hold well; it began to flake soon after, and the picture has been restored many times over the centuries." },
+        { "h": "Bomb and repair", "p": "In August 1943 a bomb struck the convent and brought down the refectory roof. The painted wall, shielded by sandbags, survived. The last major restoration took about twenty years and ended in 1999." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Beş yüzyıl, tek bir duvar.",
+      "items": [
+        { "y": "1498", "p": "Leonardo, Milano Dükü Ludovico Sforza için yaptığı resmi bitirdi." },
+        { "y": "1943", "p": "Bir bomba yemekhanenin çatısını yıktı; resimli duvar kum torbalarıyla korunmuştu." },
+        { "y": "1999", "p": "Yaklaşık yirmi yıl süren onarım tamamlandı." }
+      ]
+    },
+    "en": {
+      "statement": "Five centuries, one wall.",
+      "items": [
+        { "y": "1498", "p": "Leonardo finished the painting for Ludovico Sforza, Duke of Milan." },
+        { "y": "1943", "p": "A bomb brought down the refectory roof; the painted wall had been shielded with sandbags." },
+        { "y": "1999", "p": "A restoration of about twenty years was completed." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Resim bugün de Milano’da, Santa Maria delle Grazie’nin eski yemekhanesinde; ziyaret randevuyla ve 15 dakika.",
+    "en": "The painting is still in the former refectory of Santa Maria delle Grazie, Milan; visits are booked ahead and last 15 minutes."
+  },
+  "credits": {
+    "tr": "Taramanın kaynağı Wikimedia Commons’ta bilinmiyor; resmin 1999 onarımından sonraki hâlini gösteriyor. Kamu malı. Bilgiler Cenacolo Vinciano Müzesi’nin sitesinden, Royal Academy’nin Google Arts & Culture anlatısından, The Art Newspaper’dan ve Türkçe, İngilizce ve İtalyanca Vikipedi’den.",
+    "en": "The scan’s source is unknown on Wikimedia Commons; it shows the painting after the 1999 restoration. Public domain. Facts from the Cenacolo Vinciano museum’s site, the Royal Academy’s Google Arts & Culture story, The Art Newspaper, and the Turkish, English and Italian Wikipedia."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+    "https://tr.wikipedia.org/wiki/Son_Akşam_Yemeği_(tablo)",
+    "https://it.wikipedia.org/wiki/Ultima_Cena_(Leonardo)",
+    "https://artsandculture.google.com/story/explore-the-last-supper/sAKCB2AzvHUmKQ",
+    "https://www.theartnewspaper.com/1995/04/01/leonardo-flattened-by-heated-metal-rollers-a-short-history-of-the-many-abuses-suffered-by-the-last-supper",
+    "https://cenacolovinciano.org/en/",
+    "https://en.wikipedia.org/wiki/Fresco",
+    "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg"
+  ]
+}

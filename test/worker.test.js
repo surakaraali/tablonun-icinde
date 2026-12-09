@@ -11,12 +11,13 @@ function env(extra = {}) {
   return {
     db,
     IP_SALT: 'test',
-    DB: { prepare: (sql) => ({ bind: (...args) => ({ first: async () => db.prepare(sql).get(...args) ?? null }) }) },
+    DB: { prepare: (sql) => ({ bind: (...args) => ({ first: async () => db.prepare(sql).get(...args) ?? null, run: async () => db.prepare(sql).run(...args) }) }) },
     ...extra,
   };
 }
 
-const ctx = { waitUntil: () => {} };
+const waits = [];
+const ctx = { waitUntil: (p) => waits.push(p) };
 const post = (e, path, body, { ip = '88.230.1.2', origin = 'https://site.test', type = 'application/json' } = {}) =>
   worker.fetch(new Request(`https://site.test${path}`, {
     method: 'POST',
@@ -89,4 +90,28 @@ test('a message email can be answered with Reply', () => {
 test('everything outside /api/ is the static site', async () => {
   const res = await worker.fetch(new Request('https://site.test/en/'), { ASSETS: { fetch: async () => new Response('page') } }, ctx);
   assert.equal(await res.text(), 'page');
+});
+
+test('only the two form names reach a form, not names every object has', async () => {
+  const e = env();
+  for (const name of ['__proto__', 'constructor', 'toString', 'hasOwnProperty']) {
+    assert.equal((await post(e, `/api/${name}`, message)).status, 404, name);
+  }
+});
+
+test('an apostrophe before the @ and a long message of curly quotes both get through', async () => {
+  const e = env();
+  assert.equal((await post(e, '/api/messages', { ...message, email: "o'brien@example.com" })).status, 201);
+  assert.equal((await post(e, '/api/messages', { ...message, message: '“'.repeat(2900) })).status, 201);
+});
+
+test('the ip hash is blanked once its hour is over', async () => {
+  const e = env();
+  e.db.prepare("INSERT INTO messages (name, email, message, lang, ip_hash, created_at) VALUES ('Old', 'o@e.com', 'Eski mesaj', 'tr', 'abc', ?)").run(Date.now() - 2 * 3_600_000);
+  waits.length = 0;
+  assert.equal((await post(e, '/api/messages', message)).status, 201);
+  await Promise.all(waits);
+  const rows = e.db.prepare('SELECT name, ip_hash FROM messages ORDER BY id').all();
+  assert.equal(rows[0].ip_hash, '');
+  assert.notEqual(rows[1].ip_hash, '');
 });

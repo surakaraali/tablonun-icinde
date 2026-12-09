@@ -1,0 +1,129 @@
+{
+  "id": "atina-okulu",
+  "slug": { "tr": "atina-okulu", "en": "the-school-of-athens" },
+  "year": 1509,
+  "date": { "tr": "1509–1511", "en": "1509–1511" },
+  "artist": { "tr": "Raffaello", "en": "Raphael" },
+  "title": { "tr": "Atina Okulu", "en": "The School of Athens" },
+  "titleLines": { "tr": ["Atina", "Okulu"], "en": ["The School", "of Athens"] },
+  "museum": { "tr": "Stanza della Segnatura, Vatikan", "en": "Stanza della Segnatura, Vatican" },
+  "palette": { "ground": "#2e1806", "paper": "#e2d8af", "accent": "#eaa075" },
+  "lead": {
+    "tr": "Raffaello’nun Vatikan’daki freski, yedi durakta.",
+    "en": "Raphael’s fresco in the Vatican, in seven stops."
+  },
+  "alt": {
+    "tr": "Raffaello, Atina Okulu, 1509–1511. Yarım daire biçimli bir duvarda, kemerli ve tonozlu büyük bir yapının içinde toplanmış filozoflar. Ortada, merdivenin tepesinde iki yaşlı adam yan yana yürüyor: biri yukarıyı gösteriyor, öteki elini yere doğru uzatmış. Çevrelerinde konuşan, yazan, okuyan, çizen kalabalıklar; merdivende yarı çıplak bir adam uzanmış. İki yandaki nişlerde birer heykel. Taramada freskin altındaki boyalı duvar ve bir kapı da görülüyor.",
+    "en": "Raphael, The School of Athens, 1509–1511. On a half-round wall, philosophers gather inside a great vaulted building. In the centre, at the top of the steps, two old men walk side by side: one points up, the other holds his hand out, palm down. Around them groups talk, write, read and draw; a half-dressed man lies on the steps. A statue stands in a niche on each side. The scan also shows the painted wall and a door below the fresco."
+  },
+  "focus": "platon-aristoteles",
+  "hero": { "frame": [[0.1, 0.2, 0.82, 0.6], [0.33, 0.1, 0.36, 0.8]] },
+  "stops": [
+    {
+      "id": "apollon",
+      "frame": [[0.12, 0.10, 0.24, 0.31], [0.13, 0.08, 0.24, 0.38]],
+      "tr": { "name": "Apollon", "lines": ["Solda bir nişte", "lirli bir heykel."], "body": "Apollon. Karşısındaki nişte Minerva duruyor; ikisi birlikte özgür sanatları temsil eder diye okunur." },
+      "en": { "name": "Apollo", "lines": ["A statue with", "a lyre, in a niche", "on the left."], "body": "Apollo, with Minerva in the niche opposite. Together they are read as standing for the liberal arts." }
+    },
+    {
+      "id": "pisagor",
+      "frame": [[0.17, 0.46, 0.24, 0.31], [0.17, 0.42, 0.24, 0.38]],
+      "tr": { "name": "Pisagor", "lines": ["Bir adam kitabına", "yazıyor, önünde", "bir levha."], "body": "Pisagor diye tanınır. Önündeki levhada müzikteki aralıkların oranları çizili." },
+      "en": { "name": "Pythagoras", "lines": ["A man writes", "in a book, a tablet", "held before him."], "body": "He is identified as Pythagoras. The tablet before him sets out the ratios of musical intervals." }
+    },
+    {
+      "id": "herakleitos",
+      "frame": [[0.34, 0.50, 0.24, 0.30], [0.35, 0.42, 0.24, 0.38]],
+      "tr": { "name": "Herakleitos", "lines": ["Mermere yaslanmış,", "tek başına", "yazıyor."], "body": "Herakleitos; yüzü Michelangelo’ya benzetilir. Bu figür freske sonradan eklendi." },
+      "en": { "name": "Heraclitus", "lines": ["Leaning on marble,", "a man writes", "alone."], "body": "Heraclitus, often given Michelangelo’s face. The figure was added to the fresco later." }
+    },
+    {
+      "id": "platon-aristoteles",
+      "frame": [[0.39, 0.36, 0.25, 0.32], [0.40, 0.34, 0.24, 0.38]],
+      "tr": { "name": "Platon, Aristoteles", "lines": ["Biri yukarıyı", "gösteriyor, öteki", "elini yere uzatmış."], "body": "Platon’un elinde Timaios, Aristoteles’in elinde Etik var. Platon’un yüzü Leonardo da Vinci’ye benzetilir." },
+      "en": { "name": "Plato, Aristotle", "lines": ["One points up,", "the other holds", "his hand out flat."], "body": "Plato holds his Timaeus, Aristotle his Ethics. Plato is often thought to have Leonardo da Vinci’s face." }
+    },
+    {
+      "id": "diyojen",
+      "frame": [[0.47, 0.50, 0.24, 0.30], [0.48, 0.42, 0.24, 0.38]],
+      "tr": { "name": "Diyojen", "lines": ["Merdivende yarı", "çıplak bir adam", "uzanmış."], "body": "Kinik filozof Diyojen diye tanınır. Yanında bir kâseyle basamaklara yayılmış." },
+      "en": { "name": "Diogenes", "lines": ["On the steps,", "a half-dressed man", "lies back."], "body": "He is identified as Diogenes, the Cynic philosopher, sprawled on the steps with a bowl beside him." }
+    },
+    {
+      "id": "oklid",
+      "frame": [[0.66, 0.50, 0.24, 0.30], [0.67, 0.42, 0.24, 0.38]],
+      "tr": { "name": "Öklid", "lines": ["Eğilmiş bir adam", "pergelle bir şekil", "çiziyor."], "body": "Öklid diye tanınır. Vasari’ye göre yüzü mimar Bramante’ninki." },
+      "en": { "name": "Euclid", "lines": ["A man bends", "to draw a figure", "with compasses."], "body": "He is identified as Euclid. According to Vasari, he has the face of the architect Bramante." }
+    },
+    {
+      "id": "raffaello",
+      "frame": [[0.74, 0.40, 0.24, 0.31], [0.75, 0.38, 0.24, 0.38]],
+      "tr": { "name": "Raffaello", "lines": ["En sağda, siyah", "bereli bir genç", "bize bakıyor."], "body": "Raffaello’nun kendi portresi. Yanında, sırtı bize dönük, elinde yer küresiyle Batlamyus duruyor." },
+      "en": { "name": "Raphael", "lines": ["Far right, a young", "man in a black cap", "looks out at us."], "body": "Raphael’s self-portrait. Beside him, his back to us, Ptolemy holds a globe of the earth." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Kemerlerin altında", "filozoflar."], "body": "Yapı, Bramante’nin yeni Aziz Petrus Bazilikası tasarımını andırır. Raffaello burada çalışırken Michelangelo yakındaki Sistina Şapeli’ni boyuyordu." },
+    "en": { "lines": ["Under the arches,", "the philosophers."], "body": "The building recalls Bramante’s design for the new St Peter’s. While Raphael worked here, Michelangelo was painting the Sistine Chapel nearby." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Fresk çoğunlukla üç başlıkta okunur.",
+      "items": [
+        { "h": "Felsefenin duvarı", "p": "Stanza della Segnatura’nın dört duvarı dört bilgi alanına ayrılmış: ilahiyat, felsefe, şiir ve hukuk. Atina Okulu felsefeye ayrılan duvar: antik çağın filozoflarını, matematikçilerini ve bilginlerini bir araya getirir." },
+        { "h": "Gök ve yer", "p": "Platon yukarıyı, Aristoteles yeri gösterir. Yaygın bir okumaya göre bu, ikisinin düşüncesini özetler: Platon için asıl gerçeklik değişmeyen, ölümsüz olandır; Aristoteles için duyularla bildiğimiz dünya." },
+        { "h": "Tanıdık yüzler", "p": "Bazı filozoflara Raffaello’nun çağdaşlarının yüzleri verildiği düşünülür: Platon’a Leonardo’nunki, Herakleitos’a Michelangelo’nunki, Öklid’e Bramante’ninki. Raffaello kendini de en sağa, bize bakan bir genç olarak koydu." }
+      ]
+    },
+    "en": {
+      "statement": "The fresco is usually read under three headings.",
+      "items": [
+        { "h": "Philosophy’s wall", "p": "The four walls of the Stanza della Segnatura are given to four fields of knowledge: theology, philosophy, poetry and law. The School of Athens is the wall of philosophy, gathering the philosophers, mathematicians and scientists of antiquity." },
+        { "h": "Heaven and earth", "p": "Plato points up, Aristotle down to the earth. A common reading sees their two philosophies in this: for Plato the true reality is eternal and unchanging, for Aristotle it is the world we know through the senses." },
+        { "h": "Familiar faces", "p": "Some of the philosophers are thought to wear the faces of Raphael’s contemporaries: Leonardo’s for Plato, Michelangelo’s for Heraclitus, Bramante’s for Euclid. Raphael put himself in too, at the far right, a young man looking out at us." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "İki yıl, bir duvar.",
+      "items": [
+        { "y": "1509", "p": "Raffaello, Papa II. Julius’un Vatikan’daki odalarını boyuyor. Atina Okulu, boyanan ilk oda olan Stanza della Segnatura’da." },
+        { "y": "1511", "p": "Fresk tamamlandı. Herakleitos figürü sonradan eklenmişti." },
+        { "y": "1520", "p": "Raffaello 37 yaşında Roma’da öldü." }
+      ]
+    },
+    "en": {
+      "statement": "Two years, one wall.",
+      "items": [
+        { "y": "1509", "p": "Raphael is painting Pope Julius II’s rooms in the Vatican. The School of Athens is in the first one decorated, the Stanza della Segnatura." },
+        { "y": "1511", "p": "The fresco was finished. The figure of Heraclitus had been added late." },
+        { "y": "1520", "p": "Raphael died in Rome, aged 37." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Fresk bugün Vatikan Müzeleri’nin Raffaello Odaları’nda, Stanza della Segnatura’da.",
+    "en": "The fresco is in the Stanza della Segnatura, one of the Raphael Rooms of the Vatican Museums."
+  },
+  "credits": {
+    "tr": "Tarama vatican.va’daki görüntülerden birleştirilmiş, Wikimedia Commons üzerinden; kamu malı. Bilgiler Vatikan Müzeleri’nin sayfalarından, Royal Collection Trust’tan, Web Gallery of Art’tan, Smarthistory’den, Güney Kaliforniya Üniversitesi’nin Digital Stanza della Segnatura projesinden ve Türkçe ile İngilizce Vikipedi’den.",
+    "en": "The scan is stitched together from images on vatican.va, via Wikimedia Commons; public domain. Facts from the Vatican Museums’ pages, the Royal Collection Trust, the Web Gallery of Art, Smarthistory, the University of Southern California’s Digital Stanza della Segnatura, and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html",
+    "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html",
+    "https://www.wga.hu/html_m/r/raphael/4stanze/1segnatu/1/athens.html",
+    "https://albert.rct.uk/collections/raphael-collection/vatican-frescoes/euclid-instructing-his-pupils",
+    "https://albert.rct.uk/collections/raphael-collection/vatican-frescoes/the-school-of-athens-with-key-to-identification",
+    "https://courses.lumenlearning.com/suny-arthistory2/chapter/school-of-athens/",
+    "https://scalar.usc.edu/works/digital-stanza-della-segnatura/lyre-space",
+    "https://en.wikipedia.org/wiki/The_School_of_Athens",
+    "https://en.wikipedia.org/wiki/Stanza_della_Segnatura",
+    "https://tr.wikipedia.org/wiki/Atina_Okulu",
+    "https://en.wikipedia.org/wiki/Diogenes",
+    "https://en.wikipedia.org/wiki/Raphael",
+    "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+    "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+  ]
+}

@@ -1,5 +1,5 @@
 -- Visitors' painting suggestions and messages. ip_hash is a salted SHA-256 of the IP,
--- kept only for the hourly limit; the real address cannot be recovered from it.
+-- kept only for the hourly limit: the worker blanks it once the hour is over.
 
 CREATE TABLE suggestions (
   id         INTEGER PRIMARY KEY AUTOINCREMENT,

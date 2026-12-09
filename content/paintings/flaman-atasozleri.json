@@ -15,6 +15,7 @@
     "tr": "Yaşlı Pieter Bruegel, Flaman Atasözleri, 1559. Nehir kıyısındaki bir köyde onlarca insan atasözlerini harfi harfine canlandırıyor. Ortada kırmızı elbiseli bir kadın, yaşlı kocasına mavi bir pelerin geçiriyor.",
     "en": "Pieter Bruegel the Elder, Netherlandish Proverbs, 1559. In a riverside village, dozens of people act out proverbs word for word. At the centre a woman in red puts a blue cloak over her old husband."
   },
+  "focus": "kure",
   "hero": { "frame": [[0, 0.1, 1, 0.8], [0.29, 0, 0.33, 1]] },
   "stops": [
     {

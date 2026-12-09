@@ -13,11 +13,12 @@ from pathlib import Path
 
 GROW = 1.35        # a stop's crop is this much larger than its frames, so the sharp area spills past them
 LONG_SIDE = 2400   # px, long side of a stop's crop
+SMALL_LONG = 1400  # px, the same for focus-s.webp, which phones load on the home page
 BASE_SHORT = 1400  # px, short side of the base image the whole painting is drawn from
 BASE_LONG = 2800   # px, the base's long side is capped here
 THUMB_LONG = 960   # px, home page picture
 HERO_WIDTH = 2560  # px, width of the opening's sharp band
-RESERVED = {"base", "thumb", "hero"}
+RESERVED = {"base", "thumb", "hero", "focus-s"}
 
 
 def run(*args):
@@ -98,6 +99,9 @@ def main(ids):
         for stop in painting["stops"]:
             assert stop["id"] not in RESERVED, f"{pid}: stop id {stop['id']} is reserved"
             crops[stop["id"]] = cut(scan, grown(stop["frame"]), W, H, out / f"{stop['id']}.webp", LONG_SIDE)
+        # a lighter copy of the focus detail for the home page's opening on phones
+        focus = next((s for s in painting["stops"] if s["id"] == painting.get("focus")), painting["stops"][0])
+        cut(scan, grown(focus["frame"]), W, H, out / "focus-s.webp", SMALL_LONG)
         band = hero_band(painting, A)
         if band:
             crops["hero"] = cut(scan, band, W, H, out / "hero.webp", round(HERO_WIDTH * max(band[2] * W, band[3] * H) / (band[2] * W)))

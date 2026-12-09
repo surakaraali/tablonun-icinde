@@ -1,0 +1,121 @@
+{
+  "id": "opucuk",
+  "slug": { "tr": "opucuk", "en": "the-kiss" },
+  "year": 1908,
+  "artist": "Gustav Klimt",
+  "title": { "tr": "Öpücük", "en": "The Kiss" },
+  "titleLines": { "tr": ["Öpücük"], "en": ["The Kiss"] },
+  "museum": { "tr": "Belvedere, Viyana", "en": "Belvedere, Vienna" },
+  "palette": { "ground": "#2f2510", "paper": "#e3d29a", "accent": "#d2b554" },
+  "lead": {
+    "tr": "Gustav Klimt’in 1908’de ilk kez sergilenen tablosu, yedi durakta.",
+    "en": "Gustav Klimt’s painting, first shown in 1908, in seven stops."
+  },
+  "alt": {
+    "tr": "Gustav Klimt, Öpücük. Altın, benekli bir zeminde bir çift, çiçekli bir çayırın kenarında sarılmış duruyor. Erkek başını eğmiş, kadının yanağını öpüyor; giysisi siyah, beyaz ve altın dikdörtgenlerle dolu. Kadın diz çökmüş, gözleri kapalı; elbisesinde renkli daireler ve çiçekler var. Çift, altın bir örtünün içinde birleşiyor.",
+    "en": "Gustav Klimt, The Kiss. On a flecked gold ground, a couple embrace at the edge of a flowering meadow. The man bends his head to kiss the woman’s cheek; his robe is filled with black, white and gold rectangles. The woman kneels with her eyes closed, her dress covered in coloured circles and flowers. The two merge inside one golden cloak."
+  },
+  "focus": "yuz",
+  "hero": { "frame": [[0.2, 0, 0.6, 0.5], [0.33, 0, 0.46, 1]] },
+  "stops": [
+    {
+      "id": "tac",
+      "frame": [[0.38, 0.00, 0.28, 0.27], [0.40, 0.00, 0.25, 0.32]],
+      "tr": { "name": "Taç", "lines": ["Erkeğin başında", "sarmaşıktan bir taç."], "body": "Bazıları bu çiftte Klimt’i ve hayat arkadaşı Emilie Flöge’yi görür. Klimt bu konuda hiçbir şey söylemedi." },
+      "en": { "name": "Crown", "lines": ["On the man’s head,", "a crown of vines."], "body": "Some see Klimt and his lifelong companion Emilie Flöge in the couple. Klimt himself never said so." }
+    },
+    {
+      "id": "yuz",
+      "frame": [[0.44, 0.06, 0.28, 0.27], [0.47, 0.05, 0.24, 0.32]],
+      "tr": { "name": "Yüz", "lines": ["Kadının gözleri", "kapalı, yüzü iki", "elin arasında."], "body": "Yalnızca yüzler, eller ve ayaklar ten gibi boyanmış. Giysiler ise altın ve desenle düz bir yüzeye dönüşüyor." },
+      "en": { "name": "Face", "lines": ["Her eyes closed,", "her face held", "in his hands."], "body": "Only faces, hands and feet are painted as skin. The clothes flatten into gold and pattern." }
+    },
+    {
+      "id": "dikdortgenler",
+      "frame": [[0.26, 0.12, 0.28, 0.30], [0.27, 0.10, 0.25, 0.34]],
+      "tr": { "name": "Dikdörtgenler", "lines": ["Erkeğin giysisinde", "siyah ve beyaz", "dikdörtgenler."], "body": "Altın, gerçek altın varak. Klimt 1903’te Ravenna’da Bizans mozaiklerini görmüştü; altını kullanışı onlardan beslendi." },
+      "en": { "name": "Rectangles", "lines": ["On his robe, black", "and white rectangles."], "body": "The gold is real gold leaf. Klimt had seen the Byzantine mosaics of Ravenna in 1903, and they shaped how he used it." }
+    },
+    {
+      "id": "daireler",
+      "frame": [[0.44, 0.30, 0.28, 0.30], [0.46, 0.28, 0.25, 0.34]],
+      "tr": { "name": "Daireler", "lines": ["Kadının elbisesinde", "renkli daireler,", "çiçekler."], "body": "Bir okumaya göre köşeli desenler erkeği, yuvarlak ve çiçekli desenler kadını anlatıyor." },
+      "en": { "name": "Circles", "lines": ["On her dress,", "coloured circles", "and flowers."], "body": "One reading takes the angular shapes for the man and the round, flowered ones for the woman." }
+    },
+    {
+      "id": "cayir",
+      "frame": [[0.30, 0.70, 0.30, 0.30], [0.32, 0.64, 0.26, 0.36]],
+      "tr": { "name": "Çayır", "lines": ["Çiçekli bir çayır,", "altın sarmaşıklar."], "body": "Bir teoriye göre bu çayır, Klimt’in yazlarını geçirdiği Attersee gölünün kıyısı; sarmaşıklar da oradaki su bitkileri." },
+      "en": { "name": "Meadow", "lines": ["A meadow of flowers,", "gold tendrils."], "body": "One theory places the meadow on the shore of the Attersee, where Klimt spent his summers, the tendrils being its water plants." }
+    },
+    {
+      "id": "ayaklar",
+      "frame": [[0.60, 0.60, 0.28, 0.28], [0.62, 0.58, 0.25, 0.34]],
+      "tr": { "name": "Ayaklar", "lines": ["Kadının çıplak", "ayakları, çayırın", "kıyısında."], "body": "Çayır, kadının ayaklarının altında birden bitiyor. Bir okumaya göre bu, Orfeus’un Eurydike’yi kaybettiği an." },
+      "en": { "name": "Feet", "lines": ["Her bare feet,", "at the meadow’s", "edge."], "body": "The meadow ends abruptly under her feet. One reading sees Orpheus at the moment he loses Eurydice." }
+    },
+    {
+      "id": "imza",
+      "frame": [[0.72, 0.73, 0.27, 0.27], [0.74, 0.66, 0.25, 0.34]],
+      "tr": { "name": "İmza", "lines": ["Sağ alt köşede", "bir imza:", "Gustav Klimt."], "body": "Tablo 1908’de Viyana’daki Kunstschau’da “Liebespaar” (Sevgililer) adıyla gösterildi; devlet onu sergi sürerken satın aldı." },
+      "en": { "name": "Signature", "lines": ["Bottom right,", "a signature:", "Gustav Klimt."], "body": "It was first shown at the 1908 Kunstschau in Vienna as “Liebespaar” (Lovers). The state bought it while the show was still on." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Altın bir zeminde", "iki sevgili."], "body": "Kare bir tuval, 180’e 180 santim. Yağlı boyanın üstünde altın varak ve gümüş." },
+    "en": { "lines": ["Two lovers on", "a field of gold."], "body": "A square canvas, 180 by 180 centimetres, with gold leaf and silver laid over the oil paint." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Öpüşen çift birkaç biçimde okunuyor.",
+      "items": [
+        { "h": "Klimt ve Flöge", "p": "Çiftte çoğu kez Klimt’in kendisi ve hayat arkadaşı Emilie Flöge görülür. Klimt bu konuda bir şey söylemedi ve bunu doğrulayan bir belge yok. Bazıları da çifti genel bir aşk alegorisi olarak okur." },
+        { "h": "Mitoloji", "p": "Bazı yorumlar bir mit sahnesi görür: Apollon’un Daphne’yi öptüğü an ya da Orfeus’un Eurydike’yi kaybettiği an. İkinci okuma, kadının hafifçe saydam görünmesine ve ayaklarının dibinde biten çayıra dayanır." },
+        { "h": "Altın dönem", "p": "Tablo, Klimt’in “Altın Dönemi”nin doruğu sayılır. Gerçek altın varak ve gümüş kullandı. Düz, derinliksiz altın yüzeyi, 1903’te Ravenna’da gördüğü Bizans mozaikleriyle ilişkilendirilir." }
+      ]
+    },
+    "en": {
+      "statement": "The embracing couple is read in several ways.",
+      "items": [
+        { "h": "Klimt and Flöge", "p": "The couple is often taken to be Klimt himself and his lifelong companion Emilie Flöge. Klimt never said so, and no record confirms it. Others read the pair as a general allegory of love." },
+        { "h": "Myth", "p": "Some readings find a myth here: Apollo kissing Daphne, or Orpheus at the moment he loses Eurydice. The second rests on the woman looking slightly translucent, and on the meadow ending at her feet." },
+        { "h": "The golden phase", "p": "The picture is seen as the high point of Klimt’s “golden phase”. He used real gold leaf and silver. The flat, depthless gold is linked to the Byzantine mosaics he saw in Ravenna in 1903." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Ravenna’dan Belvedere’ye.",
+      "items": [
+        { "y": "1903", "p": "Klimt İtalya’da Ravenna’ya gitti ve San Vitale’nin altın mozaiklerini gördü." },
+        { "y": "1907", "p": "Klimt tabloya büyük olasılıkla bu yıl başladı." },
+        { "y": "1908", "p": "Tablo Kunstschau sergisinde “Liebespaar” adıyla gösterildi. Avusturya devleti onu sergi sürerken satın aldı." }
+      ]
+    },
+    "en": {
+      "statement": "From Ravenna to the Belvedere.",
+      "items": [
+        { "y": "1903", "p": "Klimt travelled to Ravenna in Italy and saw the gold mosaics of San Vitale." },
+        { "y": "1907", "p": "Klimt most likely began the painting this year." },
+        { "y": "1908", "p": "It was shown at the Kunstschau as “Liebespaar”. The Austrian state bought it while the exhibition was still running." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Viyana’daki Belvedere’de.",
+    "en": "The painting hangs today in the Belvedere, Vienna."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, Wikimedia Commons üzerinden; kamu malı. Bilgiler Belvedere’nin Google Arts & Culture sayfaları ile Türkçe ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the Google Art Project, via Wikimedia Commons; public domain. Facts from the Belvedere’s Google Arts & Culture pages and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://artsandculture.google.com/asset/the-kiss/HQGxUutM_F6ZGg",
+    "https://artsandculture.google.com/story/zQURmESPplFKJQ",
+    "https://artsandculture.google.com/story/HAUBtGpY82qaVA",
+    "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+    "https://tr.wikipedia.org/wiki/Öpücük_(Klimt)",
+    "https://en.wikipedia.org/wiki/Gustav_Klimt",
+    "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+  ]
+}

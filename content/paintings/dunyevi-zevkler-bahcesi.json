@@ -16,6 +16,7 @@
     "tr": "Hieronymus Bosch, Dünyevi Zevkler Bahçesi, y. 1490–1510. Üç panelli bir tablo: solda Tanrı Havva’yı Adem’e sunuyor; ortada çıplak insanlar dev meyveler, kuşlar ve hayvanlar arasında; sağda gece, yanan şehirler, dev çalgılar ve canavarlarla bir cehennem.",
     "en": "Hieronymus Bosch, The Garden of Earthly Delights, c. 1490–1510. A painting in three panels: on the left God presents Eve to Adam; in the centre naked people among giant fruit, birds and animals; on the right a night-time Hell of burning cities, huge musical instruments and monsters."
   },
+  "focus": "havuz",
   "hero": { "frame": [[0, 0, 1, 1], [0.365, 0, 0.26, 1]] },
   "stops": [
     {

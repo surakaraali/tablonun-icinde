@@ -1,0 +1,127 @@
+{
+  "id": "napolyonun-tac-giyme-toreni",
+  "slug": { "tr": "napolyonun-tac-giyme-toreni", "en": "the-coronation-of-napoleon" },
+  "year": 1805,
+  "date": { "tr": "1805–1807", "en": "1805–1807" },
+  "artist": "Jacques-Louis David",
+  "title": { "tr": "Napolyon’un Taç Giyme Töreni", "en": "The Coronation of Napoleon" },
+  "titleLines": { "tr": ["Napolyon’un", "Taç Giyme", "Töreni"], "en": ["The Coronation", "of Napoleon"] },
+  "museum": { "tr": "Louvre Müzesi, Paris", "en": "Musée du Louvre, Paris" },
+  "palette": { "ground": "#11150a", "paper": "#dcd4a9", "accent": "#b58f45" },
+  "lead": {
+    "tr": "Jacques-Louis David’in 1805–1807 tarihli tablosu, yedi durakta.",
+    "en": "Jacques-Louis David’s painting of 1805–1807, in seven stops."
+  },
+  "alt": {
+    "tr": "Jacques-Louis David, Napolyon’un Taç Giyme Töreni, 1805–1807. Notre-Dame’ın içinde kalabalık bir tören. Ortada Napolyon bir tacı havaya kaldırıyor; önünde Joséphine diz çökmüş. Arkasında papa oturuyor, sağda din adamları. Solda Napolyon’un ailesi, ortadaki locada oturan bir kadın, yukarıdaki locada seyirciler.",
+    "en": "Jacques-Louis David, The Coronation of Napoleon, 1805–1807. A crowded ceremony inside Notre-Dame. At the centre Napoleon lifts a crown; Joséphine kneels before him. The pope sits behind him, clergy to the right. On the left stands Napoleon’s family; in a box at the centre sits a woman, with spectators in the gallery above."
+  },
+  "focus": "napolyon",
+  "hero": { "frame": [[0.25, 0.45, 0.5, 0.5], [0.4, 0.3, 0.3, 0.7]] },
+  "stops": [
+    {
+      "id": "cocuk",
+      "frame": [[0.06, 0.5, 0.3, 0.46], [0.11, 0.5, 0.25, 0.46]],
+      "tr": { "name": "Aile", "lines": ["Napolyon’un kız", "kardeşleri ve", "küçük bir çocuk."], "body": "Napoléon-Charles, Napolyon’un yeğeni ve Joséphine’in torunu. 1807’de, tablo henüz sergilenmeden öldü." },
+      "en": { "name": "Family", "lines": ["Napoleon’s sisters,", "and a small boy."], "body": "Napoléon-Charles, Napoleon’s nephew and Joséphine’s grandson. He died in 1807, before the painting was shown." }
+    },
+    {
+      "id": "jozefin",
+      "frame": [[0.27, 0.54, 0.3, 0.46], [0.31, 0.52, 0.24, 0.46]],
+      "tr": { "name": "Joséphine", "lines": ["Joséphine diz çökmüş,", "elleri birleşik."], "body": "Tacı papadan değil, Napolyon’un elinden alıyor. Tablonun asıl konusu bu yüzden onun taç giymesi diye okunur." },
+      "en": { "name": "Joséphine", "lines": ["Joséphine kneels,", "hands joined."], "body": "She receives the crown from Napoleon, not from the pope. Many read her coronation as the real subject of the picture." }
+    },
+    {
+      "id": "anne",
+      "frame": [[0.32, 0.37, 0.25, 0.4], [0.335, 0.36, 0.24, 0.44]],
+      "tr": { "name": "Anne", "lines": ["Locanın ortasında", "oturan bir kadın."], "body": "Napolyon’un annesi Letizia. Törene katılmadı, ama David onu tablonun en görünür yerlerinden birine oturttu." },
+      "en": { "name": "Mother", "lines": ["In the box,", "a seated woman", "at the centre."], "body": "Letizia, Napoleon’s mother. She did not attend the ceremony, yet David gave her one of the most visible seats in the picture." }
+    },
+    {
+      "id": "david",
+      "frame": [[0.315, 0.2, 0.25, 0.4], [0.33, 0.19, 0.24, 0.42]],
+      "tr": { "name": "Ressam", "lines": ["Üstteki locada", "ressamın kendisi."], "body": "David kendini seyircilerin arasına, elinde kalemle çizim yaparken koydu." },
+      "en": { "name": "Painter", "lines": ["In the gallery above,", "the painter himself."], "body": "David put himself among the spectators, pencil in hand, drawing the scene." }
+    },
+    {
+      "id": "napolyon",
+      "frame": [[0.455, 0.44, 0.26, 0.41], [0.47, 0.43, 0.24, 0.44]],
+      "tr": { "name": "Napolyon", "lines": ["Napolyon bir tacı", "havaya kaldırıyor."], "body": "David ilk çizimlerinde Napolyon’u tacı kendi başına koyarken gösterdi. Bu hareket kibirli görünmeye başlayınca sahneyi Joséphine’e çevirdi." },
+      "en": { "name": "Napoleon", "lines": ["Napoleon lifts", "a crown high."], "body": "In David’s first drawings Napoleon crowns himself. When that gesture began to look arrogant, he turned the scene towards Joséphine." }
+    },
+    {
+      "id": "papa",
+      "frame": [[0.545, 0.48, 0.25, 0.4], [0.555, 0.46, 0.24, 0.44]],
+      "tr": { "name": "Papa", "lines": ["Papa oturmuş,", "eliyle kutsuyor."], "body": "Papa VII. Pius. Kutsamak için kaldırdığı el, Napolyon’un isteğiyle resme girdi." },
+      "en": { "name": "Pope", "lines": ["The pope sits", "and gives a blessing."], "body": "Pope Pius VII. His hand raised in blessing was painted in at Napoleon’s request." }
+    },
+    {
+      "id": "elci",
+      "frame": [[0.635, 0.3, 0.25, 0.4], [0.645, 0.29, 0.24, 0.44]],
+      "tr": { "name": "Elçi", "lines": ["Elçilerin locasında", "beyaz sarıklı", "bir adam."], "body": "Osmanlı’nın Paris elçisi Halet Efendi. Çevresindekiler de başka ülkelerin elçileri." },
+      "en": { "name": "Envoy", "lines": ["In the envoys’ box,", "a man in a", "white turban."], "body": "Halet Efendi, the Ottoman envoy in Paris. Around him are other foreign ambassadors." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Notre-Dame,", "2 Aralık 1804."], "body": "Tuval 6 metreden biraz yüksek, 10 metreye yakın geniş. Yüzlerin çoğu gerçek kişilerin portresi." },
+    "en": { "lines": ["Notre-Dame,", "2 December 1804."], "body": "The canvas is a little over 6 metres high and almost 10 metres wide. Most of the faces are portraits of real people." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla üç başlıkta okunuyor.",
+      "items": [
+        { "h": "Değişen sahne", "p": "David’in eskizlerinde Napolyon tacı kendi başına koyuyor; törende de öyle olmuştu. Son hâlinde ise Joséphine’i taçlandırıyor. Değişikliği ressam François Gérard’ın önerdiği söylenir." },
+        { "h": "Kurgulanmış tören", "p": "Napolyon’un annesi törende yoktu, ama resimde var. Papa, Napolyon’un arkasında oturuyor; Napolyon ona sırtını dönmüş. Bazıları bunu papanın yalnızca bir tanık olarak gösterilmesi diye okur." },
+        { "h": "Propaganda", "p": "Napolyon’un tablo için bunun resim olmadığını, insanın bu tablonun içinde yürüdüğünü söylediği aktarılır. Tablo bugün çoğunlukla imparatorluğun bir propaganda resmi olarak okunuyor." }
+      ]
+    },
+    "en": {
+      "statement": "The picture is usually read under three headings.",
+      "items": [
+        { "h": "A changed scene", "p": "In David’s sketches Napoleon crowns himself, as he did at the ceremony. In the final picture he crowns Joséphine instead. The painter François Gérard is said to have suggested the change." },
+        { "h": "A staged ceremony", "p": "Napoleon’s mother was not at the ceremony, but she is in the picture. The pope sits behind Napoleon, who turns his back on him. Some read this as reducing the pope to a witness." },
+        { "h": "Propaganda", "p": "Napoleon is reported to have said that this was not painting: one could walk into the picture. Today it is usually read as a work of imperial propaganda." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Notre-Dame’dan Louvre’a.",
+      "items": [
+        { "y": "1804", "p": "2 Aralık’ta Notre-Dame’da taç giyme töreni. Napolyon tabloyu aynı yıl David’e ısmarladı." },
+        { "y": "1808", "p": "Tablo Louvre’daki Salon’da sergilendi. David aynı yıl, Amerikalı iş insanları için tam boyutlu bir kopyasına başladı." },
+        { "y": "1889", "p": "1837’den beri Versailles’daydı. Bu yıl Louvre’a taşındı." }
+      ]
+    },
+    "en": {
+      "statement": "From Notre-Dame to the Louvre.",
+      "items": [
+        { "y": "1804", "p": "The coronation at Notre-Dame on 2 December. Napoleon commissioned the painting from David the same year." },
+        { "y": "1808", "p": "Shown at the Salon in the Louvre. The same year David began a full-size copy for a group of American businessmen." },
+        { "y": "1889", "p": "After hanging at Versailles since 1837, it moved to the Louvre." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Paris’teki Louvre Müzesi’nde. David’in kendi eliyle yaptığı kopyası Versailles Sarayı’nda.",
+    "en": "It hangs today in the Louvre, Paris. David’s own copy is at the Palace of Versailles."
+  },
+  "credits": {
+    "tr": "Tarama Wikimedia Commons’tan; kaynağı orada yalnızca “art database” diye geçiyor; kamu malı. Bilgiler Louvre resim bölümü başkanının Le Grand Continent’teki yazısından, Fondation Napoléon’un sayfalarından, Versailles Sarayı’nın Google Arts & Culture anlatısından, Türkçe, İngilizce ve Fransızca Vikipedi’den.",
+    "en": "The scan is from Wikimedia Commons, where its source is given only as “art database”; public domain. Facts from an essay by the head of the Louvre’s paintings department in Le Grand Continent, the Fondation Napoléon’s pages, the Palace of Versailles’ Google Arts & Culture story, and the Turkish, English and French Wikipedia."
+  },
+  "sources": [
+    "https://legrandcontinent.eu/fr/dimanches/sacre-napoleon/",
+    "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+    "https://www.napoleon.org/histoire-des-2-empires/tableaux/5-le-sacre/",
+    "https://artsandculture.google.com/story/NgWhI7emoChPKw",
+    "https://en.wikipedia.org/wiki/The_Coronation_of_Napoleon",
+    "https://www.getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html",
+    "https://fr.wikipedia.org/wiki/Le_Sacre_de_Napoléon",
+    "https://tr.wikipedia.org/wiki/Le_Sacre_de_Napoléon",
+    "https://en.wikipedia.org/wiki/Halet_Efendi",
+    "https://tr.wikipedia.org/wiki/Halet_Efendi",
+    "https://www.gzt.com/tarih/napolyonun-tac-giyme-torenindeki-kavuklu-osmanli-kimdi-halet-efendinin-sasirtan-hikayesi-tarih-haberleri-4244727",
+    "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg"
+  ]
+}

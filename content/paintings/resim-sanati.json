@@ -1,0 +1,120 @@
+{
+  "id": "resim-sanati",
+  "slug": { "tr": "resim-sanati", "en": "the-art-of-painting" },
+  "year": 1666,
+  "date": { "tr": "y. 1666–1668", "en": "c. 1666–68" },
+  "artist": "Johannes Vermeer",
+  "title": { "tr": "Resim Sanatı", "en": "The Art of Painting" },
+  "titleLines": { "tr": ["Resim", "Sanatı"], "en": ["The Art", "of Painting"] },
+  "museum": { "tr": "Kunsthistorisches Museum, Viyana", "en": "Kunsthistorisches Museum, Vienna" },
+  "palette": { "ground": "#151820", "paper": "#dcd6c4", "accent": "#5d93c2" },
+  "lead": {
+    "tr": "Johannes Vermeer’in y. 1666–1668 tarihli tablosu, yedi durakta.",
+    "en": "Johannes Vermeer’s painting of c. 1666–68, in seven stops."
+  },
+  "alt": {
+    "tr": "Johannes Vermeer, Resim Sanatı, y. 1666–1668. Solda kenara çekilmiş ağır bir halı perde. Arkasındaki atölyede bir ressam bize sırtını dönmüş, şövalesinin başında oturuyor. Karşısında başında defne çelengi, elinde boru ve kitapla mavi giysili bir genç kadın poz veriyor. Duvarda Hollanda’nın büyük bir haritası, tavanda pirinç bir avize, yerde siyah beyaz döşeme.",
+    "en": "Johannes Vermeer, The Art of Painting, c. 1666–68. On the left a heavy tapestry is pulled aside. In the studio behind it a painter sits at his easel with his back to us. Facing him, a young woman in blue poses with a laurel wreath, a trumpet and a book. A large map of the Netherlands hangs on the wall, a brass chandelier from the ceiling; the floor is black and white tiles."
+  },
+  "focus": "clio",
+  "hero": { "frame": [[0, 0.25, 1, 0.5], [0.33, 0, 0.55, 1]] },
+  "stops": [
+    {
+      "id": "perde",
+      "frame": [[0.00, 0.15, 0.40, 0.36], [0.02, 0.12, 0.34, 0.42]],
+      "tr": { "name": "Perde", "lines": ["Kenara çekilmiş", "ağır bir halı perde."], "body": "Öne konan perde gözü resmin içine çeker; buna “repoussoir” denir. Atölyeye perdenin arkasından bakıyoruz." },
+      "en": { "name": "Tapestry", "lines": ["A heavy tapestry,", "pulled aside."], "body": "Set in front, the curtain leads the eye into the picture, a device called a repoussoir. We look into the studio from behind it." }
+    },
+    {
+      "id": "masa",
+      "frame": [[0.22, 0.54, 0.30, 0.26], [0.24, 0.52, 0.27, 0.32]],
+      "tr": { "name": "Masa", "lines": ["Bir alçı maske,", "açık bir defter."], "body": "Bir okumaya göre maske, eskiz defteri ve şövaledeki iş birlikte sanatların birliğini anlatır: heykel, çizim ve resim." },
+      "en": { "name": "Table", "lines": ["A plaster mask,", "an open sketchbook."], "body": "One reading takes the mask, the sketchbook and the work on the easel together as the unity of the arts: sculpture, drawing and painting." }
+    },
+    {
+      "id": "clio",
+      "frame": [[0.33, 0.38, 0.30, 0.26], [0.34, 0.37, 0.28, 0.32]],
+      "tr": { "name": "Clio", "lines": ["Başında defne,", "elinde boru", "ve bir kitap."], "body": "Model, tarih esini Clio olarak poz veriyor. Cesare Ripa’nın kitabına göre defne şanı, boru ünü, kitap tarihi anlatır." },
+      "en": { "name": "Clio", "lines": ["A laurel wreath,", "a trumpet", "and a book."], "body": "The model poses as Clio, muse of history. In Cesare Ripa’s handbook the laurel means glory, the trumpet fame, the book history." }
+    },
+    {
+      "id": "harita",
+      "frame": [[0.44, 0.18, 0.46, 0.36], [0.48, 0.18, 0.38, 0.44]],
+      "tr": { "name": "Harita", "lines": ["Duvarda büyük", "bir harita."], "body": "Hollanda’nın on yedi eyaletini, kuzey ile güney ayrılmadan önceki hâliyle gösteriyor. Ortadan geçen bir kırım iki yarıyı ayırıyor." },
+      "en": { "name": "Map", "lines": ["A large map", "on the wall."], "body": "It shows the Seventeen Provinces of the Netherlands before the split into north and south. A crease runs between the two halves." }
+    },
+    {
+      "id": "avize",
+      "frame": [[0.48, 0.04, 0.34, 0.27], [0.50, 0.03, 0.30, 0.36]],
+      "tr": { "name": "Avize", "lines": ["Mumsuz bir avize,", "tepesinde kartal."], "body": "Kartal çift başlı; Habsburg arması diye okunur. Bazıları onu Hollanda’nın eski hükümdarlarına bir gönderme sayar." },
+      "en": { "name": "Chandelier", "lines": ["A chandelier", "with no candles,", "an eagle on top."], "body": "The eagle has two heads and is read as the Habsburg emblem. Some see a nod to the former rulers of the Netherlands." }
+    },
+    {
+      "id": "sehirler",
+      "frame": [[0.68, 0.18, 0.30, 0.30], [0.70, 0.18, 0.28, 0.36]],
+      "tr": { "name": "Şehirler", "lines": ["Haritanın kenarında", "şehir manzaraları."], "body": "Haritayı 1636’da Claes Jansz Visscher yayımladı. Vermeer’in imzası da bu haritanın üstünde, modelin hemen yanında." },
+      "en": { "name": "Cities", "lines": ["City views", "along the map’s", "edge."], "body": "The map was published by Claes Jansz Visscher in 1636. Vermeer signed the painting on this map, just beside the model." }
+    },
+    {
+      "id": "ressam",
+      "frame": [[0.56, 0.42, 0.38, 0.36], [0.58, 0.42, 0.34, 0.42]],
+      "tr": { "name": "Ressam", "lines": ["Sırtı dönük ressam", "çelengi boyuyor."], "body": "Vermeer bu tabloyu hiç satmadı. Adı 1676 tarihli bir belgede bile geçiyor: “Resim Sanatı”." },
+      "en": { "name": "Painter", "lines": ["The painter,", "back turned,", "paints the wreath."], "body": "Vermeer never sold this picture. A document of 1676 already calls it “The Art of Painting”." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir ressam,", "bir model,", "bir harita."], "body": "Vermeer bir atölye sahnesini resim sanatının alegorisine dönüştürüyor. Resmin konusu, resmin kendisi." },
+    "en": { "lines": ["A painter, a model,", "a map."], "body": "Vermeer turns a studio scene into an allegory of the art of painting. The subject of the picture is painting itself." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Atölye sahnesi bir alegori olarak okunuyor.",
+      "items": [
+        { "h": "Clio", "p": "Model, Cesare Ripa’nın İkonoloji kitabındaki Clio’ya göre giydirilmiş: defne onur ve şan, boru ün, kitap tarih yazımı. Müzeye göre Clio ressama esin veriyor ve resmin şanını tarih kitabına yazıyor." },
+        { "h": "Bölünmüş harita", "p": "Harita, kuzey ile güney ayrılmadan önceki Hollanda’yı gösterir; ortadaki kırım bu ayrılığın çizgisi gibi. Bazıları avizedeki Habsburg kartalıyla birlikte burada siyasi bir anlam okur; bu okumalar tartışmalı." },
+        { "h": "Sanatların birliği", "p": "Masadaki alçı maske, açık defter ve şövaledeki yarım iş yan yana. Kunsthistorisches Museum bunları sanatların birliğinin işareti diye okur; başka bir yorum onları serbest sanatlara bağlar." }
+      ]
+    },
+    "en": {
+      "statement": "The studio scene is read as an allegory.",
+      "items": [
+        { "h": "Clio", "p": "The model is dressed as Clio in Cesare Ripa’s Iconologia: the laurel for honour and glory, the trumpet for fame, the book for the writing of history. The museum reads her as inspiring the painter and recording painting’s glory in the book of history." },
+        { "h": "A divided map", "p": "The map shows the Netherlands before north and south split apart, and the crease across it reads like the line of that split. Some read a political meaning into it, together with the Habsburg eagle on the chandelier; these readings are disputed." },
+        { "h": "The arts united", "p": "A plaster mask, an open sketchbook and a work in progress on the easel sit side by side. The Kunsthistorisches Museum reads them as a sign of the unity of the arts; another view links them to the liberal arts." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Delft’ten Viyana’ya.",
+      "items": [
+        { "y": "1676", "p": "Vermeer’in dul eşi Catharina Bolnes, tabloyu alacaklılardan korumak için annesi Maria Thins’e devretti." },
+        { "y": "1940", "p": "Hitler tabloyu Kont Jaromir Czernin’den, Linz’de kurmayı planladığı müze için satın aldı." },
+        { "y": "1958", "p": "Savaştan sonra Avusturya’ya teslim edilen tablo, Kunsthistorisches Museum’un koleksiyonuna girdi." }
+      ]
+    },
+    "en": {
+      "statement": "From Delft to Vienna.",
+      "items": [
+        { "y": "1676", "p": "Vermeer’s widow, Catharina Bolnes, passed the picture to her mother, Maria Thins, to keep it from creditors." },
+        { "y": "1940", "p": "Hitler bought it from Count Jaromir Czernin for the museum he planned in Linz." },
+        { "y": "1958", "p": "Handed to Austria after the war, it entered the collection of the Kunsthistorisches Museum." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Viyana’da, Kunsthistorisches Museum’da asılı.",
+    "en": "The painting hangs today in the Kunsthistorisches Museum, Vienna."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, Wikimedia Commons üzerinden; kamu malı. Bilgiler Kunsthistorisches Museum’un sayfası ve Google Arts & Culture anlatısı, Essential Vermeer ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the Google Art Project, via Wikimedia Commons; public domain. Facts from the Kunsthistorisches Museum’s page and its Google Arts & Culture story, Essential Vermeer and the English Wikipedia."
+  },
+  "sources": [
+    "https://www.khm.at/en/objectdb/detail/2574/",
+    "https://artsandculture.google.com/story/KQWhTLphPokuKg",
+    "https://essentialvermeer.com/catalogue/art_of_painting.html",
+    "https://en.wikipedia.org/wiki/The_Art_of_Painting",
+    "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+  ]
+}

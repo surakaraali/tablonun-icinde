@@ -3,30 +3,32 @@
   "tr": {
     "name": "Tablonun İçinde",
     "nameLines": ["Tablonun", "İçinde"],
-    "description": "Kamu malı on bir tablonun içinde, kaydırarak yapılan turlar. Her tablo yedi durakta, Türkçe ve İngilizce.",
-    "nav": { "label": "Site", "paintings": "Tablolar", "suggest": "Öner", "contact": "İletişim", "menu": "Menü", "close": "Kapat", "switch": "English" },
-    "skipHome": "Tablolara geç",
+    "description": "Kamu malı otuz tablonun içinde, kaydırarak yapılan turlar. Her tablo yedi durakta, Türkçe ve İngilizce.",
+    "nav": { "label": "Site", "paintings": "Tablolar", "suggest": "Öner", "contact": "İletişim", "menu": "Menü", "switch": "English" },
+    "skipHome": "İçeriğe geç",
     "skipTour": "Turu atla",
     "home": {
-      "title": "Tablonun İçinde — on bir tablo, yedi durak",
-      "lead": "On bir tablo, her birinde yedi durak. Kaydırdıkça kamera tablonun içine girer, gözden kaçan detayları tek tek gösterir.",
-      "wall": "Tablolar, eskiden yeniye"
+      "title": "Tablonun İçinde — otuz tablo, yedi durak",
+      "lead": "Her tablonun kendine ait bir hikâyesi var. Peki tek bakışta her detayı fark etmek mümkün mü? Gelin, detayları birlikte tek tek inceleyelim.",
+      "wall": "Tablolar, eskiden yeniye",
+      "headline": ["Bir tablo,", "birden fazla anlam"],
+      "discover": "Tablodaki hikâyeyi keşfet",
+      "stops": "Yedi durak",
+      "pause": "Durdur",
+      "play": "Oynat",
+      "all": "Tüm tabloları keşfet"
     },
-    "tour": {
-      "hint": "Kaydırdıkça tablonun içine girersiniz.",
-      "label": "Tablonun içinde yedi durak",
-      "next": "Sıradaki tablo"
-    },
+    "tour": { "hint": "Kaydırdıkça tablonun içine girersiniz", "label": "Tablonun içinde yedi durak", "next": "Sıradaki tablo" },
     "suggest": {
-      "h": "Sıradaki tabloyu siz seçin.",
-      "why": "Hangi tablonun içine girmek istersiniz? Ressamı en az 70 yıl önce ölmüş, yani kamu malı olan tablolar önce gelir.",
-      "fields": { "title": "Tablo", "artist": "Ressam (isteğe bağlı)", "reason": "Neden bu tablo? (isteğe bağlı)" },
+      "h": "Sıradaki tabloyu siz seçin",
+      "why": "İçinde gezmek istediğiniz tabloyu yazın",
+      "fields": { "title": "Tablo adı", "artist": "Ressam", "reason": "Eklemek istedikleriniz" },
       "send": "Öneriyi gönder",
       "done": "Öneriniz alındı. Teşekkürler."
     },
     "contact": {
-      "h": "Bir yanlış mı gördünüz, bir sorunuz mu var?",
-      "why": "Düzeltme, soru ya da iş birliği için yazın. Genellikle birkaç gün içinde dönüş yapılır.",
+      "h": "İletişim formu",
+      "why": "Düzeltme, soru ya da iş birliği için yazın",
       "fields": { "name": "Adınız", "email": "E-posta adresiniz", "message": "Mesajınız" },
       "send": "Mesajı gönder",
       "done": "Mesajınız gönderildi. Teşekkürler.",
@@ -39,38 +41,48 @@
       "network": "Gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin."
     },
     "foot": {
-      "about": "Kamu malı tabloların içinde, kaydırarak yapılan turlar.",
-      "fine": "Görseller Wikimedia Commons’tan, kamu malı. Her tablonun kaynakları kendi sayfasının sonunda. Tasarım ve kod: Şura Karaali."
+      "about": "Kamu malı tabloların içinde, kaydırarak yapılan turlar",
+      "top": "Başa dön",
+      "images": "Görseller Wikimedia Commons’tan, kamu malı",
+      "sources": "Görsel ve kaynaklar",
+      "made": "Tasarım ve kod: Şura Karaali"
     },
-    "notFound": { "title": "Sayfa bulunamadı", "h": "Bu duvarda böyle bir tablo yok.", "back": "Tablolara dön" }
+    "notFound": { "title": "Sayfa bulunamadı", "h": "Bu duvarda böyle bir tablo yok.", "back": "Tablolara dön" },
+    "rooms": {
+      "title": "Tablolar",
+      "count": "{from}–{to} arası {n} tablo",
+      "description": "Sitedeki bütün tablolar, eskiden yeniye. Her birinin içinde yedi duraklı bir tur var."
+    }
   },
   "en": {
     "name": "Inside the Painting",
     "nameLines": ["Inside the", "Painting"],
-    "description": "Scroll-driven tours inside eleven public-domain paintings. Seven stops in each, in English and Turkish.",
-    "nav": { "label": "Site", "paintings": "Paintings", "suggest": "Suggest", "contact": "Contact", "menu": "Menu", "close": "Close", "switch": "Türkçe" },
-    "skipHome": "Skip to the paintings",
+    "description": "Scroll-driven tours inside thirty public-domain paintings. Seven stops in each, in English and Turkish.",
+    "nav": { "label": "Site", "paintings": "Paintings", "suggest": "Suggest", "contact": "Contact", "menu": "Menu", "switch": "Türkçe" },
+    "skipHome": "Skip to content",
     "skipTour": "Skip the tour",
     "home": {
-      "title": "Inside the Painting — eleven paintings, seven stops",
-      "lead": "Eleven paintings, seven stops in each. As you scroll, the camera moves into the painting and shows the details one by one.",
-      "wall": "The paintings, oldest first"
+      "title": "Inside the Painting — thirty paintings, seven stops",
+      "lead": "Every painting has a story of its own. But can you catch every detail at a glance? Let’s look at them together, one by one.",
+      "wall": "The paintings, oldest first",
+      "headline": ["One painting,", "many meanings"],
+      "discover": "Discover the story inside",
+      "stops": "Seven stops",
+      "pause": "Pause",
+      "play": "Play",
+      "all": "Discover all paintings"
     },
-    "tour": {
-      "hint": "Scroll to move into the painting.",
-      "label": "Seven stops inside the painting",
-      "next": "Next painting"
-    },
+    "tour": { "hint": "Scroll to move into the painting", "label": "Seven stops inside the painting", "next": "Next painting" },
     "suggest": {
-      "h": "Choose the next painting.",
-      "why": "Which painting would you like to step into? Paintings in the public domain, by artists who died at least 70 years ago, come first.",
-      "fields": { "title": "Painting", "artist": "Artist (optional)", "reason": "Why this one? (optional)" },
+      "h": "Choose the next painting",
+      "why": "Name a painting you would like to walk through",
+      "fields": { "title": "Painting title", "artist": "Artist", "reason": "Anything you’d like to add" },
       "send": "Send suggestion",
       "done": "Thank you, your suggestion has arrived."
     },
     "contact": {
-      "h": "Spotted a mistake, or have a question?",
-      "why": "Write for corrections, questions or collaboration. Replies usually come within a few days.",
+      "h": "Contact form",
+      "why": "Write for corrections, questions or collaboration",
       "fields": { "name": "Your name", "email": "Your email", "message": "Your message" },
       "send": "Send message",
       "done": "Thank you, your message has been sent.",
@@ -83,9 +95,17 @@
       "network": "Could not send. Check your connection and try again."
     },
     "foot": {
-      "about": "Scroll-driven tours inside public-domain paintings.",
-      "fine": "Images from Wikimedia Commons, public domain. Each painting’s sources are at the end of its page. Design and code: Şura Karaali."
+      "about": "Scroll-driven tours inside public-domain paintings",
+      "top": "Back to top",
+      "images": "Images from Wikimedia Commons, public domain",
+      "sources": "Image and sources",
+      "made": "Design and code: Şura Karaali"
     },
-    "notFound": { "title": "Page not found", "h": "There is no such painting on this wall.", "back": "Back to the paintings" }
+    "notFound": { "title": "Page not found", "h": "There is no such painting on this wall.", "back": "Back to the paintings" },
+    "rooms": {
+      "title": "The paintings",
+      "count": "{n} paintings, {from} to {to}",
+      "description": "Every painting on the site, oldest first. Each one has a seven-stop tour inside."
+    }
   }
 }

@@ -15,6 +15,7 @@
     "tr": "Diego Velázquez, Nedimeler, 1656. Loş, yüksek tavanlı bir odada beyazlar giymiş küçük bir kız, iki nedime, iki cüce ve yerde yatan bir köpek. Solda büyük bir tuvalin önünde ressam duruyor; arka duvarda bir ayna ve açık bir kapı var.",
     "en": "Diego Velázquez, Las Meninas, 1656. In a dim, high-ceilinged room stand a small girl in white, two maids of honour, two dwarfs and a dog lying on the floor. On the left the painter stands before a large canvas; on the back wall are a mirror and an open door."
   },
+  "focus": "infanta",
   "hero": { "frame": [[0, 0.45, 1, 0.45], [0.2, 0, 0.53, 1]] },
   "stops": [
     {

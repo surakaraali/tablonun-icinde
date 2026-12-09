@@ -1,0 +1,125 @@
+{
+  "id": "nereden-geliyoruz",
+  "slug": { "tr": "nereden-geliyoruz-neyiz-nereye-gidiyoruz", "en": "where-do-we-come-from" },
+  "year": 1897,
+  "date": { "tr": "1897–1898", "en": "1897–1898" },
+  "artist": "Paul Gauguin",
+  "title": { "tr": "Nereden Geliyoruz? Neyiz? Nereye Gidiyoruz?", "en": "Where Do We Come From? What Are We? Where Are We Going?" },
+  "titleLines": { "tr": ["Nereden Geliyoruz?", "Neyiz?", "Nereye Gidiyoruz?"], "en": ["Where Do We Come From?", "What Are We?", "Where Are We Going?"] },
+  "museum": { "tr": "Museum of Fine Arts, Boston", "en": "Museum of Fine Arts, Boston" },
+  "palette": { "ground": "#122431", "paper": "#e4cc6e", "accent": "#d9a441" },
+  "lead": {
+    "tr": "Paul Gauguin’in Tahiti’de yaptığı tablo, yedi durakta.",
+    "en": "Paul Gauguin’s painting from Tahiti, in seven stops."
+  },
+  "alt": {
+    "tr": "Paul Gauguin, Nereden Geliyoruz? Neyiz? Nereye Gidiyoruz?, 1897–1898. Mavi ve yeşil bir ormanda Tahitili insanlar oturuyor ya da ayakta duruyor. Sağda uyuyan bir bebek, ortada ağaçtan meyve koparan bir figür, solda yaşlı bir kadın, arkada mavi bir put var. İki üst köşe sarı; soldakinde tablonun adı yazılı.",
+    "en": "Paul Gauguin, Where Do We Come From? What Are We? Where Are We Going?, 1897–1898. In a blue and green forest, Tahitian figures sit or stand. A baby sleeps on the right, a figure picks fruit from a tree in the middle, an old woman crouches on the left, and a blue idol stands behind. Both top corners are yellow; the left one carries the title."
+  },
+  "focus": "put",
+  "hero": { "frame": [[0.3, 0, 0.45, 1], [0.46, 0, 0.17, 1]] },
+  "stops": [
+    {
+      "id": "bebek",
+      "frame": [[0.70, 0.20, 0.30, 0.80], [0.72, 0.00, 0.28, 1.00]],
+      "tr": { "name": "Bebek", "lines": ["Uyuyan bir bebek,", "yanında üç kadın."], "body": "Gauguin tablonun sağdan sola okunmasını istedi. Hikâye burada, uyuyan çocukla başlıyor: “Nereden geliyoruz?”" },
+      "en": { "name": "Baby", "lines": ["A sleeping baby,", "three women", "crouched nearby."], "body": "Gauguin meant the picture to be read from right to left. It begins here, with the sleeping child: where we come from." }
+    },
+    {
+      "id": "mor",
+      "frame": [[0.53, 0.05, 0.27, 0.72], [0.55, 0.00, 0.25, 0.92]],
+      "tr": { "name": "İki figür", "lines": ["Mor giysili iki kişi,", "önlerinde kolunu", "kaldırmış biri."], "body": "Gauguin öndeki çömelmiş figürü bilerek, perspektife aldırmadan iri yaptığını yazdı." },
+      "en": { "name": "Two figures", "lines": ["Two figures in", "purple; before them,", "one raises an arm."], "body": "Gauguin wrote that he made the crouching figure enormous on purpose, out of all proportion." }
+    },
+    {
+      "id": "meyve",
+      "frame": [[0.38, 0.00, 0.32, 1.00], [0.415, 0.00, 0.27, 1.00]],
+      "tr": { "name": "Meyve", "lines": ["Ortada ayakta biri,", "ağaçtan bir meyve", "koparıyor."], "body": "Tablonun ortası, “Neyiz?” sorusunun yeri. Bazıları bu harekette Havva’nın Cennet’te meyve koparışını görür." },
+      "en": { "name": "Fruit", "lines": ["In the middle, a", "figure picks fruit", "from a tree."], "body": "The centre of the picture, the place of “What are we?”. Some see in the gesture Eve picking the fruit in Eden." }
+    },
+    {
+      "id": "kediler",
+      "frame": [[0.23, 0.30, 0.27, 0.70], [0.25, 0.10, 0.25, 0.90]],
+      "tr": { "name": "Kediler", "lines": ["Meyve yiyen bir kız,", "yanında iki kedi."], "body": "Gauguin’in mektubunda da çocuğun yanında iki kedi anılır. Bir yoruma göre kediler kızlığın saflığını anlatıyor." },
+      "en": { "name": "Cats", "lines": ["A girl eating fruit,", "two cats beside her."], "body": "Gauguin’s own letter mentions the two cats by the child. One reading takes them for the innocence of girlhood." }
+    },
+    {
+      "id": "put",
+      "frame": [[0.15, 0.00, 0.27, 0.72], [0.17, 0.00, 0.25, 0.85]],
+      "tr": { "name": "Put", "lines": ["Mavi bir put,", "iki kolu havada."], "body": "Gauguin’in kendi sözleriyle put “öte”yi, bu dünyanın ötesini gösteriyor." },
+      "en": { "name": "Idol", "lines": ["A blue idol,", "both arms raised."], "body": "In Gauguin’s own words, the idol points to “the Beyond”." }
+    },
+    {
+      "id": "yasli-kadin",
+      "frame": [[0.00, 0.28, 0.27, 0.72], [0.00, 0.15, 0.25, 0.85]],
+      "tr": { "name": "Yaşlı kadın", "lines": ["Yaşlı bir kadın,", "ayaklarının dibinde", "beyaz bir kuş."], "body": "Gauguin’e göre ölüme yaklaşan bu kadınla hikâye bitiyor. Pençesinde kertenkele tutan kuş, boş sözlerin yararsızlığı." },
+      "en": { "name": "Old woman", "lines": ["An old woman,", "a white bird", "at her feet."], "body": "For Gauguin, this woman near death ends the story. The bird with a lizard in its claws stands for the futility of words." }
+    },
+    {
+      "id": "yazi",
+      "frame": [[0.00, 0.00, 0.26, 0.70], [0.00, 0.00, 0.24, 0.85]],
+      "tr": { "name": "Yazı", "lines": ["Sarı köşede üç satır", "Fransızca yazı."], "body": "Tablonun adı burada, soru işaretsiz. Gauguin iki üst köşeyi sarı boyadı, köşeleri dökülmüş bir fresk gibi." },
+      "en": { "name": "Inscription", "lines": ["A yellow corner,", "three lines", "of French."], "body": "The title is written here, without question marks. Gauguin painted both top corners yellow, like a fresco with worn corners." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Doğumdan ölüme,", "sağdan sola."], "body": "Gauguin onu ölmeden önce yapmak istediği büyük tuval diye anlattı ve “felsefi bir eser” dedi." },
+    "en": { "lines": ["From birth to death,", "right to left."], "body": "Gauguin described it as the large canvas he wanted to paint before dying, and called it “a philosophical work”." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla sağdan sola, üç soru olarak okunuyor.",
+      "items": [
+        { "h": "Sağdan sola", "p": "Sağdaki uyuyan bebek “Nereden geliyoruz?”, ortada meyve koparan figür “Neyiz?”, soldaki yaşlı kadın “Nereye gidiyoruz?”. Bu okumada tablo doğumdan ölüme bir yaşam çizgisi." },
+        { "h": "Cennet bahçesi", "p": "Ortadaki figür ağaçtan meyve koparıyor. Bir okumaya göre bu, Cennet Bahçesi’ndeki ilk günahı anıyor. Gauguin Tahiti’ye, Fransa’dakinden daha yalın bir hayat aradığı için gitmişti." },
+        { "h": "Bir vasiyet", "p": "Gauguin bir mektubunda, ölmeden önce büyük bir tuval yapmak istediğini yazdı. Aynı aylarda arsenikle intihara kalkıştı ve kurtuldu. Bu yüzden tablo çoğu kez bir vasiyet gibi okunur." }
+      ]
+    },
+    "en": {
+      "statement": "The picture is usually read right to left, as three questions.",
+      "items": [
+        { "h": "Right to left", "p": "The sleeping baby on the right is “Where do we come from?”, the fruit-picker in the middle “What are we?”, the old woman on the left “Where are we going?”. Read this way, the picture is one life, from birth to death." },
+        { "h": "The garden", "p": "The central figure picks fruit from a tree. One reading links this to the first sin in the Garden of Eden. Gauguin had gone to Tahiti looking for a simpler life than the one he knew in France." },
+        { "h": "A last testament", "p": "Gauguin wrote in a letter that he wanted to paint one large canvas before dying. In the same months he tried to kill himself with arsenic, and survived. The picture is often read as a testament." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Tahiti’den Boston’a.",
+      "items": [
+        { "y": "1897", "p": "Gauguin tabloyu Tahiti’de, yılın sonuna doğru yaptı; sağ üst köşeye adını ve 1897 yılını yazdı." },
+        { "y": "1898", "p": "Tablo Paris’e gönderildi ve kasımda Ambroise Vollard’ın galerisinde sergilendi." },
+        { "y": "1936", "p": "Boston’daki Museum of Fine Arts tabloyu New York’taki Marie Harriman Galerisi’nden satın aldı." }
+      ]
+    },
+    "en": {
+      "statement": "From Tahiti to Boston.",
+      "items": [
+        { "y": "1897", "p": "Gauguin painted the picture in Tahiti towards the end of the year, and wrote his name and 1897 in the top right corner." },
+        { "y": "1898", "p": "It was sent to Paris and shown in November at Ambroise Vollard’s gallery." },
+        { "y": "1936", "p": "The Museum of Fine Arts, Boston, bought it from the Marie Harriman Gallery in New York." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Boston’daki Museum of Fine Arts’ta.",
+    "en": "The painting hangs today in the Museum of Fine Arts, Boston."
+  },
+  "credits": {
+    "tr": "Tarama Wildenstein Plattner Institute’tan, Wikimedia Commons üzerinden; kamu malı. Bilgiler Museum of Fine Arts’ın kataloğu, Gauguin’in Daniel de Monfreid’e mektupları, Web Gallery of Art ile İngilizce, Fransızca ve Almanca Vikipedi’den.",
+    "en": "The scan is from the Wildenstein Plattner Institute, via Wikimedia Commons; public domain. Facts from the Museum of Fine Arts catalogue, Gauguin’s letters to Daniel de Monfreid, the Web Gallery of Art, and the English, French and German Wikipedia."
+  },
+  "sources": [
+    "https://collections.mfa.org/objects/32558",
+    "https://en.wikipedia.org/wiki/Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F",
+    "https://fr.wikipedia.org/wiki/D'où_venons-nous_%3F_Que_sommes-nous_%3F_Où_allons-nous_%3F",
+    "https://de.wikipedia.org/wiki/Woher_kommen_wir%3F_Wer_sind_wir%3F_Wohin_gehen_wir%3F",
+    "https://archive.org/stream/letterspaulgaug00gauggoog/letterspaulgaug00gauggoog_djvu.txt",
+    "https://www.wga.hu/html_m/g/gauguin/06/tahiti66.html",
+    "https://19thcenturyart-facos.com/artwork/where-do-we-come-what-are-we-where-are-we-going",
+    "https://smarthistory.org/gauguin-where-do-we-come-from-what-are-we-where-are-we-going/",
+    "https://dergipark.org.tr/tr/pub/ijca/article/581310",
+    "https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_(1897-98).jpg"
+  ]
+}

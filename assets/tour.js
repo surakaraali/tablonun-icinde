@@ -101,7 +101,9 @@ function layout() {
 function sizeHero() {
   const em = heroTitle.getBoundingClientRect().width / parseFloat(getComputedStyle(heroTitle).fontSize);
   const gutter = Math.min(96, Math.max(24, W * 0.06));
-  const size = mobile ? (W - 2 * gutter) / em : Math.min(H * 0.19, (W * 0.5) / em);
+  const lines = heroTitle.querySelectorAll('.l').length || 2;
+  // a line is at most 19% of the height, and three lines share 38%: a phone held sideways is wide but short
+  const size = Math.min(H * 0.19, (H * 0.38) / lines, mobile ? (W - 2 * gutter) / em : (W * 0.5) / em);
   stage.style.setProperty('--hero-size', `${Math.floor(size)}px`);
 }
 
@@ -215,7 +217,7 @@ function setCue(c, vin, vout) {
   if (key === c.last) return;
   c.last = key;
   const on = vin > 0 && vout < 1;
-  c.el.style.visibility = on ? 'visible' : 'hidden';
+  c.el.style.opacity = on ? 1 : 0; // opacity, not visibility, so screen readers still read every stop
   if (!on) return;
   const n = c.lines.length, s = 0.14;
   c.lines.forEach((line, j) => {
@@ -291,7 +293,19 @@ function frame(now) {
 function kick() { if (!raf) raf = requestAnimationFrame(frame); }
 
 addEventListener('scroll', () => { readScroll(); kick(); }, { passive: true });
-new ResizeObserver(() => { layout(); readScroll(); kick(); }).observe(stage);
+// The tour's height follows the screen's, so after a turn of the phone the same scroll offset would be
+// another stop: put the reader back where they were in the tour.
+let seen = '';
+new ResizeObserver(() => {
+  const size = `${stage.clientWidth}x${stage.clientHeight}`, keep = target;
+  layout();
+  if (seen && size !== seen && keep > 0 && keep < TOTAL) {
+    const len = tour.offsetHeight - stage.offsetHeight;
+    scrollTo({ top: tour.getBoundingClientRect().top + scrollY + (keep / TOTAL) * len, behavior: 'instant' });
+  }
+  seen = size;
+  readScroll(); kick();
+}).observe(stage);
 document.fonts.ready.then(sizeHero);
 
 layout();
@@ -299,5 +313,3 @@ readScroll();
 cur = target; // start where the page already is (reload mid-tour)
 kick();
 
-// Debug handle for checking the timeline from the console.
-window.__tur = { KEYS, TOTAL, cameraAt, render, get u() { return cur; } };

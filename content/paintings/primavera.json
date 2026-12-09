@@ -1,0 +1,124 @@
+{
+  "id": "primavera",
+  "slug": { "tr": "primavera", "en": "primavera" },
+  "year": 1480,
+  "date": { "tr": "y. 1480", "en": "c. 1480" },
+  "artist": "Sandro Botticelli",
+  "title": { "tr": "Primavera", "en": "Primavera" },
+  "titleLines": { "tr": ["Primavera"], "en": ["Primavera"] },
+  "museum": { "tr": "Uffizi Galerisi, Floransa", "en": "Uffizi Galleries, Florence" },
+  "palette": { "ground": "#151216", "paper": "#e9d7b0", "accent": "#d9774f" },
+  "lead": {
+    "tr": "Sandro Botticelli’nin 1480 dolaylarında yaptığı tablo, yedi durakta.",
+    "en": "Sandro Botticelli’s painting of about 1480, in seven stops."
+  },
+  "alt": {
+    "tr": "Sandro Botticelli, Primavera, y. 1480. Karanlık bir portakal korusunda, çiçekli bir çayırda dokuz figür. Ortada kırmızı pelerinli Venüs, üstünde gözü bağlı Kupid. Solda el ele dans eden üç Güzel ve asasını yukarı kaldırmış Merkür. Sağda çiçekli elbisesiyle Flora, ağzından çiçekler dökülen Kloris ve ona uzanan mavimsi Zefiros.",
+    "en": "Sandro Botticelli, Primavera, c. 1480. Nine figures stand in a flowering meadow in a dark orange grove. In the centre is Venus in a red cloak, with a blindfolded Cupid above her. On the left the three Graces dance hand in hand and Mercury raises his staff. On the right are Flora in a flowered dress, Chloris with flowers spilling from her mouth, and the bluish Zephyrus reaching for her."
+  },
+  "focus": "kloris",
+  "hero": { "frame": [[0, 0.1, 1, 0.7], [0.37, 0, 0.3, 1]] },
+  "stops": [
+    {
+      "id": "merkur",
+      "frame": [[0.00, 0.10, 0.25, 0.38], [0.02, 0.10, 0.24, 0.46]],
+      "tr": { "name": "Merkür", "lines": ["Kırmızı pelerinli", "bir genç, asasını", "bulutlara uzatıyor."] , "body": "Miğferinden ve kanatlı çizmelerinden tanınan Merkür. Tabloyu sol kenarda o kapatıyor." },
+      "en": { "name": "Mercury", "lines": ["A youth in red", "raises his staff", "to the clouds."], "body": "Mercury, known by his helmet and winged sandals. He closes the picture on the left." }
+    },
+    {
+      "id": "guzeller",
+      "frame": [[0.15, 0.22, 0.28, 0.42], [0.16, 0.22, 0.25, 0.48]],
+      "tr": { "name": "Güzeller", "lines": ["Tül elbiseli", "üç kadın, el ele", "dans ediyor."], "body": "Üç Güzeller: Venüs’ün yanından ayrılmayan küçük tanrıçalar. Bir halka kurmuş, dönüyorlar." },
+      "en": { "name": "Graces", "lines": ["Three women", "in veils of gauze", "dance hand in hand."], "body": "The three Graces, minor goddesses who attend Venus. They dance in a ring." }
+    },
+    {
+      "id": "kupid",
+      "frame": [[0.37, 0.00, 0.26, 0.36], [0.39, 0.00, 0.24, 0.40]],
+      "tr": { "name": "Kupid", "lines": ["Portakalların", "arasında gözü", "bağlı bir çocuk."], "body": "Kupid ok atmak üzere. Çevresindeki portakallar Medici ailesinin simgesi sayılır." },
+      "en": { "name": "Cupid", "lines": ["Among the oranges,", "a blindfolded child."], "body": "Cupid is about to shoot. The oranges around him are taken as an emblem of the Medici family." }
+    },
+    {
+      "id": "venus",
+      "frame": [[0.38, 0.18, 0.26, 0.40], [0.395, 0.17, 0.24, 0.46]],
+      "tr": { "name": "Venüs", "lines": ["Kırmızı pelerinli", "bir kadın, bir eli", "hafifçe kalkık."], "body": "Venüs ortada, ötekilerden biraz geride duruyor. Bu bahçe onun bahçesi diye okunur." },
+      "en": { "name": "Venus", "lines": ["A woman in a", "red cloak raises", "one hand."], "body": "Venus stands at the centre, a little behind the others. The garden is read as hers." }
+    },
+    {
+      "id": "flora",
+      "frame": [[0.54, 0.22, 0.25, 0.40], [0.55, 0.22, 0.235, 0.46]],
+      "tr": { "name": "Flora", "lines": ["Çiçek desenli", "bir elbise, eteğinde", "güller."], "body": "Baharın tanrıçası Flora. Yanındaki periyle aynı kişi: Kloris’in dönüşmüş hâli." },
+      "en": { "name": "Flora", "lines": ["A dress patterned", "with flowers,", "roses in her lap."], "body": "Flora, goddess of spring. She is the nymph beside her, Chloris, after her change." }
+    },
+    {
+      "id": "kloris",
+      "frame": [[0.66, 0.26, 0.26, 0.40], [0.68, 0.28, 0.24, 0.44]],
+      "tr": { "name": "Kloris", "lines": ["Bir perinin", "ağzından çiçekler", "dökülüyor."], "body": "Öykü Ovidius’tan: Zefiros’un yakaladığı peri Kloris, Flora’ya dönüşür. Dönüşüm ağzından dökülen çiçeklerle başlıyor." },
+      "en": { "name": "Chloris", "lines": ["Flowers spill", "from a nymph’s", "mouth."], "body": "The story is Ovid’s: seized by Zephyrus, the nymph Chloris turns into Flora. The change begins with the flowers at her mouth." }
+    },
+    {
+      "id": "zefiros",
+      "frame": [[0.74, 0.12, 0.26, 0.40], [0.76, 0.12, 0.24, 0.48]],
+      "tr": { "name": "Zefiros", "lines": ["Mavimsi bir figür", "ağaçların arasından", "uzanıyor."], "body": "Baharı getiren batı rüzgârı Zefiros, Kloris’i yakalamak üzere." },
+      "en": { "name": "Zephyrus", "lines": ["A bluish figure", "leans in through", "the trees."], "body": "Zephyrus, the west wind that brings the spring, about to seize Chloris." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir portakal korusu,", "dokuz figür."], "body": "Tablo 15. yüzyılın sonunda Floransa’da, Lorenzo di Pierfrancesco de’ Medici’nin ailesinin evinde, sırtlıklı bir sandığın üstünde asılıydı." },
+    "en": { "lines": ["An orange grove,", "nine figures."], "body": "In the late 15th century it hung in Florence, in the house of Lorenzo di Pierfrancesco de’ Medici’s family, above a high-backed chest." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablonun anlamı hâlâ tartışılıyor; üç okuma öne çıkıyor.",
+      "items": [
+        { "h": "Baharın gelişi", "p": "Bir okumaya göre öykü sağdan sola akar: batı rüzgârı Zefiros Kloris’i yakalar, Kloris çiçeklerin tanrıçası Flora’ya dönüşür, ortada Venüs’ün bahçesi açılır, en solda Merkür bulutlara uzanır. Bazıları bunu mevsimlerin değişimi diye okur." },
+        { "h": "Bir düğün", "p": "Tablo, Lorenzo di Pierfrancesco de’ Medici’nin ailesinin evindeydi. Bazı araştırmacılar onu Lorenzo’nun 1482’deki düğününe bağlar; portakallar da Medicilerin simgesi sayılır. Tablonun tarihi tartışmalı olduğu için bu bağ kesin değil." },
+        { "h": "Venüs’ün erdemi", "p": "Başka bir okuma tabloyu Medici çevresinde konuşulan Yeni Platoncu düşünceye bağlar; merkezde Venüs’ün erdemi durur. Uffizi’ye göre tablonun tam anlamı hâlâ bir sır." }
+      ]
+    },
+    "en": {
+      "statement": "Its meaning is still debated; three readings stand out.",
+      "items": [
+        { "h": "Spring arriving", "p": "One reading runs from right to left: Zephyrus, the west wind, seizes Chloris; she becomes Flora, goddess of flowers; Venus’s garden opens in the centre; Mercury, at the far left, reaches for the clouds. Some take it as the turn of the seasons." },
+        { "h": "A wedding", "p": "The painting belonged to the family of Lorenzo di Pierfrancesco de’ Medici. Some scholars link it to Lorenzo’s wedding in 1482, and the oranges are taken as a Medici emblem. Since the painting’s date is disputed, the link is not certain." },
+        { "h": "Venus’s virtue", "p": "Another reading ties it to the Neoplatonic thought discussed in the Medici circle, with the virtue of Venus at its centre. The Uffizi says the full meaning remains a mystery." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Bir Medici evinden müzeye.",
+      "items": [
+        { "y": "y. 1480", "p": "Botticelli tabloyu ahşap bir pano üzerine tempera ile yaptı." },
+        { "y": "1550", "p": "Giorgio Vasari tabloyu Medicilerin Castello’daki villasında gördü ve yazdı." },
+        { "y": "1919", "p": "Tablo Uffizi’ye taşındı; o günden beri orada." }
+      ]
+    },
+    "en": {
+      "statement": "From Medici house to museum.",
+      "items": [
+        { "y": "c. 1480", "p": "Botticelli painted it in tempera on a wooden panel." },
+        { "y": "1550", "p": "Giorgio Vasari saw it at the Medici villa of Castello and wrote about it." },
+        { "y": "1919", "p": "It moved to the Uffizi, where it has hung ever since." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Floransa’daki Uffizi Galerisi’nde.",
+    "en": "The painting hangs today in the Uffizi Galleries, Florence."
+  },
+  "credits": {
+    "tr": "Tarama Google Art Project’ten, Wikimedia Commons üzerinden; kamu malı. Bilgiler Uffizi’nin sayfalarından, Google Arts & Culture’daki Uffizi kaydından, Washington and Lee Üniversitesi’nin “Florence as It Was” sitesinden, Finestre sull’Arte’den, İtalyanca ve İngilizce Vikipedi’den.",
+    "en": "The scan is from the Google Art Project, via Wikimedia Commons; public domain. Facts from the Uffizi’s pages, the Uffizi’s Google Arts & Culture entry, Washington and Lee University’s Florence as It Was, Finestre sull’Arte, and the Italian and English Wikipedia."
+  },
+  "sources": [
+    "https://www.uffizi.it/en/artworks/botticelli-spring",
+    "https://www.uffizi.it/en/artworks/birth-of-venus",
+    "https://artsandculture.google.com/asset/la-primavera-spring/yQER9P-WIU2k9A",
+    "https://florenceasitwas.wlu.edu/art/primavera-botticelli",
+    "https://finestresullarte.info/en/works-and-artists/the-plant-species-in-sandro-botticelli-s-primavera",
+    "https://it.wikipedia.org/wiki/Primavera_(Botticelli)",
+    "https://en.wikipedia.org/wiki/Primavera_(Botticelli)",
+    "https://en.wikipedia.org/wiki/Charites",
+    "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
+  ]
+}

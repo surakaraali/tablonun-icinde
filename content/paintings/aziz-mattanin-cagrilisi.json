@@ -1,0 +1,123 @@
+{
+  "id": "aziz-mattanin-cagrilisi",
+  "slug": { "tr": "aziz-mattanin-cagrilisi", "en": "the-calling-of-saint-matthew" },
+  "year": 1599,
+  "date": { "tr": "1599–1600", "en": "1599–1600" },
+  "artist": "Caravaggio",
+  "title": { "tr": "Aziz Matta’nın Çağrılışı", "en": "The Calling of Saint Matthew" },
+  "titleLines": { "tr": ["Aziz Matta’nın", "Çağrılışı"], "en": ["The Calling", "of Saint Matthew"] },
+  "museum": { "tr": "San Luigi dei Francesi, Roma", "en": "San Luigi dei Francesi, Rome" },
+  "palette": { "ground": "#15120e", "paper": "#d8cdb2", "accent": "#d0623e" },
+  "lead": {
+    "tr": "Caravaggio’nun 1599–1600 tarihli tablosu, yedi durakta.",
+    "en": "Caravaggio’s painting of 1599–1600, in seven stops."
+  },
+  "alt": {
+    "tr": "Caravaggio, Aziz Matta’nın Çağrılışı, 1599–1600. Karanlık bir odada, solda bir masanın çevresinde dönemin giysileri içinde beş adam; masada sikkeler. Sağda yalınayak İsa ile Petrus duruyor; İsa kolunu masaya doğru uzatmış. Sağ üstten giren bir ışık duvarı ve yüzleri aydınlatıyor; yukarıda kapalı bir pencere.",
+    "en": "Caravaggio, The Calling of Saint Matthew, 1599–1600. In a dark room, five men in the dress of the day sit around a table on the left, with coins on it. On the right stand Christ and Peter, barefoot; Christ stretches his arm towards the table. Light from the upper right falls across the wall and the faces; above is a closed window."
+  },
+  "focus": "el",
+  "hero": { "frame": [[0, 0.25, 1, 0.5], [0.3, 0, 0.43, 1]] },
+  "stops": [
+    {
+      "id": "pencere",
+      "frame": [[0.48, 0.00, 0.36, 0.36], [0.52, 0.00, 0.30, 0.40]],
+      "tr": { "name": "Pencere", "lines": ["Duvarda bir pencere,", "çerçevesi haç gibi."], "body": "Odayı aydınlatan ışık bu pencereden gelmiyor. Sağ üstten, resmin dışında kalan görünmeyen bir kaynaktan giriyor." },
+      "en": { "name": "Window", "lines": ["A window,", "its frame shaped", "like a cross."], "body": "The light in the room does not come from this window. It enters from the upper right, from an unseen source outside the picture." }
+    },
+    {
+      "id": "isa",
+      "frame": [[0.66, 0.32, 0.34, 0.36], [0.70, 0.30, 0.30, 0.40]],
+      "tr": { "name": "İsa", "lines": ["Sağda İsa,", "önünde Petrus."], "body": "Matta İncili’ndeki sahnede Petrus geçmez. Caravaggio onu İsa’nın önüne, izleyiciye en yakın yere koymuş." },
+      "en": { "name": "Christ", "lines": ["Christ on the right,", "Peter in front."], "body": "Peter is not in the Gospel passage. Caravaggio placed him in front of Christ, closest to us." }
+    },
+    {
+      "id": "el",
+      "frame": [[0.56, 0.30, 0.30, 0.30], [0.58, 0.28, 0.26, 0.34]],
+      "tr": { "name": "El", "lines": ["İsa’nın eli", "masaya uzanıyor."], "body": "Bu el, Michelangelo’nun Sistina Şapeli tavanındaki Âdem’in elini neredeyse aynen tekrarlar." },
+      "en": { "name": "Hand", "lines": ["Christ’s hand", "reaches out", "to the table."], "body": "The hand almost repeats Adam’s, from Michelangelo’s Creation of Adam on the Sistine Chapel ceiling." }
+    },
+    {
+      "id": "genc",
+      "frame": [[0.36, 0.36, 0.28, 0.28], [0.37, 0.34, 0.26, 0.34]],
+      "tr": { "name": "Genç", "lines": ["Tüylü şapkalı genç", "İsa’ya dönmüş."], "body": "Masadakiler ressamın kendi döneminin renkli giysileri içinde. İsa ile Petrus ise yalınayak, eski usul örtülere sarılı." },
+      "en": { "name": "Youth", "lines": ["A youth in", "a plumed hat", "turns to Christ."], "body": "The men at the table wear the bright clothes of the painter’s own day. Christ and Peter go barefoot, wrapped in old-style robes." }
+    },
+    {
+      "id": "matta",
+      "frame": [[0.22, 0.38, 0.28, 0.28], [0.23, 0.36, 0.26, 0.34]],
+      "tr": { "name": "Matta", "lines": ["Sakallı adam", "kendini gösteriyor."], "body": "Çoğu yorumcu onu Matta sayar. Bir başka okumaya göre parmağı kendini değil, masanın ucundaki genci gösteriyor." },
+      "en": { "name": "Matthew", "lines": ["The bearded man", "points to himself."], "body": "Most take him to be Matthew. Another reading has his finger point not at himself but at the young man at the end of the table." }
+    },
+    {
+      "id": "sikkeler",
+      "frame": [[0.10, 0.40, 0.30, 0.30], [0.12, 0.38, 0.27, 0.36]],
+      "tr": { "name": "Sikkeler", "lines": ["Başı eğik bir genç", "paraları sayıyor."], "body": "İncil’e göre Matta bir vergi memuruydu. İsa onu vergi masasında oturur görür ve “Ardımdan gel” der." },
+      "en": { "name": "Coins", "lines": ["Head bowed,", "a young man", "counts the coins."], "body": "In the Gospel, Matthew is a tax collector. Jesus sees him sitting at the tax table and says: “Follow me.”" }
+    },
+    {
+      "id": "kilic",
+      "frame": [[0.40, 0.54, 0.30, 0.38], [0.42, 0.52, 0.27, 0.42]],
+      "tr": { "name": "Kılıç", "lines": ["Sırtı dönük bir genç,", "yanında bir kılıç."], "body": "Bu, Caravaggio’nun ilk büyük kilise siparişiydi. Onu bu iş için hamisi Kardinal Francesco Maria del Monte önerdi." },
+      "en": { "name": "Sword", "lines": ["A youth seen", "from behind,", "a sword beside him."], "body": "This was Caravaggio’s first major church commission. His patron, Cardinal Francesco Maria del Monte, put him forward for it." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir el uzanıyor,", "bir parmak", "kendini gösteriyor."], "body": "Tablo hâlâ yapıldığı şapelde. Karşısında Matta’nın Şehit Edilişi, ortada 1602 tarihli Aziz Matta ve Melek asılı." },
+    "en": { "lines": ["A hand reaches out,", "a finger", "points back."], "body": "It still hangs in the chapel it was made for, facing The Martyrdom of Saint Matthew, with The Inspiration of Saint Matthew of 1602 between them." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla üç açıdan okunuyor.",
+      "items": [
+        { "h": "Işık", "p": "Işık sağ üstten, görünmeyen bir kaynaktan gelir ve İsa’ya bakan yüzlere düşer. Bazı yorumcular onu Tanrı’nın lütfu diye okur; İsa’nın hemen üstünden çıkıp onunla birlikte masaya doğru ilerler." },
+        { "h": "Hangisi Matta", "p": "Sanat tarihçilerinin çoğu, kendini gösteren sakallı adamı Matta sayar. Bazıları ise Matta’nın masanın ucunda, başını kaldırmadan para sayan genç olduğunu düşünür; sakallı adamın parmağı ona uzanır." },
+        { "h": "İkinci Âdem", "p": "İsa’nın eli Michelangelo’nun Âdem’ini tekrarlar. Bazı yorumculara göre bu bilinçli bir karşılık: Âdem orada hayatı alıyordu, burada İsa “ikinci Âdem” olarak hayat veriyor." }
+      ]
+    },
+    "en": {
+      "statement": "The painting is usually read in three ways.",
+      "items": [
+        { "h": "The light", "p": "The light comes from the upper right, from an unseen source, and falls on the faces turned to Christ. Some read it as divine grace: it starts just above Christ and travels with him towards the table." },
+        { "h": "Which is Matthew", "p": "Most art historians take the bearded man pointing at himself to be Matthew. Others think Matthew is the young man at the end of the table, counting money without looking up, and that the bearded man points at him." },
+        { "h": "Second Adam", "p": "Christ’s hand repeats Michelangelo’s Adam. Some see a deliberate answer: there Adam receives life, here Christ, the “second Adam”, gives it." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Bir vasiyetten bir şapele.",
+      "items": [
+        { "y": "1585", "p": "Fransız kardinal Matthieu Cointrel, İtalyancasıyla Matteo Contarelli, öldü. Adaşı Aziz Matta’ya adanacak şapel için para bıraktı." },
+        { "y": "1599", "p": "Caravaggio 23 Temmuz’da şapelin iki yan duvarı için sözleşme imzaladı." },
+        { "y": "1600", "p": "Kutsal Yıl’da iki tablo da şapeldeki yerini aldı." }
+      ]
+    },
+    "en": {
+      "statement": "From a will to a chapel.",
+      "items": [
+        { "y": "1585", "p": "The French cardinal Matthieu Cointrel, Matteo Contarelli in Italian, died. He left money for a chapel dedicated to his namesake, Saint Matthew." },
+        { "y": "1599", "p": "On 23 July Caravaggio signed the contract for the chapel’s two side walls." },
+        { "y": "1600", "p": "In the Holy Year both paintings were in place in the chapel." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Roma’da, San Luigi dei Francesi kilisesinin Contarelli Şapeli’nde, yapıldığı yerde.",
+    "en": "The painting hangs today in the Contarelli Chapel of San Luigi dei Francesi in Rome, the chapel it was made for."
+  },
+  "credits": {
+    "tr": "Fotoğraf Gleb Simonov, kilisede çekildi; Wikimedia Commons, CC0 1.0. Tablo kamu malı. Bilgiler İngilizce Vikipedi, Smarthistory, Washington Üniversitesi’nin Roma sayfaları, Aleteia, New Liturgical Movement ve DailyArt’tan.",
+    "en": "Photograph by Gleb Simonov, taken in the church; Wikimedia Commons, CC0 1.0. The painting is in the public domain. Facts from the English Wikipedia, Smarthistory, the University of Washington’s Rome pages, Aleteia, New Liturgical Movement and DailyArt."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+    "https://en.wikipedia.org/wiki/Paintings_in_the_Contarelli_Chapel",
+    "https://courses.lumenlearning.com/suny-arthistory2/chapter/caravaggios-calling-of-st-matthew/",
+    "https://depts.washington.edu/hrome/Authors/kelih/Caravaggio/pub_zbarticle_view_printable.html",
+    "https://aleteia.org/2017/02/06/follow-me-the-message-in-caravaggios-the-calling-of-st-matthew/",
+    "https://www.newliturgicalmovement.org/2025/09/caravaggios-st-matthew.html",
+    "https://www.dailyartmagazine.com/masterpiece-story-calling-of-saint-matthew-by-caravaggio/",
+    "https://commons.wikimedia.org/wiki/File:Caravaggio_—_The_Calling_of_Saint_Matthew.jpg"
+  ]
+}

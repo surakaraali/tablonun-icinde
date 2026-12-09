@@ -1,0 +1,120 @@
+{
+  "id": "moulin-de-la-galette",
+  "slug": { "tr": "moulin-de-la-galette-balosu", "en": "bal-du-moulin-de-la-galette" },
+  "year": 1876,
+  "artist": "Pierre-Auguste Renoir",
+  "title": { "tr": "Moulin de la Galette Balosu", "en": "Bal du moulin de la Galette" },
+  "titleLines": { "tr": ["Moulin de la", "Galette Balosu"], "en": ["Bal du moulin", "de la Galette"] },
+  "museum": { "tr": "Musée d’Orsay, Paris", "en": "Musée d’Orsay, Paris" },
+  "palette": { "ground": "#081624", "paper": "#dfd1b8", "accent": "#ba6d40" },
+  "lead": {
+    "tr": "Pierre-Auguste Renoir’ın 1876 tarihli tablosu, yedi durakta.",
+    "en": "Pierre-Auguste Renoir’s painting of 1876, in seven stops."
+  },
+  "alt": {
+    "tr": "Pierre-Auguste Renoir, Moulin de la Galette Balosu, 1876. Ağaçların ve asılı lambaların altında, açık havada kalabalık bir balo. Solda çiftler dans ediyor; önde bir bankta çizgili elbiseli bir kız ve yanında bir kadın, sağda bir masanın çevresinde adamlar. Zemine ve giysilere güneş lekeleri düşüyor.",
+    "en": "Pierre-Auguste Renoir, Bal du moulin de la Galette, 1876. A crowded open-air dance under trees and hanging lamps. Couples dance on the left; in front, a girl in a striped dress sits on a bench beside a woman, and men gather round a table on the right. Patches of sunlight fall on the ground and the clothes."
+  },
+  "focus": "estelle",
+  "hero": { "frame": [[0.1, 0.2, 0.8, 0.6], [0.38, 0.1, 0.3, 0.85]] },
+  "stops": [
+    {
+      "id": "lambalar",
+      "frame": [[0.16, 0.00, 0.32, 0.40], [0.20, 0.00, 0.26, 0.45]],
+      "tr": { "name": "Lambalar", "lines": ["Ağaçların altında", "asılı lambalar."], "body": "Burası Montmartre’deki Moulin de la Galette: pazar öğleden sonraları çalışan Parislilerin dans edip içtiği açık hava balosu." },
+      "en": { "name": "Lamps", "lines": ["Lamps hanging", "under the trees."], "body": "This is the Moulin de la Galette in Montmartre, where working Parisians came to dance and drink on Sunday afternoons." }
+    },
+    {
+      "id": "dans",
+      "frame": [[0.06, 0.26, 0.34, 0.52], [0.10, 0.26, 0.26, 0.52]],
+      "tr": { "name": "Dans", "lines": ["Solda bir çift", "dans ediyor."], "body": "Rivière’in anılarına göre adam Kübalı ressam Pedro Vidal de Solares; dans ettiği kadın Margot diye bilinen bir model." },
+      "en": { "name": "Dancers", "lines": ["On the left,", "a couple dances."], "body": "According to Rivière’s memoir, the man is the Cuban painter Pedro Vidal de Solares, and his partner a model known as Margot." }
+    },
+    {
+      "id": "isik",
+      "frame": [[0.00, 0.58, 0.30, 0.42], [0.02, 0.54, 0.25, 0.46]],
+      "tr": { "name": "Işık", "lines": ["Yerde ve giysilerde", "güneş lekeleri."], "body": "Rivière’in anlattığına göre tablo 1876 baharında ve yazında, büyük ölçüde açık havada, sahnenin kendisinde boyandı." },
+      "en": { "name": "Light", "lines": ["Patches of sunlight", "on the ground", "and the clothes."], "body": "According to Rivière, it was painted largely outdoors, on the spot, in the spring and summer of 1876." }
+    },
+    {
+      "id": "estelle",
+      "frame": [[0.34, 0.36, 0.32, 0.50], [0.37, 0.40, 0.26, 0.50]],
+      "tr": { "name": "Estelle", "lines": ["Çizgili elbiseli", "bir kız, omzunda", "bir kadının eli."], "body": "Kızın adı Estelle. Kimin kim olduğunu Renoir’ın dostu Georges Rivière anılarında yazdı." },
+      "en": { "name": "Estelle", "lines": ["A girl in a striped", "dress, a woman’s hand", "on her shoulder."], "body": "The girl is Estelle. Renoir’s friend Georges Rivière named many of the sitters in his memoir." }
+    },
+    {
+      "id": "sandalye",
+      "frame": [[0.64, 0.60, 0.36, 0.40], [0.68, 0.56, 0.31, 0.44]],
+      "tr": { "name": "Sandalye", "lines": ["Sarı bir sandalye,", "köşede bir imza."], "body": "Tablo bir süre ressam Gustave Caillebotte’un koleksiyonundaydı; onun ölümünden sonra devlete geçti." },
+      "en": { "name": "Chair", "lines": ["A yellow chair,", "a signature", "in the corner."], "body": "The painting once belonged to the painter Gustave Caillebotte. After his death it passed to the French state." }
+    },
+    {
+      "id": "masa",
+      "frame": [[0.66, 0.36, 0.34, 0.44], [0.72, 0.36, 0.28, 0.48]],
+      "tr": { "name": "Masa", "lines": ["Masada adamlar,", "bardaklar, bir pipo."], "body": "Rivière’e göre bunlar Renoir’ın arkadaşları: ressamlar Franc-Lamy ile Norbert Goeneutte ve Rivière’in kendisi." },
+      "en": { "name": "Table", "lines": ["Men at a table,", "glasses, a pipe."], "body": "Renoir’s friends, according to Rivière: the painters Franc-Lamy and Norbert Goeneutte, and Rivière himself." }
+    },
+    {
+      "id": "sapkalar",
+      "frame": [[0.66, 0.10, 0.34, 0.40], [0.72, 0.12, 0.28, 0.46]],
+      "tr": { "name": "Şapkalar", "lines": ["Hasır şapkalar,", "biri kırmızı", "kurdeleli."], "body": "Renoir bu iş için yakında, Cortot Sokağı’nda bahçeli, harap bir ev kiraladı." },
+      "en": { "name": "Hats", "lines": ["Straw hats, one", "with a red ribbon."], "body": "For this work Renoir rented a run-down house with a garden nearby, on the rue Cortot." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir pazar öğleden", "sonrası, ışık", "ve kalabalık."], "body": "Figürlerin bir kısmı ressamın arkadaşları, bir kısmı balonun müdavimleri." },
+    "en": { "lines": ["A Sunday afternoon,", "light and", "a crowd."], "body": "Some of the figures are the painter’s friends, others regulars at the dance." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla ışığı ve kalabalığıyla okunuyor.",
+      "items": [
+        { "h": "Benekli ışık", "p": "Güneş ağaçların arasından süzülür ve zemine, giysilere, yüzlere lekeler halinde düşer. Orsay’e göre bu ışık 1877’de sert eleştiriler aldı; kimi eleştirmenler ise tabloyu serginin en önemli parçası saydı." },
+        { "h": "Odaksız kalabalık", "p": "Smarthistory’deki okumaya göre tabloda tek bir odak çift yok; göz kalabalığın içinde dolaşır. Fransızca Vikipedi’ye göre sahne üç katta kurulur: önde sohbet, ortada dans, arkada orkestra." },
+        { "h": "Gündelik Paris", "p": "Moulin de la Galette yüksek sosyetenin değil, Montmartre’nin çalışan insanlarının eğlence yeriydi. Tablo, izlenimcilerin modern Paris hayatını konu alışının bir örneği diye okunur." }
+      ]
+    },
+    "en": {
+      "statement": "The painting is mostly read through its light and its crowd.",
+      "items": [
+        { "h": "Dappled light", "p": "Sunlight filters through the trees and falls in patches on the ground, the clothes and the faces. According to the Musée d’Orsay, the light drew harsh criticism in 1877, while other critics called the picture a centrepiece of the show." },
+        { "h": "No centre", "p": "Smarthistory reads it as a picture with no single focal couple, where the eye wanders through the crowd. The French Wikipedia describes three layers: talk in front, dancing in the middle, the band behind." },
+        { "h": "Everyday Paris", "p": "The Moulin de la Galette was a place for Montmartre’s working people, not high society. The painting is read as an example of the Impressionists turning to modern Parisian life." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Montmartre’den Orsay’e.",
+      "items": [
+        { "y": "1876", "p": "Renoir tabloyu Montmartre’de boyadı; Rivière’e göre büyük ölçüde açık havada." },
+        { "y": "1877", "p": "Tablo üçüncü izlenimci sergisinde gösterildi." },
+        { "y": "1986", "p": "Louvre’dan, yeni açılan Musée d’Orsay’e taşındı." }
+      ]
+    },
+    "en": {
+      "statement": "From Montmartre to the Orsay.",
+      "items": [
+        { "y": "1876", "p": "Renoir painted it in Montmartre; according to Rivière, largely outdoors." },
+        { "y": "1877", "p": "It was shown at the third Impressionist exhibition." },
+        { "y": "1986", "p": "It moved from the Louvre to the newly opened Musée d’Orsay." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Paris’teki Musée d’Orsay’de. Daha küçük ikinci bir versiyonu özel bir koleksiyonda.",
+    "en": "The painting hangs today in the Musée d’Orsay, Paris. A smaller second version is in a private collection."
+  },
+  "credits": {
+    "tr": "Tarama Google Arts & Culture’dan, Wikimedia Commons üzerinden; kamu malı. Bilgiler Musée d’Orsay’nin sayfaları, Smarthistory ile İngilizce ve Fransızca Vikipedi’den.",
+    "en": "The scan is from Google Arts & Culture, via Wikimedia Commons; public domain. Facts from the Musée d’Orsay’s pages, Smarthistory, and the English and French Wikipedia."
+  },
+  "sources": [
+    "https://www.musee-orsay.fr/en/artworks/bal-du-moulin-de-la-galette-497",
+    "https://www.musee-orsay.fr/en/node/338131",
+    "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette",
+    "https://fr.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette_(Renoir)",
+    "https://smarthistory.org/auguste-renoir-moulin-de-la-galette/",
+    "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg"
+  ]
+}

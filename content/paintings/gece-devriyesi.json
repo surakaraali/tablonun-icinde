@@ -15,6 +15,7 @@
     "tr": "Rembrandt, Gece Devriyesi, 1642. Büyük bir kapının önünde silahlı bir milis bölüğü toplanıyor. Ortada siyahlar giymiş kaptan ve sarılar giymiş teğmeni; solda ışık içinde küçük bir kız, sağda bir davulcu ve bir köpek.",
     "en": "Rembrandt, The Night Watch, 1642. An armed militia company gathers in front of a large gateway. In the centre, the captain in black beside his lieutenant in yellow; on the left a small girl in the light, on the right a drummer and a dog."
   },
+  "focus": "kaptan",
   "hero": { "frame": [[0, 0.25, 1, 0.6], [0.35, 0, 0.38, 1]] },
   "stops": [
     {

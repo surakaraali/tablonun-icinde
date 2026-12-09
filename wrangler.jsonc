@@ -5,9 +5,9 @@
   "compatibility_date": "2026-09-01",
   // dist/ is made by `npm run build`. Unknown paths get dist/404.html.
   "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" },
-  // database_id is filled in after `wrangler d1 create tablonun-icinde-db`.
+  // made with `wrangler d1 create tablonun-icinde-db` on 2026-12-09; local dev uses its own copy.
   "d1_databases": [
-    { "binding": "DB", "database_name": "tablonun-icinde-db", "database_id": "local", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "tablonun-icinde-db", "database_id": "b3828f69-1075-4d56-95a0-ad68d97efaf5", "migrations_dir": "migrations" }
   ],
   // Served only on its own address (the DNS record and certificate are made on deploy).
   "routes": [{ "pattern": "tablo.surakaraali.dev", "custom_domain": true }],

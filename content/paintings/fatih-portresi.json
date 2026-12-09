@@ -1,0 +1,125 @@
+{
+  "id": "fatih-portresi",
+  "slug": { "tr": "fatih-sultan-mehmetin-portresi", "en": "portrait-of-mehmet-ii" },
+  "year": 1480,
+  "artist": { "tr": "Gentile Bellini’ye atfedilir", "en": "Attributed to Gentile Bellini" },
+  "title": { "tr": "Fatih Sultan Mehmet’in Portresi", "en": "Portrait of Mehmet II" },
+  "titleLines": { "tr": ["Fatih Sultan", "Mehmet’in", "Portresi"], "en": ["Portrait of", "Mehmet II"] },
+  "museum": { "tr": "National Gallery, Londra", "en": "National Gallery, London" },
+  "palette": { "ground": "#1d1a12", "paper": "#e2d6b4", "accent": "#c9a04a" },
+  "lead": {
+    "tr": "Gentile Bellini’ye atfedilen 1480 tarihli portre, yedi durakta.",
+    "en": "A portrait of 1480 attributed to Gentile Bellini, in seven stops."
+  },
+  "alt": {
+    "tr": "Gentile Bellini’ye atfedilen Fatih Sultan Mehmet portresi, 1480. Sultan taş bir kemerin altında, göğsüne kadar görünüyor; yüzü sola dönük. Başında kırmızı bir külahın çevresine sarılmış beyaz bir sarık, sırtında kürk yakalı kırmızı bir kaftan var. Önündeki korkuluğa mücevherli bir örtü sarkıyor. Kemerin iki yanında üçer altın taç, alt köşelerde yazılı iki levha.",
+    "en": "Portrait of Mehmet II, 1480, attributed to Gentile Bellini. The sultan is seen to the chest under a stone arch, facing left. He wears a white turban wound round a red cap and a red kaftan with a fur collar. A jewelled cloth hangs over the ledge in front of him. Three gold crowns stand on each side of the arch, and two lettered tablets sit in the lower corners."
+  },
+  "focus": "yuz",
+  "hero": { "frame": [[0, 0.12, 1, 0.5], [0.18, 0, 0.62, 1]] },
+  "stops": [
+    {
+      "id": "taclar",
+      "frame": [[0.00, 0.03, 0.30, 0.24], [0.01, 0.03, 0.25, 0.25]],
+      "tr": { "name": "Taçlar", "lines": ["Kemerin iki yanında", "üçer altın taç."], "body": "Aynı üç taç, Bellini’nin Mehmet için yaptığı madalyanın arkasında da var. Bir okumaya göre Yunanistan’ı, Trabzon’u ve Asya’yı gösterir." },
+      "en": { "name": "Crowns", "lines": ["Three gold crowns", "on each side", "of the arch."], "body": "The same three crowns are on the back of Bellini’s medal of Mehmet. One reading has them stand for Greece, Trebizond and Asia." }
+    },
+    {
+      "id": "kemer",
+      "frame": [[0.28, 0.02, 0.44, 0.32], [0.33, 0.02, 0.34, 0.36]],
+      "tr": { "name": "Kemer", "lines": ["Yaprak oymalı", "taş bir kemer."], "body": "Kemerin süsleri, Bellini’nin şehri Venedik’te o yıllarda yapılan kapıları andırır." },
+      "en": { "name": "Arch", "lines": ["A stone arch", "carved with leaves."], "body": "Its carving recalls the doorways being built in Bellini’s own city, Venice, at the time." }
+    },
+    {
+      "id": "sarik",
+      "frame": [[0.24, 0.16, 0.46, 0.34], [0.27, 0.16, 0.40, 0.36]],
+      "tr": { "name": "Sarık", "lines": ["Kırmızı bir külahın", "çevresine sarılmış", "beyaz bir sarık."], "body": "Mehmet 1479’da Venedik’ten portre yapacak bir ressam istedi. Gönderilen Bellini, İstanbul’da bir buçuk yıl kadar kaldı." },
+      "en": { "name": "Turban", "lines": ["A white turban", "wound round", "a red cap."], "body": "In 1479 Mehmet asked Venice for a portrait painter. Bellini was sent, and stayed in Istanbul for about a year and a half." }
+    },
+    {
+      "id": "yuz",
+      "frame": [[0.27, 0.34, 0.30, 0.22], [0.29, 0.33, 0.27, 0.27]],
+      "tr": { "name": "Yüz", "lines": ["Kemerli bir burun,", "kısa bir sakal,", "uzağa bir bakış."], "body": "Tablo 19. yüzyılda yer yer yeniden boyandı, en çok da figür. Görülenin ne kadarının Bellini’nin elinden çıktığı tartışılıyor." },
+      "en": { "name": "Face", "lines": ["A hooked nose,", "a short beard,", "a distant gaze."], "body": "Parts were repainted in the 19th century, the figure most of all. How much of what we see is Bellini’s own work is still debated." }
+    },
+    {
+      "id": "kaftan",
+      "frame": [[0.26, 0.46, 0.46, 0.34], [0.33, 0.46, 0.32, 0.34]],
+      "tr": { "name": "Kaftan", "lines": ["Kürk yakalı", "kırmızı bir kaftan."], "body": "Rivayete göre Mehmet 1481’de ölünce oğlu II. Bayezid portreyi çarşıda sattırdı." },
+      "en": { "name": "Kaftan", "lines": ["A red kaftan", "with a fur collar."], "body": "The story goes that after Mehmet died in 1481, his son Bayezid II had the portrait sold in the bazaar." }
+    },
+    {
+      "id": "inci-tac",
+      "frame": [[0.33, 0.76, 0.32, 0.24], [0.35, 0.74, 0.27, 0.26]],
+      "tr": { "name": "İnci taç", "lines": ["Mücevherli örtünün", "ortasında incilerden", "küçük bir taç."], "body": "Yukarıdaki altı taçla birlikte yedi eder. Bir okumaya göre altısı önceki sultanları, yedincisi Mehmet’i gösterir." },
+      "en": { "name": "Pearl crown", "lines": ["In the jewelled", "cloth, a small", "crown of pearls."], "body": "With the six above, it makes seven. One reading has the six stand for the earlier sultans and the seventh for Mehmet." }
+    },
+    {
+      "id": "tarih",
+      "frame": [[0.72, 0.76, 0.28, 0.24], [0.74, 0.75, 0.25, 0.25]],
+      "tr": { "name": "Tarih", "lines": ["Sağ köşede bir levha,", "Roma rakamlarıyla", "bir tarih."], "body": "Yazıtın çoğu silinmiş ama tarih okunuyor: Kasım 1480. Mehmet beş ay kadar sonra, Mayıs 1481’de öldü." },
+      "en": { "name": "Date", "lines": ["Bottom right,", "a date in", "Roman numerals."], "body": "Most of the lettering is worn away, but the date can be read: November 1480. Mehmet died about five months later, in May 1481." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Venedikli bir ressam,", "Osmanlı bir sultan."], "body": "Portreyi 19. yüzyılda İngiliz Austen Henry Layard satın aldı. Vasiyetiyle 1916’da National Gallery’ye geçti." },
+    "en": { "lines": ["A Venetian painter,", "an Ottoman sultan."], "body": "The Englishman Austen Henry Layard bought the portrait in the 19th century. It came to the National Gallery under his will in 1916." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Portre çoğunlukla üç başlıkta tartışılıyor.",
+      "items": [
+        { "h": "Taçlar", "p": "Kemerin iki yanındaki üçer taç, Bellini’nin Mehmet madalyasında da var. Eski bir okumaya göre Mehmet’in yönettiği toprakları gösterir: Yunanistan, Trabzon, Asya. Daha yeni bir öneriye göre altı taç önceki altı sultandır; örtüdeki inci taç da Mehmet’in kendisi." },
+        { "h": "İki dünya", "p": "Sultan, Venedik kapılarını andıran bir kemerin altında duruyor; önüne mücevherli bir Osmanlı işlemesi sarkıyor. Bazılarına göre portre, Avrupa ve İslam dünyasından gelen öğeleri bir araya getiriyor." },
+        { "h": "Kimin eli", "p": "Tablo ağır hasar gördü ve 19. yüzyılda yer yer yeniden boyandı, en çok da figür. Bu yüzden Bellini’nin elinden ne kadarının kaldığı tartışılıyor. National Gallery eseri Bellini’ye veriyor; Victoria and Albert Museum “atfedilir” diyor." }
+      ]
+    },
+    "en": {
+      "statement": "The portrait is usually discussed under three headings.",
+      "items": [
+        { "h": "Crowns", "p": "The three crowns on each side of the arch also appear on Bellini’s medal of Mehmet. An older reading has them stand for lands Mehmet ruled: Greece, Trebizond and Asia. A more recent suggestion makes the six crowns the six sultans before him, with the pearl crown in the cloth as Mehmet himself." },
+        { "h": "Two worlds", "p": "The sultan stands under an arch like a Venetian doorway, while an Ottoman embroidery set with jewels hangs in front of him. Some see the portrait as a meeting of European and Islamic elements." },
+        { "h": "Whose hand", "p": "The painting is badly damaged, and parts were repainted in the 19th century, the figure most of all. How much of Bellini’s own work survives is debated. The National Gallery gives it to Bellini; the Victoria and Albert Museum calls it “attributed”." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Venedik, İstanbul, Londra.",
+      "items": [
+        { "y": "1479", "p": "Mehmet, Venedik’ten portre yapabilecek bir ressam istedi. Venedik Gentile Bellini’yi gönderdi." },
+        { "y": "1480", "p": "Bellini portreyi İstanbul’da yaptı. Sağdaki levhada Kasım 1480 tarihi var." },
+        { "y": "1916", "p": "Austen Henry Layard’ın vasiyetiyle National Gallery’ye geçti." }
+      ]
+    },
+    "en": {
+      "statement": "Venice, Istanbul, London.",
+      "items": [
+        { "y": "1479", "p": "Mehmet asked Venice for a painter who could make portraits. Venice sent Gentile Bellini." },
+        { "y": "1480", "p": "Bellini painted the portrait in Istanbul. The tablet on the right is dated November 1480." },
+        { "y": "1916", "p": "It came to the National Gallery under the will of Austen Henry Layard." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo National Gallery’nin; bugün uzun süreli ödünç olarak Londra’daki Victoria and Albert Museum’da.",
+    "en": "The painting belongs to the National Gallery and is on long loan to the Victoria and Albert Museum, London."
+  },
+  "credits": {
+    "tr": "Taramanın kaynağı Wikimedia Commons’ta belirtilmemiş; kamu malı. Bilgiler National Gallery ile Victoria and Albert Museum’un sayfalarından, Open University’nin Venedik Rönesansı dersinden ve Türkçe ile İngilizce Vikipedi’den.",
+    "en": "The scan’s source is not given on Wikimedia Commons; public domain. Facts from the National Gallery and Victoria and Albert Museum pages, the Open University’s course on Renaissance Venice, and the Turkish and English Wikipedia."
+  },
+  "sources": [
+    "https://www.nationalgallery.org.uk/paintings/gentile-bellini-the-sultan-mehmet-ii",
+    "https://collections.vam.ac.uk/item/O1244642",
+    "https://www.open.edu/openlearn/history-the-arts/visual-art/art-renaissance-venice/content-section-1.4",
+    "https://en.wikipedia.org/wiki/Portrait_of_Mehmet_II",
+    "https://tr.wikipedia.org/wiki/Fatih_Sultan_Mehmet'in_Portresi",
+    "https://tr.wikipedia.org/wiki/Gentile_Bellini",
+    "https://ego-plone.uni-trier.de/en/mediainfo/sultan-mehmed-ii.-fatih-143220131481",
+    "https://old-library.calvin.edu/hda/node/4373",
+    "https://en.wikipedia.org/wiki/Mehmed_II",
+    "https://tr.wikipedia.org/wiki/II._Mehmed",
+    "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Portrait_of_Mehmed_II_-_National_Gallery,_London.jpg"
+  ]
+}

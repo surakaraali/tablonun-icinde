@@ -1,0 +1,123 @@
+{
+  "id": "halka-yol-gosteren-ozgurluk",
+  "slug": { "tr": "halka-yol-gosteren-ozgurluk", "en": "liberty-leading-the-people" },
+  "year": 1830,
+  "artist": "Eugène Delacroix",
+  "title": { "tr": "Halka Yol Gösteren Özgürlük", "en": "Liberty Leading the People" },
+  "titleLines": { "tr": ["Halka Yol", "Gösteren", "Özgürlük"], "en": ["Liberty", "Leading", "the People"] },
+  "museum": { "tr": "Louvre Müzesi, Paris", "en": "Musée du Louvre, Paris" },
+  "palette": { "ground": "#1d1c24", "paper": "#dad4d5", "accent": "#ce6552" },
+  "lead": {
+    "tr": "Eugène Delacroix’nın 1830 tarihli tablosu, yedi durakta.",
+    "en": "Eugène Delacroix’s painting of 1830, in seven stops."
+  },
+  "alt": {
+    "tr": "Eugène Delacroix, Halka Yol Gösteren Özgürlük, 1830. Göğsü açık, başında Frig başlığı olan bir kadın, bir elinde üç renkli bayrak, öbüründe süngülü tüfekle bir barikatın üstünden yürüyor. Sağda iki tabancalı bir çocuk, solda silindir şapkalı, silahlı bir adam. Önde ölüler yatıyor; sağda, dumanın içinde Notre-Dame’ın kuleleri.",
+    "en": "Eugène Delacroix, Liberty Leading the People, 1830. A bare-breasted woman in a Phrygian cap strides over a barricade, a tricolour flag in one hand and a bayoneted musket in the other. To the right is a boy with two pistols, to the left a man in a top hat with a gun. The dead lie in front; on the right, the towers of Notre-Dame rise from the smoke."
+  },
+  "focus": "ozgurluk",
+  "hero": { "frame": [[0.2, 0, 0.7, 0.6], [0.39, 0, 0.37, 1]] },
+  "stops": [
+    {
+      "id": "cizme",
+      "frame": [[0, 0.62, 0.34, 0.38], [0, 0.58, 0.28, 0.42]],
+      "tr": { "name": "Çizme", "lines": ["Gömleği açık", "bir ölü; köşede", "eski bir çizme."], "body": "Çizme 2024’teki temizlikte ortaya çıktı. Sararmış vernik onu parke taşlarıyla bir etmişti." },
+      "en": { "name": "Boot", "lines": ["A dead man, shirt", "open; in the corner,", "a worn boot."], "body": "The 2024 cleaning brought the boot back. Under the yellowed varnish it had blended into the paving stones." }
+    },
+    {
+      "id": "silindir-sapka",
+      "frame": [[0.14, 0.22, 0.34, 0.42], [0.17, 0.22, 0.28, 0.46]],
+      "tr": { "name": "Şapka", "lines": ["Silindir şapkalı,", "silahlı bir adam."], "body": "Kim olduğu tartışmalı. Delacroix’nın kendisi, tiyatro yöneticisi Étienne Arago gibi adlar öne sürüldü." },
+      "en": { "name": "Top hat", "lines": ["A man in a top hat,", "holding a gun."], "body": "Who he is remains debated. Delacroix himself and the theatre director Étienne Arago have both been proposed." }
+    },
+    {
+      "id": "bayrak",
+      "frame": [[0.3, 0, 0.34, 0.42], [0.34, 0, 0.28, 0.44]],
+      "tr": { "name": "Bayrak", "lines": ["Kaldırılmış bir kol,", "üç renkli bayrak."], "body": "Delacroix Ekim 1830’da kardeşine şöyle yazdı: “Modern bir konuya giriştim, bir barikat.”" },
+      "en": { "name": "Flag", "lines": ["A raised arm,", "the tricolour."], "body": "In October 1830 Delacroix wrote to his brother: “I have embarked on a modern subject, a barricade.”" }
+    },
+    {
+      "id": "ozgurluk",
+      "frame": [[0.42, 0.06, 0.34, 0.42], [0.46, 0.06, 0.28, 0.44]],
+      "tr": { "name": "Özgürlük", "lines": ["Başında Frig başlığı,", "yüzü yana dönük."], "body": "Frig başlığı 1789 Devrimi’nden beri özgürlüğün simgesiydi. Figür hem bir tanrıça hem halktan bir kadın olarak okunur." },
+      "en": { "name": "Liberty", "lines": ["A Phrygian cap,", "the face in profile."], "body": "Since 1789 the Phrygian cap had stood for liberty. She is read as both a goddess and a woman of the people." }
+    },
+    {
+      "id": "elbise",
+      "frame": [[0.4, 0.24, 0.34, 0.42], [0.44, 0.24, 0.28, 0.44]],
+      "tr": { "name": "Elbise", "lines": ["Elbise göğüste sarı,", "aşağı indikçe gri."], "body": "2024 restorasyonu gösterdi: Delacroix elbiseyi griye boyayıp sarıyı aşağı doğru inceltti. 1949’daki rötuş onu düz sarıya çevirmişti." },
+      "en": { "name": "Dress", "lines": ["The dress: yellow", "at the breast,", "grey below."], "body": "The 2024 restoration showed Delacroix painted it grey, then laid yellow over it, thinning downward. A 1949 retouch had made it flat yellow." }
+    },
+    {
+      "id": "cocuk",
+      "frame": [[0.6, 0.28, 0.34, 0.42], [0.62, 0.28, 0.28, 0.44]],
+      "tr": { "name": "Çocuk", "lines": ["İki elinde tabanca,", "bağıran bir çocuk."], "body": "Victor Hugo’nun Sefiller’deki Gavroche’u bu çocuktan esinlenerek yarattığı sık sık söylenir." },
+      "en": { "name": "Boy", "lines": ["A boy shouts,", "a pistol", "in each hand."], "body": "He is widely thought to have inspired Gavroche, in Victor Hugo’s Les Misérables." }
+    },
+    {
+      "id": "notre-dame",
+      "frame": [[0.66, 0.25, 0.34, 0.42], [0.72, 0.26, 0.28, 0.44]],
+      "tr": { "name": "Notre-Dame", "lines": ["Dumanın içinde", "Notre-Dame; kulede", "küçük bir bayrak."], "body": "Sık sanıldığı gibi 1789 Devrimi değil: sahne, Temmuz 1830’da X. Charles’ı deviren üç günlük ayaklanma." },
+      "en": { "name": "Notre-Dame", "lines": ["Notre-Dame in the", "smoke; a tiny flag", "on a tower."], "body": "This is not the Revolution of 1789, as is often thought, but the three days of July 1830 that toppled Charles X." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir barikat,", "Paris, Temmuz 1830."], "body": "Delacroix tabloyu aynı yılın sonbaharında yaptı. 1831 Salonu’nda sergilendi; devlet 3.000 franka satın aldı." },
+    "en": { "lines": ["A barricade,", "Paris, July 1830."], "body": "Delacroix painted it that autumn. It was shown at the Salon of 1831, and the state bought it for 3,000 francs." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo çoğunlukla üç başlıkta okunuyor.",
+      "items": [
+        { "h": "Bütün sınıflar", "p": "Silindir şapkalı bir burjuva, tabancalı bir sokak çocuğu, arkada iki köşeli şapkasıyla bir Politeknik öğrencisi: savaşanlar farklı sınıflardan. Bu, ayaklanmada halkın birleşmesi diye okunur." },
+        { "h": "Tanrıça ve kadın", "p": "Özgürlük hem antik heykellerden gelen bir alegori hem halktan bir kadın. 1831’in eleştirmenleri onun koltuk altı kıllarını ve figürlerin kirini yadırgadı." },
+        { "h": "Saklanan tablo", "p": "Devlet tabloyu 1831’de aldı, ama siyasi mesajı yüzünden kısa sürede duvardan indirip ressama geri verdi. Tablo ancak 1874’te Louvre’a girdi." }
+      ]
+    },
+    "en": {
+      "statement": "The picture is usually read under three headings.",
+      "items": [
+        { "h": "All classes", "p": "A bourgeois in a top hat, a street boy with pistols, a Polytechnique student in his bicorne behind: the fighters come from different classes. It is read as the people united in revolt." },
+        { "h": "Goddess and woman", "p": "Liberty is at once an allegory out of ancient sculpture and a woman of the people. Critics in 1831 objected to her underarm hair and to the dirt on the fighters." },
+        { "h": "A hidden picture", "p": "The state bought it in 1831 but soon took it down for its political message and gave it back to the painter. It entered the Louvre only in 1874." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Barikattan Louvre’a.",
+      "items": [
+        { "y": "1830", "p": "Paris Temmuz’da üç gün ayaklandı ve X. Charles tahttan indi. Delacroix tabloyu sonbaharda yaptı." },
+        { "y": "1874", "p": "Uzun yıllar gözden uzak kaldıktan sonra Louvre’a girdi." },
+        { "y": "2024", "p": "Eylül 2023’te başlayan restorasyon bitti. Sararmış vernik temizlendi, Delacroix’nın renkleri yeniden göründü." }
+      ]
+    },
+    "en": {
+      "statement": "From barricade to museum.",
+      "items": [
+        { "y": "1830", "p": "Paris rose for three days in July and Charles X lost his throne. Delacroix painted the picture that autumn." },
+        { "y": "1874", "p": "After long years out of sight, it entered the Louvre." },
+        { "y": "2024", "p": "A restoration begun in September 2023 ended. The yellowed varnish was cleaned away and Delacroix’s colours came back." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Paris’teki Louvre Müzesi’nde, Mollien salonunda.",
+    "en": "It hangs today in the Salle Mollien of the Louvre, Paris."
+  },
+  "credits": {
+    "tr": "Fotoğraf 2024 restorasyonundan sonra Shonagon tarafından çekildi, Wikimedia Commons üzerinden; kamu malı. Bilgiler Louvre’un koleksiyon kaydından ve sayfalarından, Sortir à Paris’ten, Türkçe, İngilizce ve Fransızca Vikipedi’den.",
+    "en": "Photograph taken by Shonagon after the 2024 restoration, via Wikimedia Commons; public domain. Facts from the Louvre’s collection record and pages, Sortir à Paris, and the Turkish, English and French Wikipedia."
+  },
+  "sources": [
+    "https://collections.louvre.fr/en/ark:/53355/cl010065872",
+    "https://www.louvre.fr/decouvrir/vie-du-musee/la-restauration-de-la-liberte-rend-justice-au-travail-d-un-coloriste-de-genie",
+    "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+    "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/300950-la-liberte-guidant-le-peuple-why-is-delacroix-s-painting-no-longer-on-show-at-the-louvre",
+    "https://www.smithsonianmag.com/smart-news/liberty-leading-the-people-returns-to-louvre-after-breathtaking-restoration-180984302/",
+    "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
+    "https://fr.wikipedia.org/wiki/La_Liberté_guidant_le_peuple",
+    "https://tr.wikipedia.org/wiki/Halka_Yol_Gösteren_Özgürlük",
+    "https://commons.wikimedia.org/wiki/File:La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg"
+  ]
+}

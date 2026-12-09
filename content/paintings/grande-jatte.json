@@ -16,6 +16,7 @@
     "tr": "Georges Seurat, Grande Jatte Adası’nda Bir Pazar Öğleden Sonrası, 1884–1886. Seine kıyısında bir parkta onlarca kişi ağaçların gölgesinde oturuyor, yürüyor, suya bakıyor. Sağda şemsiyeli bir kadın ve silindir şapkalı bir adam, kadının ayağının dibinde tasmalı bir maymun.",
     "en": "Georges Seurat, A Sunday on La Grande Jatte, 1884–1886. Dozens of people sit, stroll and look at the water in a park on the Seine, many in the shade of trees. On the right, a woman with a parasol and a man in a top hat, a monkey on a leash at her feet."
   },
+  "focus": "cift",
   "hero": { "frame": [[0, 0.03, 1, 0.94], [0.68, 0, 0.30, 1]] },
   "stops": [
     {

@@ -1,0 +1,121 @@
+{
+  "id": "ressamin-atolyesi",
+  "slug": { "tr": "ressamin-atolyesi", "en": "the-painters-studio" },
+  "year": 1854,
+  "date": { "tr": "1854–55", "en": "1854–55" },
+  "artist": "Gustave Courbet",
+  "title": { "tr": "Ressamın Atölyesi", "en": "The Painter’s Studio" },
+  "titleLines": { "tr": ["Ressamın", "Atölyesi"], "en": ["The Painter’s", "Studio"] },
+  "museum": { "tr": "Musée d’Orsay, Paris", "en": "Musée d’Orsay, Paris" },
+  "palette": { "ground": "#161719", "paper": "#e0d3bc", "accent": "#c9a37f" },
+  "lead": {
+    "tr": "Gustave Courbet’nin 1854–55 tarihli tablosu, yedi durakta.",
+    "en": "Gustave Courbet’s painting of 1854–55, in seven stops."
+  },
+  "alt": {
+    "tr": "Gustave Courbet, Ressamın Atölyesi, 1854–55. Geniş, loş bir atölyenin ortasında ressam oturmuş, şövaledeki bir manzarayı boyuyor. Arkasında çıplak bir model, önünde bir çocuk ve beyaz bir kedi. Solda gündelik hayattan insanlar, sağda ressamın dostları toplanmış.",
+    "en": "Gustave Courbet, The Painter’s Studio, 1854–55. In the middle of a large, dim studio a painter sits at his easel, working on a landscape. A nude model stands behind him, a boy and a white cat in front. People from everyday life gather on the left, the painter’s friends on the right."
+  },
+  "focus": "ressam",
+  "hero": { "frame": [[0.15, 0.35, 0.7, 0.6], [0.4, 0.25, 0.22, 0.75]] },
+  "stops": [
+    {
+      "id": "sol",
+      "frame": [[0.00, 0.40, 0.30, 0.50], [0.02, 0.40, 0.25, 0.55]],
+      "tr": { "name": "Sol yan", "lines": ["Solda bir kalabalık,", "yüzler gölgede."], "body": "Courbet bir mektubunda bu yanı gündelik hayatın dünyası diye anlatır: halk, yoksulluk, sömürenler ve sömürülenler." },
+      "en": { "name": "Left side", "lines": ["On the left,", "a crowd in shadow."], "body": "In a letter, Courbet described this side as the world of everyday life: the people, poverty, the exploiters and the exploited." }
+    },
+    {
+      "id": "avci",
+      "frame": [[0.08, 0.55, 0.27, 0.45], [0.10, 0.50, 0.24, 0.50]],
+      "tr": { "name": "Avcı", "lines": ["Bir avcı, köpekleri,", "yerde bir gitar."], "body": "Orsay’e göre avcı III. Napolyon’a benzer. Ayağının dibinde bir gitar, bir hançer ve tüylü bir şapka var." },
+      "en": { "name": "Hunter", "lines": ["A hunter, his dogs,", "a guitar at his feet."], "body": "The Musée d’Orsay sees a likeness of Napoleon III in the hunter. At his feet lie a guitar, a dagger and a plumed hat." }
+    },
+    {
+      "id": "manken",
+      "frame": [[0.24, 0.42, 0.25, 0.42], [0.25, 0.42, 0.24, 0.50]],
+      "tr": { "name": "Manken", "lines": ["Tuvalin arkasında", "asılı bir manken,", "altında bir kafatası."], "body": "Manken akademik sanat diye okunur. Kafatası buruşuk bir “Journal des débats” gazetesinin üstünde duruyor." },
+      "en": { "name": "Lay figure", "lines": ["Behind the canvas,", "a hanging lay figure,", "a skull below."], "body": "The figure is read as academic art. The skull rests on a crumpled copy of the “Journal des débats”." }
+    },
+    {
+      "id": "ressam",
+      "frame": [[0.36, 0.42, 0.30, 0.52], [0.38, 0.42, 0.26, 0.56]],
+      "tr": { "name": "Ressam", "lines": ["Ressam oturmuş,", "bir manzara boyuyor."], "body": "Courbet kendini resmetti. Tuvaldeki manzara doğduğu yer Ornans’ın çevresinden; tablonun kendisi de Ornans’ta boyandı." },
+      "en": { "name": "Painter", "lines": ["The painter sits,", "painting a landscape."], "body": "Courbet painted himself. The landscape on the easel is from around Ornans, his home town, where the whole picture was painted." }
+    },
+    {
+      "id": "model",
+      "frame": [[0.47, 0.46, 0.28, 0.52], [0.49, 0.46, 0.24, 0.54]],
+      "tr": { "name": "Model", "lines": ["Arkasında bir model,", "göğsünde beyaz", "bir örtü."], "body": "Courbet modeli bir fotoğraftan resmetti. Bir simge diye okunur: kimine göre hakikat, kimine göre ressamın esin perisi." },
+      "en": { "name": "Model", "lines": ["Behind him, a model,", "a white sheet", "held to her chest."], "body": "Courbet worked from a photograph for her. She is read as a symbol: Truth for some, the painter’s muse for others." }
+    },
+    {
+      "id": "dostlar",
+      "frame": [[0.66, 0.46, 0.27, 0.46], [0.67, 0.46, 0.24, 0.52]],
+      "tr": { "name": "Dostlar", "lines": ["Sağda dostlar,", "taburede bir adam,", "şallı bir kadın."], "body": "Courbet bu yanı dostlar, iş arkadaşları ve sanatseverler diye anlatır. Taburede oturan, eleştirmen Champfleury." },
+      "en": { "name": "Friends", "lines": ["Friends on the right,", "a man on a stool,", "a woman in a shawl."], "body": "Courbet called this side his friends, fellow workers and art lovers. The man on the stool is the critic Champfleury." }
+    },
+    {
+      "id": "baudelaire",
+      "frame": [[0.765, 0.44, 0.235, 0.42], [0.765, 0.44, 0.235, 0.50]],
+      "tr": { "name": "Baudelaire", "lines": ["Sağ kenarda bir adam,", "kitabına gömülmüş."], "body": "Şair Charles Baudelaire. Courbet onu kitap okurken, resmin en sağına koydu." },
+      "en": { "name": "Baudelaire", "lines": ["At the right edge,", "a man lost in a book."], "body": "The poet Charles Baudelaire. Courbet placed him reading, at the far right of the picture." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Bir atölye, ortada", "ressam, iki yanında", "bütün bir toplum."], "body": "Tablonun tam adı: “Ressamın atölyesi. Sanat ve ahlak hayatımın yedi yılını özetleyen gerçek bir alegori.”" },
+    "en": { "lines": ["A studio, a painter,", "the world on", "either side."], "body": "The full title: “The Painter’s Studio: A Real Allegory Summing Up Seven Years of My Artistic and Moral Life”." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Courbet tabloya “gerçek bir alegori” adını verdi.",
+      "items": [
+        { "h": "Gerçek alegori", "p": "Alegori soyut fikirleri figürlerle anlatır. Courbet ise tanıdığı gerçek insanları resme koydu. Bu çelişkili adın ne anlama geldiği bugün de tartışılıyor." },
+        { "h": "İki dünya", "p": "Courbet mektubunda sağdakileri dostları, iş arkadaşları ve sanatseverler, soldakileri gündelik hayatın insanları diye anlattı. Ressam ikisinin ortasında oturuyor; Orsay onu iki dünya arasında bir arabulucu gibi okur." },
+        { "h": "Ret ve pavyon", "p": "1855 Dünya Sergisi’nin jürisi bu tabloyu kabul etmedi. Courbet sergiye yakın bir yerde, kendi parasıyla bir “Gerçekçilik Pavyonu” kurdu ve tabloyu orada gösterdi." }
+      ]
+    },
+    "en": {
+      "statement": "Courbet called the picture “a real allegory”.",
+      "items": [
+        { "h": "A real allegory", "p": "An allegory tells abstract ideas through figures. Courbet filled his with real people he knew. What the contradictory title means is still debated." },
+        { "h": "Two worlds", "p": "In his letter Courbet described those on the right as his friends, fellow workers and art lovers, and those on the left as the people of everyday life. The painter sits between them; the Musée d’Orsay reads him as a mediator between the two worlds." },
+        { "h": "Refused", "p": "The jury of the 1855 Universal Exhibition turned the painting down. Courbet built his own “Pavilion of Realism” near the exhibition, at his own expense, and showed it there." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Ornans’tan Orsay’e.",
+      "items": [
+        { "y": "1854", "p": "Courbet tabloyu 1854–55 kışında, Ornans’ta boyadı." },
+        { "y": "1855", "p": "Dünya Sergisi’nin jürisi tabloyu reddetti; Courbet onu kendi kurduğu Gerçekçilik Pavyonu’nda gösterdi." },
+        { "y": "1920", "p": "Louvre tabloyu Louvre Dostları Derneği’nin desteği ve halktan toplanan bağışlarla satın aldı. Bugün Musée d’Orsay’de." }
+      ]
+    },
+    "en": {
+      "statement": "From Ornans to the Orsay.",
+      "items": [
+        { "y": "1854", "p": "Courbet painted the picture in Ornans over the winter of 1854–55." },
+        { "y": "1855", "p": "The jury of the Universal Exhibition refused it; Courbet showed it in his own Pavilion of Realism." },
+        { "y": "1920", "p": "The Louvre bought it with help from the Société des Amis du Louvre and a public subscription. It now hangs in the Musée d’Orsay." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Paris’teki Musée d’Orsay’de.",
+    "en": "The painting hangs today in the Musée d’Orsay, Paris."
+  },
+  "credits": {
+    "tr": "Taramanın kaynağı Wikimedia Commons sayfasında belirtilmemiş; kamu malı. Bilgiler Musée d’Orsay’nin sayfası ve Google Arts & Culture’daki notu, Smarthistory ile İngilizce ve Fransızca Vikipedi’den.",
+    "en": "The scan’s source is not stated on its Wikimedia Commons page; public domain. Facts from the Musée d’Orsay’s page and its note on Google Arts & Culture, Smarthistory, and the English and French Wikipedia."
+  },
+  "sources": [
+    "https://www.musee-orsay.fr/fr/oeuvres/latelier-du-peintre-927",
+    "https://artsandculture.google.com/asset/iQF1RU4WTpm5uw",
+    "https://en.wikipedia.org/wiki/The_Painter%27s_Studio",
+    "https://fr.wikipedia.org/wiki/L%27Atelier_du_peintre",
+    "https://smarthistory.org/courbet-the-artists-studio/",
+    "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg"
+  ]
+}

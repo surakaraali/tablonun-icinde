@@ -15,6 +15,7 @@
     "tr": "Genç Hans Holbein, Elçiler, 1533. Yeşil bir perdenin önünde iki adam ayakta duruyor. Aralarında iki raflı bir masa var: üstte gök aletleri, altta bir yerküre, bir lavta ve kitaplar. Yerde, çapraz uzanan çarpık bir kafatası.",
     "en": "Hans Holbein the Younger, The Ambassadors, 1533. Two men stand before a green curtain. Between them is a two-shelved stand: instruments for the sky above, a globe, a lute and books below. Across the floor lies a stretched, distorted skull."
   },
+  "focus": "dinteville",
   "hero": { "frame": [[0, 0.05, 1, 0.5], [0.28, 0, 0.45, 1]] },
   "stops": [
     {

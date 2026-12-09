@@ -1,0 +1,124 @@
+{
+  "id": "vertumnus",
+  "slug": { "tr": "vertumnus", "en": "vertumnus" },
+  "year": 1590,
+  "date": { "tr": "1590–1591", "en": "1590–91" },
+  "artist": "Giuseppe Arcimboldo",
+  "title": { "tr": "Vertumnus", "en": "Vertumnus" },
+  "titleLines": { "tr": ["Vertumnus"], "en": ["Vertumnus"] },
+  "museum": { "tr": "Skokloster Şatosu, İsveç", "en": "Skokloster Castle, Sweden" },
+  "palette": { "ground": "#1a1a16", "paper": "#dcdcd2", "accent": "#e0683f" },
+  "lead": {
+    "tr": "Giuseppe Arcimboldo’nun 1590–1591 tarihli tablosu, yedi durakta.",
+    "en": "Giuseppe Arcimboldo’s painting of 1590–91, in seven stops."
+  },
+  "alt": {
+    "tr": "Giuseppe Arcimboldo, Vertumnus, 1590–1591. Koyu bir zeminde, baştan göğse kadar meyve, sebze ve çiçeklerden kurulmuş bir erkek portresi. Burnu bir armut, yanakları elma, dudakları kiraz, çenesi bir kestane kabuğu; saçında başak ve üzüm, kulağı bir mısır koçanı. Göğsü bir kabak, omzunda zambak ve güller.",
+    "en": "Giuseppe Arcimboldo, Vertumnus, 1590–91. Against a dark ground, a man’s head and chest built from fruit, vegetables and flowers. His nose is a pear, his cheeks are apples, his lips cherries, his chin a chestnut burr; wheat and grapes for hair, an ear of corn for an ear. His chest is a gourd, with lilies and roses on his shoulder."
+  },
+  "focus": "burun",
+  "hero": { "frame": [[0, 0.1, 1, 0.45], [0.2, 0, 0.56, 1]] },
+  "stops": [
+    {
+      "id": "sac",
+      "frame": [[0.26, 0.00, 0.46, 0.34], [0.30, 0.00, 0.38, 0.44]],
+      "tr": { "name": "Saç", "lines": ["Saçında başak,", "üzüm ve armut."], "body": "Bu yüz Kutsal Roma İmparatoru II. Rudolf’un. Arcimboldo onu Roma’nın mevsimler tanrısı Vertumnus olarak resmetti." },
+      "en": { "name": "Hair", "lines": ["Wheat, grapes", "and pears", "for hair."], "body": "This is Rudolf II, the Holy Roman Emperor. Arcimboldo painted him as Vertumnus, the Roman god of the seasons." }
+    },
+    {
+      "id": "gozler",
+      "frame": [[0.31, 0.19, 0.32, 0.22], [0.32, 0.17, 0.30, 0.30]],
+      "tr": { "name": "Gözler", "lines": ["Kaşlar başak,", "göz kapakları", "bezelye kabuğu."], "body": "Vertumnus istediği kılığa girebilen bir tanrıydı. Ovidius’un Dönüşümler’inde Pomona’nın gönlünü kazanmak için kılıktan kılığa girer." },
+      "en": { "name": "Eyes", "lines": ["Wheat for brows,", "pea pods", "for eyelids."], "body": "Vertumnus could take any shape he liked. In Ovid’s Metamorphoses he goes from disguise to disguise to win the goddess Pomona." }
+    },
+    {
+      "id": "burun",
+      "frame": [[0.30, 0.24, 0.34, 0.24], [0.31, 0.22, 0.32, 0.32]],
+      "tr": { "name": "Burun", "lines": ["Burun bir armut,", "yanaklar elma", "ve şeftali."], "body": "Yüzde her mevsimden meyve var. Bir okumaya göre imparator, dünyanın ülkelerine olduğu gibi mevsimlere de hükmediyor." },
+      "en": { "name": "Nose", "lines": ["A pear for a nose,", "an apple and a peach", "for cheeks."], "body": "The face holds fruit from every season. One reading: the emperor rules the seasons as he rules the countries of the world." }
+    },
+    {
+      "id": "kulak",
+      "frame": [[0.57, 0.15, 0.32, 0.30], [0.59, 0.14, 0.28, 0.33]],
+      "tr": { "name": "Kulak", "lines": ["Kulak bir mısır", "koçanı, küpe", "bir incir."], "body": "Arcimboldo üç Habsburg imparatoruna saray ressamlığı yaptı: I. Ferdinand, II. Maximilian ve II. Rudolf." },
+      "en": { "name": "Ear", "lines": ["An ear of corn", "for an ear,", "a fig for an earring."], "body": "Arcimboldo worked as court painter to three Habsburg emperors: Ferdinand I, Maximilian II and Rudolf II." }
+    },
+    {
+      "id": "agiz",
+      "frame": [[0.32, 0.33, 0.36, 0.25], [0.34, 0.32, 0.32, 0.32]],
+      "tr": { "name": "Ağız", "lines": ["Dudaklar kiraz,", "çenesi dikenli", "bir kestane kabuğu."], "body": "Tabloyla birlikte giden şiirin yazarı Gregorio Comanini’ye göre “her güzellikten daha güzel bir çirkinlik” vardır." },
+      "en": { "name": "Mouth", "lines": ["Cherries for lips,", "a chestnut burr", "for a chin."], "body": "Gregorio Comanini, who wrote the poem sent with the picture, held that “there is an ugliness lovelier than any beauty”." }
+    },
+    {
+      "id": "gogus",
+      "frame": [[0.34, 0.50, 0.44, 0.34], [0.38, 0.50, 0.36, 0.44]],
+      "tr": { "name": "Göğüs", "lines": ["Boynunda soğanlar,", "göğsü bir kabak."], "body": "19. yüzyılın sonunda bir sanat tarihçisi onu niteliksiz buldu. Ünü, 1987’de Venedik’te açılan bir Arcimboldo sergisiyle geldi." },
+      "en": { "name": "Chest", "lines": ["Onions at the neck,", "a gourd for a chest."], "body": "Late in the 19th century an art historian judged it of poor quality. Its fame came with an Arcimboldo show in Venice in 1987." }
+    },
+    {
+      "id": "cicekler",
+      "frame": [[0.08, 0.54, 0.38, 0.32], [0.10, 0.52, 0.34, 0.42]],
+      "tr": { "name": "Çiçekler", "lines": ["Omzunda zambak,", "gül ve karanfil."], "body": "Arcimboldo’nun bir başka tablosu, kitaplardan yapılmış “Kütüphaneci” de bugün Skokloster Şatosu’nda." },
+      "en": { "name": "Flowers", "lines": ["Lilies, roses", "and carnations", "on the shoulder."], "body": "Another Arcimboldo, “The Librarian”, a man made of books, is also at Skokloster Castle today." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Meyveden bir yüz,", "sebzeden bir beden."], "body": "Arcimboldo’nun çevresi böyle resimlere şaka derdi. Bu tablo aynı zamanda bir imparatora sunulmuş bir övgü." },
+    "en": { "lines": ["A face of fruit,", "a body of vegetables."], "body": "Arcimboldo’s circle called such pictures jokes. This one was also a tribute offered to an emperor." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo hem bir oyun hem bir övgü olarak okunuyor.",
+      "items": [
+        { "h": "Altın çağ", "p": "Çiçekler ve meyveler her mevsimden. Bir okumaya göre bu uyum, imparatorun her şeyi bir araya getiren yönetimini, barışı ve bolluğu anlatır: onunla bir altın çağ geri dönmüştür." },
+        { "h": "Şaka ve iddia", "p": "Arcimboldo’nun çevresi bu tür resimlere “scherzo”, yani şaka derdi. Bazı yorumcular içinde siyasi bir iddia da görür: bilinen dünya Rudolf’un egemenliği altındadır." },
+        { "h": "Dört mevsim", "p": "Arcimboldo mevsimleri 1563’ten başlayarak dört ayrı baş olarak resmetmişti. Vertumnus’ta dört mevsimin ürünleri tek bir yüzde buluşur." }
+      ]
+    },
+    "en": {
+      "statement": "The picture is read both as a game and as praise.",
+      "items": [
+        { "h": "A golden age", "p": "The flowers and fruit come from every season. One reading takes this harmony for the emperor’s unifying rule, for peace and plenty: with him, a golden age has returned." },
+        { "h": "Joke and claim", "p": "Arcimboldo’s circle called pictures like this “scherzi”, jokes. Some commentators also see a political claim in it: the known world lies under Rudolf’s rule." },
+        { "h": "Four seasons", "p": "From 1563 on, Arcimboldo had painted the seasons as four separate heads. In Vertumnus the produce of all four meets in a single face." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Prag’dan İsveç’e.",
+      "items": [
+        { "y": "1590–1591", "p": "Arcimboldo, II. Rudolf’u mevsimler tanrısı Vertumnus olarak resmetti. Tablo imparatora Comanini’nin bir şiiriyle birlikte ulaştı." },
+        { "y": "1612", "p": "Rudolf öldü, tablo Prag’da kaldı. 1621’de imparatorluk koleksiyonunun envanterinde kayıtlı." },
+        { "y": "1648", "p": "İsveç askerleri Prag’a saldırıp kaleyi aldı. Tablo, ganimetle birlikte İsveç’e taşındı." }
+      ]
+    },
+    "en": {
+      "statement": "From Prague to Sweden.",
+      "items": [
+        { "y": "1590–91", "p": "Arcimboldo painted Rudolf II as Vertumnus, god of the seasons. It reached the emperor with a poem by Comanini." },
+        { "y": "1612", "p": "Rudolf died and the painting stayed in Prague. It is listed in the imperial collection’s inventory of 1621." },
+        { "y": "1648", "p": "Swedish troops attacked Prague and took the castle. The painting went to Sweden with the loot." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün İsveç’te, Skokloster Şatosu’nda.",
+    "en": "The painting is today at Skokloster Castle in Sweden."
+  },
+  "credits": {
+    "tr": "Fotoğraf Erik Lernestål, Skokloster Şatosu (LSH 91503), Wikimedia Commons üzerinden; Public Domain Mark 1.0. Bilgiler Skokloster Şatosu’nun sayfaları ve Google Arts & Culture anlatısı, habsburger.net ve İngilizce Vikipedi’den.",
+    "en": "Photograph by Erik Lernestål, Skokloster Castle (LSH 91503), via Wikimedia Commons; Public Domain Mark 1.0. Facts from Skokloster Castle’s pages and its Google Arts & Culture story, habsburger.net and the English Wikipedia."
+  },
+  "sources": [
+    "https://skoklostersslott.se/en/the-history-of-skokloster-castle/skokloster-castles-collections/vertumnus-en/",
+    "https://skoklostersslott.se/en/previous-exhibitions/vertumnus-god-of-the-seasons/",
+    "https://artsandculture.google.com/asset/rudolf-ii-of-habsburg-as-vertumnus-giuseppe-arcimboldo/TAGn3nhWHkbIBA",
+    "https://artsandculture.google.com/story/bwWB9-_iPQ-cKQ",
+    "https://www.habsburger.net/en/chapter/depicting-imperial-might-pictures-fruit",
+    "https://www.habsburger.net/en/gedicht-von-gregorio-comanini",
+    "https://en.wikipedia.org/wiki/Vertumnus_(painting)",
+    "https://en.wikipedia.org/wiki/Giuseppe_Arcimboldo",
+    "https://commons.wikimedia.org/wiki/File:Vertumnus_årstidernas_gud_målad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg"
+  ]
+}

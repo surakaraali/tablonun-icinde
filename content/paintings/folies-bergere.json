@@ -1,0 +1,127 @@
+{
+  "id": "folies-bergere",
+  "slug": { "tr": "folies-bergerede-bir-bar", "en": "a-bar-at-the-folies-bergere" },
+  "year": 1882,
+  "artist": "Édouard Manet",
+  "title": { "tr": "Folies-Bergère’de Bir Bar", "en": "A Bar at the Folies-Bergère" },
+  "titleLines": { "tr": ["Folies-Bergère’de", "Bir Bar"], "en": ["A Bar at the", "Folies-Bergère"] },
+  "museum": { "tr": "Courtauld Galerisi, Londra", "en": "Courtauld Gallery, London" },
+  "palette": { "ground": "#0b1016", "paper": "#d2cbbe", "accent": "#ce863c" },
+  "lead": {
+    "tr": "Édouard Manet’nin 1882 tarihli tablosu, yedi durakta.",
+    "en": "Édouard Manet’s painting of 1882, in seven stops."
+  },
+  "alt": {
+    "tr": "Édouard Manet, Folies-Bergère’de Bir Bar, 1882. Mermer bir tezgâhın ardında koyu giysili genç bir kadın duruyor, yüzü bize dönük. Tezgâhta şişeler, bir kâse portakal ve bir bardakta çiçekler var. Arkasındaki büyük ayna kalabalık salonu, kadının sırtını ve silindir şapkalı bir adamı yansıtıyor.",
+    "en": "Édouard Manet, A Bar at the Folies-Bergère, 1882. A young woman in a dark dress stands behind a marble bar, facing us. On the bar are bottles, a bowl of oranges and flowers in a glass. The large mirror behind her reflects the crowded hall, her back and a man in a top hat."
+  },
+  "focus": "suzon",
+  "hero": { "frame": [[0.2, 0, 0.6, 0.8], [0.33, 0, 0.34, 1]] },
+  "stops": [
+    {
+      "id": "imza",
+      "frame": [[0.00, 0.61, 0.28, 0.38], [0.00, 0.56, 0.24, 0.43]],
+      "tr": { "name": "İmza", "lines": ["Kırmızı bir şişe,", "etiketinde bir imza."], "body": "Manet adını ve yılı bu şişenin etiketine yazdı: “Manet 1882”. Tablo aynı yıl Paris Salonu’nda gösterildi." },
+      "en": { "name": "Signature", "lines": ["A red bottle,", "a name on its label."], "body": "Manet signed and dated the picture on this label: “Manet 1882”. It was shown at the Paris Salon that same year." }
+    },
+    {
+      "id": "balkon",
+      "frame": [[0.02, 0.12, 0.30, 0.40], [0.04, 0.10, 0.26, 0.45]],
+      "tr": { "name": "Balkon", "lines": ["Balkonda sarı", "eldivenli bir kadın."], "body": "Bütün bunlar bir yansıma. Kadının arkasında, tablo boyunca altın çerçeveli büyük bir ayna uzanıyor." },
+      "en": { "name": "Balcony", "lines": ["Up on the balcony,", "a woman in", "yellow gloves."], "body": "All of this is a reflection. Behind the barmaid, a large gold-framed mirror runs the width of the picture." }
+    },
+    {
+      "id": "trapez",
+      "frame": [[0.00, 0.00, 0.25, 0.32], [0.00, 0.00, 0.24, 0.38]],
+      "tr": { "name": "Trapez", "lines": ["Sol üst köşede", "iki yeşil bot."], "body": "Bir trapezcinin ayakları; gösteri seyircilerin üstünde sürüyor. Folies-Bergère 1869’da açılmış bir müzikholdü." },
+      "en": { "name": "Trapeze", "lines": ["Top left corner:", "two green boots."], "body": "A trapeze artist’s feet, the act going on above the crowd. The Folies-Bergère, a music hall, had opened in 1869." }
+    },
+    {
+      "id": "suzon",
+      "frame": [[0.36, 0.00, 0.28, 0.38], [0.38, 0.00, 0.24, 0.42]],
+      "tr": { "name": "Suzon", "lines": ["Tezgâhın ardında", "bize bakan bir kadın."], "body": "Adı Suzon. Folies-Bergère’de gerçekten barmendi. Manet atölyesine bir tezgâh kurdu, Suzon onun ardında poz verdi." },
+      "en": { "name": "Suzon", "lines": ["Behind the bar,", "a woman faces us."], "body": "Her name was Suzon, and she worked at the Folies-Bergère. Manet set up a bar in his studio and she posed behind it." }
+    },
+    {
+      "id": "adam",
+      "frame": [[0.76, 0.00, 0.24, 0.33], [0.76, 0.00, 0.24, 0.40]],
+      "tr": { "name": "Müşteri", "lines": ["Silindir şapkalı", "bir adam, yalnızca", "aynada."], "body": "Aynada kadın bu müşteriyle konuşuyor gibi. Adam tezgâhın önünde yok; bazıları onun yerinde izleyiciyi, bizi görür." },
+      "en": { "name": "Customer", "lines": ["A man in a top hat,", "seen only in", "the mirror."], "body": "In the mirror she seems to be serving him. He is nowhere in front of the bar; some read his place as ours, the viewer’s." }
+    },
+    {
+      "id": "yansima",
+      "frame": [[0.64, 0.28, 0.30, 0.42], [0.66, 0.26, 0.26, 0.46]],
+      "tr": { "name": "Yansıma", "lines": ["Aynada kadının", "sırtı, sağa kaymış."], "body": "Yansıma olması gereken yerde değil. Manet onu sağa kaydırdı; dönemin eleştirmenleri bunu perspektif bilmemek saydı." },
+      "en": { "name": "Reflection", "lines": ["Her back, in the", "mirror, pushed to", "the right."], "body": "The reflection is not where it should be. Manet shifted it to the right; critics at the time took this for poor perspective." }
+    },
+    {
+      "id": "bass",
+      "frame": [[0.74, 0.60, 0.26, 0.38], [0.76, 0.56, 0.24, 0.43]],
+      "tr": { "name": "Bass", "lines": ["Kırmızı üçgenli", "etiket: Bass birası."], "body": "İngiliz Bass birasının kırmızı üçgeni, 1876’da Birleşik Krallık’ta tescil edilen ilk ticari markaydı." },
+      "en": { "name": "Bass", "lines": ["A red triangle", "on the label:", "Bass pale ale."], "body": "Bass’s red triangle was the first trade mark registered in the United Kingdom, in 1876." }
+    }
+  ],
+  "outro": {
+    "tr": { "lines": ["Kalabalık bir salon,", "ortasında bir kadın."], "body": "Manet’nin son büyük tablosu. 1882 Salonu’nda gösterildi; ressam ertesi yıl öldü." },
+    "en": { "lines": ["A crowded hall,", "a woman at", "its centre."], "body": "Manet’s last major painting. It was shown at the Salon of 1882; he died the following year." }
+  },
+  "readings": {
+    "tr": {
+      "statement": "Tablo üzerine yazılanlar çoğunlukla üç noktada buluşuyor.",
+      "items": [
+        { "h": "Ayna", "p": "Önde kadın dimdik duruyor ve bize bakıyor. Aynada ise bir müşteriye dönük. İki görüntü birbirini tutmuyor; yorumların çoğu bu aradaki boşluktan başlar." },
+        { "h": "Satıcı ve mal", "p": "Barmen, tezgâhtaki şişeler ve meyvelerle aynı sırada duruyor. Bazı yazarlar onu hem satıcı hem de satılan bir şey diye okur. Dönemin pek çok gözlemcisi barmenleri gizli fahişe sayıyordu." },
+        { "h": "Biz kimiz", "p": "Yansıma doğruysa, kadının karşısındaki adam bizim durduğumuz yerde olmalı. Bazıları bu yüzden sahneye onun gözünden baktığımızı düşünür." }
+      ]
+    },
+    "en": {
+      "statement": "Writing on the picture tends to come back to three points.",
+      "items": [
+        { "h": "The mirror", "p": "In front, the woman stands straight and looks at us. In the mirror she is turned towards a customer. The two images do not match, and most readings start from that gap." },
+        { "h": "Seller and goods", "p": "The barmaid is lined up with the bottles and fruit on the bar. Some writers read her as both the seller and part of what is on sale. Many observers at the time assumed barmaids were available as clandestine prostitutes." },
+        { "h": "Who we are", "p": "If the reflection were true, the man facing her would be standing where we stand. Some take this to mean we see the scene through his eyes." }
+      ]
+    }
+  },
+  "timeline": {
+    "tr": {
+      "statement": "Müzikholden Londra’ya.",
+      "items": [
+        { "y": "1869", "p": "Paris’te Folies-Bergère müzikholü açıldı." },
+        { "y": "1882", "p": "Manet tabloyu atölyesinde bitirdi ve Paris Salonu’nda gösterdi. Ertesi yıl öldü; tablonun ilk sahibi dostu besteci Emmanuel Chabrier oldu." },
+        { "y": "1934", "p": "Koleksiyoncu Samuel Courtauld tabloyu, adını taşıyan galeriye bağışladı." }
+      ]
+    },
+    "en": {
+      "statement": "From music hall to London.",
+      "items": [
+        { "y": "1869", "p": "The Folies-Bergère music hall opened in Paris." },
+        { "y": "1882", "p": "Manet finished the picture in his studio and showed it at the Paris Salon. He died the next year; its first owner was his friend, the composer Emmanuel Chabrier." },
+        { "y": "1934", "p": "The collector Samuel Courtauld gave the painting to the gallery that bears his name." }
+      ]
+    }
+  },
+  "visit": {
+    "tr": "Tablo bugün Londra’daki Courtauld Galerisi’nde.",
+    "en": "The painting hangs today in the Courtauld Gallery, London."
+  },
+  "credits": {
+    "tr": "Tarama Google Arts & Culture’dan, Wikimedia Commons üzerinden; kamu malı. Bilgiler Courtauld Galerisi’nin sayfaları, Getty Müzesi’nin sergi sayfası, Birleşik Krallık Fikrî Mülkiyet Ofisi ile Türkçe, İngilizce ve Fransızca Vikipedi’den.",
+    "en": "The scan is from Google Arts & Culture, via Wikimedia Commons; public domain. Facts from the Courtauld Gallery’s pages, the Getty Museum’s exhibition page, the UK Intellectual Property Office, and the Turkish, English and French Wikipedia."
+  },
+  "sources": [
+    "https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/",
+    "https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-234",
+    "https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf",
+    "https://artsandculture.google.com/asset/a-bar-at-the-folies-bergère/NQE8B0Mjo2nq2g",
+    "https://www.getty.edu/art/exhibitions/manet_bar/index.html",
+    "https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Bergère",
+    "https://tr.wikipedia.org/wiki/Folies-Bergère'de_Bir_Bar",
+    "https://fr.wikipedia.org/wiki/Un_bar_aux_Folies_Bergère",
+    "https://en.wikipedia.org/wiki/Folies_Bergère",
+    "https://en.wikipedia.org/wiki/Bass_Brewery",
+    "https://ipo.blog.gov.uk/2026/01/08/the-red-triangle-that-made-history-celebrating-150-years-of-uk-trade-mark-no-1/",
+    "https://artuk.org/discover/artworks/a-bar-at-the-folies-bergere-207293",
+    "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_(1882).jpg"
+  ]
+}

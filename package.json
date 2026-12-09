@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "cut": "python3 -I scripts/cut.py",
-    "dev": "npm run build && wrangler d1 migrations apply tablonun-icinde-db --local && wrangler dev --port 8790",
+    "dev": "npm run build && wrangler d1 migrations apply tablonun-icinde-db --local && wrangler dev --port 8790 --var IP_SALT:local-dev-only",
     "db:migrate:remote": "wrangler d1 migrations apply tablonun-icinde-db --remote",
     "deploy": "npm run build && wrangler deploy",
     "test": "node --test"

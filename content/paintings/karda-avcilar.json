@@ -15,6 +15,7 @@
     "tr": "Yaşlı Pieter Bruegel, Karda Avcılar, 1565. Üç avcı ve köpekleri karlı bir tepeden köye iniyor. Aşağıda donmuş göllerde insanlar kayıyor, uzakta sivri, karlı dağlar yükseliyor.",
     "en": "Pieter Bruegel the Elder, Hunters in the Snow, 1565. Three hunters and their dogs come down a snowy hill towards a village. Below, people skate on frozen ponds; jagged, snowy mountains rise in the distance."
   },
+  "focus": "avcilar",
   "hero": { "frame": [[0, 0.12, 1, 0.76], [0.2, 0, 0.33, 1]] },
   "stops": [
     {

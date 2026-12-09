@@ -1,15 +1,16 @@
 // Serves the static site (dist/) and takes the two forms: painting suggestions and messages.
 // Each entry is stored in D1 and, when the MAILER binding exists, sent as an email.
 
-const MAX_BODY_BYTES = 8192;
+const MAX_BODY_BYTES = 16384; // 3000 characters of curly quotes or emoji take up to 12 KB
 const HOUR = 3_600_000;
 const PER_HOUR_PER_IP = 5; // per form
-const EMAIL = /^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]{2,}$/;
+const EMAIL = /^[^\s@<>",;]+@[^\s@<>"',;]+\.[^\s@<>"',;]{2,}$/; // an apostrophe is fine before the @, as browsers allow
 const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]']);
 const MULTILINE = new Set(['reason', 'message']);
 
 // What each form accepts: [field, min length, max length]. min 0 = optional.
-const FORMS = {
+// build.mjs writes the same limits into the form fields.
+export const FORMS = {
   suggestions: { table: 'suggestions', fields: [['title', 2, 120], ['artist', 0, 120], ['reason', 0, 1000]] },
   messages: { table: 'messages', fields: [['name', 1, 80], ['email', 3, 200], ['message', 5, 3000]] },
 };
@@ -30,7 +31,8 @@ export default {
 };
 
 async function api(request, env, ctx, url) {
-  const form = FORMS[url.pathname.slice(5)];
+  const key = url.pathname.slice(5);
+  const form = Object.hasOwn(FORMS, key) ? FORMS[key] : null; // not __proto__ or toString
   if (!form) return json({ error: 'not_found' }, 404);
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   if (!sameOrigin(request, url)) return json({ error: 'origin' }, 403);
@@ -62,6 +64,9 @@ async function api(request, env, ctx, url) {
     .bind(...cols.map((c) => entry[c]), lang, ipHash, now, ipHash, now - HOUR, PER_HOUR_PER_IP)
     .first();
   if (!row) return json({ error: 'rate' }, 429);
+  // the hash only serves the hourly limit, so it is wiped once the hour is over
+  ctx.waitUntil(env.DB.prepare(`UPDATE ${form.table} SET ip_hash = '' WHERE ip_hash != '' AND created_at <= ?`).bind(now - HOUR).run()
+    .catch((err) => console.error('ip hash cleanup failed:', err)));
 
   if (env.MAILER && env.NOTIFY_FROM && env.NOTIFY_TO) {
     ctx.waitUntil(notify(env, form.table, row.id, entry, lang).catch((err) => console.error('email failed:', err)));
