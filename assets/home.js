@@ -168,9 +168,14 @@ function openingReel() {
   };
 }
 
-// ── The painting name in the nav follows the room on screen (empty on the opening and the forms) ──
+// ── The painting name in the nav follows the room on screen (empty on the opening and the forms), and so
+// does the bar's colour on the paintings page, which would otherwise keep the site's red over every room ──
 const watch = new IntersectionObserver((entries) => {
-  for (const e of entries) if (e.isIntersecting) navNow.textContent = e.target.dataset.title || '';
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    navNow.textContent = e.target.dataset.title || '';
+    if (e.target.matches('.room')) navNow.parentElement.style.setProperty('--ground', e.target.style.getPropertyValue('--ground'));
+  }
 }, { rootMargin: '-50% 0px -50% 0px' });
 document.querySelectorAll('.opening, .room, .ask').forEach((el) => watch.observe(el));
 

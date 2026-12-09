@@ -23,11 +23,12 @@ html { -webkit-text-size-adjust: 100%; background: var(--ground); scroll-padding
 /* home: the nav's Suggest and Contact links glide down to the forms instead of jumping */
 @media (prefers-reduced-motion: no-preference) { html:has(body.home) { scroll-behavior: smooth; } }
 body {
-  /* 0 = ground, 1 = paper; tour.js sets --t on body while the paper section passes */
-  --t: 0;
+  /* 0 = ground, 1 = paper; tour.js sets --t on body while the paper section passes, and --tt, which turns the
+     text over in the middle of that change so it is never grey on grey */
+  --t: 0; --tt: 0;
   --bg: color-mix(in oklab, var(--ground), var(--paper) calc(var(--t) * 100%));
-  --fg: color-mix(in oklab, var(--cream), var(--ink) calc(var(--t) * 100%));
-  --fg-soft: color-mix(in oklab, var(--muted), #4f4a42 calc(var(--t) * 100%));
+  --fg: color-mix(in oklab, var(--cream), var(--ink) calc(var(--tt) * 100%));
+  --fg-soft: color-mix(in oklab, var(--muted), #4f4a42 calc(var(--tt) * 100%));
   margin: 0;
   background: var(--bg);
   color: var(--fg);
@@ -244,6 +245,7 @@ a { color: inherit; }
 /* ───────── After the tour ───────── */
 
 .readings, .paper, .end { padding: clamp(96px, 18svh, 200px) var(--gutter); }
+.readings + .paper, .paper + .end { padding-top: 0; } /* one section's bottom space is the gap; two read as a hole */
 
 .statement {
   max-width: 17ch;
@@ -266,7 +268,10 @@ a { color: inherit; }
 }
 .three p { color: var(--fg-soft); max-width: 38ch; }
 
-.paper { display: grid; gap: clamp(120px, 22svh, 240px); }
+.paper {
+  display: grid; gap: clamp(120px, 22svh, 240px);
+  -webkit-font-smoothing: auto; /* the body's antialiased setting thins dark text on a light ground on a Mac */
+}
 .pair {
   display: grid; grid-template-columns: 5fr 6fr;
   gap: clamp(40px, 7vw, 120px);
@@ -564,7 +569,9 @@ a { color: inherit; }
 
 /* ───────── Phones and portrait tablets ───────── */
 
-@media (max-width: 819px), (max-aspect-ratio: 4/5) {
+/* Tours put the text under the painting on upright phones and narrow windows; a phone held sideways keeps the
+   side-by-side layout. tour.js makes the same test (mobile). */
+@media (max-width: 819px) and (max-aspect-ratio: 13/10), (max-aspect-ratio: 4/5) {
   :root { --cue-w: calc(100vw - 2 * var(--gutter)); }
   .veil { background: linear-gradient(0deg, color-mix(in srgb, var(--ground) 92%, transparent) 0, color-mix(in srgb, var(--ground) 72%, transparent) 30%, transparent 58%); }
   .scrim { background: linear-gradient(0deg, var(--ground) 0, var(--ground) 34%, color-mix(in srgb, var(--ground) 80%, transparent) 42%, transparent 54%); }
@@ -580,7 +587,12 @@ a { color: inherit; }
   .cue.hero { bottom: max(20px, env(safe-area-inset-bottom)); }
   .hero h1 { font-size: var(--hero-size, 15vw); }
   .hero .body { margin-top: 1.25rem; }
+}
 
+/* a phone held sideways: the scene text one step smaller, so it stays under the heading and fits the short screen */
+@media (max-height: 520px) and (min-aspect-ratio: 13/10) { .cue .body { font-size: 1.0625rem; } }
+
+@media (max-width: 819px), (max-aspect-ratio: 4/5) {
   .three, .timeline { grid-template-columns: 1fr; gap: 48px; }
   .pair, .versions, .site-foot { grid-template-columns: 1fr; gap: 40px; }
   .home { --fw: 14px; }
@@ -593,7 +605,8 @@ a { color: inherit; }
   .source .plate { max-width: 420px; }
 
   /* rooms stack: the label first, then the painting */
-  .room { grid-template-columns: 1fr; align-content: center; gap: 28px; padding-top: 96px; }
+  .room { grid-template-columns: 1fr; align-content: center; gap: 28px; min-height: 0; padding-top: 72px; } /* a wide painting in a full-height room left a screen of empty wall */
+  .room:first-child { padding-top: 96px; }
   .room .label { padding-top: 0; }
   .room .art { width: min(100%, calc(58svh * var(--a))); }
   .opening::after {

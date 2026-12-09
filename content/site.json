@@ -16,7 +16,7 @@
       "stops": "Yedi durak",
       "pause": "Durdur",
       "play": "Oynat",
-      "all": "Tüm tabloları keşfet"
+      "all": "Tüm tablolar"
     },
     "tour": { "hint": "Kaydırdıkça tablonun içine girersiniz", "label": "Tablonun içinde yedi durak", "next": "Sıradaki tablo" },
     "suggest": {
@@ -69,7 +69,7 @@
       "stops": "Seven stops",
       "pause": "Pause",
       "play": "Play",
-      "all": "Discover all paintings"
+      "all": "All paintings"
     },
     "tour": { "hint": "Scroll to move into the painting", "label": "Seven stops inside the painting", "next": "Next painting" },
     "suggest": {

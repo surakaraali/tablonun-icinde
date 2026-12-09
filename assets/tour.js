@@ -81,7 +81,7 @@ function edge(c, from, size, len) {
 
 function layout() {
   W = stage.clientWidth; H = stage.clientHeight;
-  mobile = W < 820 || W / H < 0.8;
+  mobile = W / H <= 0.8 || (W < 820 && W / H <= 1.3); // the test of the tour rules in style.css: a phone held sideways sits side by side
   dpr = Math.min(devicePixelRatio || 1, 2);
   canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
   const ar = areas();
@@ -286,7 +286,7 @@ function frame(now) {
   // night to plaster and back while the plaster section passes
   const p = paper.getBoundingClientRect(), vh = innerHeight;
   const t = Math.round(clamp01((vh - p.top) / (vh * 0.6)) * clamp01((p.bottom - vh * 0.25) / (vh * 0.5)) * 1000) / 1000;
-  if (t !== paperT) { paperT = t; document.body.style.setProperty('--t', t); }
+  if (t !== paperT) { paperT = t; document.body.style.setProperty('--t', t); document.body.style.setProperty('--tt', clamp01((t - 0.4) / 0.2)); }
 
   if (cur !== target || (bootAt && boot < 1)) kick(); else last = 0;
 }
