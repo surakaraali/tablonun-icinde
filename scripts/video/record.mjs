@@ -36,14 +36,14 @@ const page = (id) => (id === '/' ? (lang === 'tr' ? '/' : '/en/') : lang === 'tr
 // Scroll units of a tour stop, mirroring tour.js: an opening of 0.5, then for each stop a move of 1 and a hold of 1.1;
 // the last key (the whole painting) holds 0.9. at(k) is the middle of key k's hold, where its text stands complete.
 const at = (k) => (k === 0 ? 0 : 0.5 + k + 1.1 * (k - 1) + (k === 8 ? 0.45 : 0.55));
-// [stop the clip starts on, stop it glides to], each two seconds
-const MONTAGE = {
-  web: [['kaplumbaga-terbiyecisi', 5, 6], ['buyuk-dalga', 5, 6], ['arnolfini-portresi', 4, 5], ['elciler', 6, 7], ['opucuk', 7, 8]],
-  phone: [['kaplumbaga-terbiyecisi', 5, 6], ['buyuk-dalga', 5, 6], ['elciler', 6, 7], ['opucuk', 7, 8]],
-}[format];
 const END = {
   tr: { title: format === 'web' ? ['Tablonun İçinde'] : ['Tablonun', 'İçinde'], sub: 'Otuz ünlü tablonun içinde, kaydırarak yapılan turlar', url: 'tablo.surakaraali.dev' },
   en: { title: format === 'web' ? ['Inside the Painting'] : ['Inside the', 'Painting'], sub: 'Scroll tours inside thirty famous paintings', url: 'tablo.surakaraali.dev' },
+}[lang];
+// what the visitor suggests: a famous painting that is not on the site yet
+const WISH = {
+  tr: ['Çığlık', 'Edvard Munch', 'O kızıl gökyüzünün içinde gezmek isterim.'],
+  en: ['The Scream', 'Edvard Munch', 'I would love to walk into that red sky.'],
 }[lang];
 
 async function film() {
@@ -71,16 +71,47 @@ async function film() {
   }
   await stepUntil(arrived); // the veil closes, then the page itself moves on to the tour
 
-  // 2. Its tour: the painting opens, then the camera flies to the moon and on into the swirl.
-  await tour(page('yildizli-gece'), [[0, 0], [1.9, 0], [3.0, at(1)], [4.1, at(1)], [5.2, at(2)], [6.3, at(2)]], { fresh: false });
+  // 2. Its tour at the pace of one slow, steady scroll: the camera glides from stop to stop, about two seconds a
+  //    move, and each stop's text rises and goes. The moon, the swirl, the morning star, the cypress.
+  await tour(page('yildizli-gece'), [[0, 0], [1.8, 0], [19.4, at(4)]], { fresh: false });
 
-  // 3. Other paintings, two seconds each, from one detail to the next.
-  for (const [id, a, b] of MONTAGE) {
-    const last = b === 8;
-    await tour(page(id), [[0, at(a)], [last ? 0.3 : 0.35, at(a)], [last ? 1.5 : 1.4, at(b)], [last ? 2.4 : 2, at(b)]], { preroll: at(a) });
+  // 3. The way to the form: on a computer the pointer opens the menu of all thirty paintings and runs down a few,
+  //    each showing its preview, then clicks Suggest; on the phone a finger opens the menu and taps Suggest.
+  const toForm = navigated();
+  const suggest = '.links > li:nth-child(2) a';
+  if (F.mobile) await act([['.nav .menu', { glide: 0.5, click: true, rest: 1 }], [suggest, { glide: 0.25, click: true }]], { leave: true });
+  else {
+    await js("Promise.all([...document.querySelectorAll('.fly .pl a')].slice(0, 5).map((a) => fetch(a.dataset.thumb))).then(() => true)");
+    await act([
+      ['.has-menu > a', { glide: 1.1, rest: 0.55 }],
+      ...[2, 3, 4, 5].map((n) => [`.fly .pl li:nth-child(${n}) a`, { glide: 0.4, rest: 0.3 }]),
+      [suggest, { glide: 0.75, wait: 0.2, click: true }],
+    ], { leave: true });
   }
+  await stepUntil(toForm);
 
-  // 4. The wall of all thirty, pulled back from the last painting, then the name and the address.
+  // 4. The suggestion form at the foot of the home page: the camera moves in while a visitor names a painting
+  //    they would like to walk through and sends it. The local server answers in place of the Worker.
+  await waitFor('document.fonts.ready.then(() => true)');
+  await js(`(async () => {
+    scrollTo({ top: document.querySelector('.closing').getBoundingClientRect().top + scrollY, behavior: 'instant' });
+    dispatchEvent(new Event('scroll'));
+    for (let i = 0; i < 30; i++) await __clock.advance(${1000 / FPS}); // let the bar slide away and the page settle
+    const top = document.getElementById('${lang === 'tr' ? 'oneri' : 'suggest'}').getBoundingClientRect().top;
+    // a scale about a point on the screen never shows past the page's edges; the form grows from its heading
+    document.body.style.transformOrigin = '${F.mobile ? '50%' : '0px'} ' + (scrollY + top + ${F.mobile ? 0 : 60}) + 'px';
+    const [a, b] = ${F.mobile ? '[1.08, 1.11]' : '[1.4, 1.48]'};
+    document.body.animate([{ transform: 'scale(1)', easing: 'cubic-bezier(.45, 0, .2, 1)' }, { transform: 'scale(' + a + ')', offset: 0.2 }, { transform: 'scale(' + b + ')' }], { duration: 9600, fill: 'forwards' });
+    return true;
+  })()`);
+  await act([
+    ['#s-title', { glide: 1.1, click: true, type: WISH[0] }],
+    ['#s-artist', { glide: 0.55, click: true, type: WISH[1] }],
+    ['#s-reason', { glide: 0.55, click: true, type: WISH[2] }],
+    ['form[data-form="suggest"] .send', { glide: 0.6, wait: 0.15, click: true }],
+  ], { tail: 2 });
+
+  // 5. The wall of all thirty, pulled back from one painting, then the name and the address.
   await load('/__end.html', 'true');
   const order = paintings.filter((p) => p.id !== 'opucuk');
   const [cols, rows] = F.mobile ? [4, 8] : [6, 5];
@@ -94,6 +125,62 @@ async function film() {
     }), focus, cols, rows, sizes: s, ...END,
   })})`);
   await play(5.2, (t) => (t === 0 ? 'play()' : ''));
+}
+
+// A pointer on a computer, a finger on the phone. Each step: [selector, { glide, wait, click, type, rest }]. The
+// pointer glides onto the element (found again every frame, so it follows anything that moves), may click it and
+// type into it, then rests. On the phone there is nothing to see while gliding; a tap ring marks each click.
+// leave: the last click opens another page, so filming stops on the press and the click lands off camera.
+async function act(steps, { leave = false, tail = 0 } = {}) {
+  let t = 0;
+  const plan = steps.map(([sel, o]) => {
+    const s = { sel, from: t, glide: o.glide ?? 0.6, text: o.type || '' };
+    t += s.glide + (o.wait ?? 0.1);
+    if (o.click) { s.press = t; t += 0.08; }
+    if (s.text) { s.typeAt = t + 0.15; t = s.typeAt + typed(s.text, s.text.length); }
+    t += o.rest ?? 0;
+    return s;
+  });
+  const last = plan.at(-1);
+  const end = leave ? last.press + 0.1 : t + tail;
+  let pos = [F.w * 0.74, F.h * 1.04], start = pos, cur = null, done = 0;
+  const hit = (a, b) => b !== undefined && Math.abs(a - b) < 0.5 / FPS;
+  const centre = (sel) => js(`(() => { const r = document.querySelector(${JSON.stringify(sel)}).getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; })()`);
+  await play(end, async (time) => {
+    const s = plan.findLast((x) => x.from <= time + 1e-9);
+    if (s !== cur) { // the last letter falls due on the very frame the next step starts
+      if (cur?.text && done < cur.text.length) await send('Input.insertText', { text: cur.text.slice(done) });
+      cur = s; start = pos; done = 0;
+    }
+    const to = await centre(s.sel);
+    const e = s.glide ? ease(Math.min(1, (time - s.from) / s.glide)) : 1;
+    pos = [start[0] + (to[0] - start[0]) * e, start[1] + (to[1] - start[1]) * e];
+    let code = '';
+    if (F.mobile) {
+      if (s.press !== undefined) code += `__tapAt(${to[0]}, ${to[1]}, ${((time - s.press + 0.25) / 0.5).toFixed(3)});`;
+      if (hit(time, s.press) && !(leave && s === last)) code += `(() => { const el = document.querySelector(${JSON.stringify(s.sel)}); el.matches('input, textarea') ? el.focus({ preventScroll: true }) : el.click(); })();`;
+    } else {
+      await mouse('mouseMoved', pos[0], pos[1]);
+      if (hit(time, s.press)) await mouse('mousePressed', pos[0], pos[1]);
+      if (hit(time, s.press + 0.07) && !(leave && s === last)) await mouse('mouseReleased', pos[0], pos[1]);
+      code += `__cursor(${pos[0]}, ${pos[1]}, ${s.press !== undefined && time >= s.press && time < s.press + 0.07});`;
+    }
+    if (s.text && time >= s.typeAt) {
+      let n = 0;
+      while (n < s.text.length && typed(s.text, n + 1) <= time - s.typeAt) n++;
+      if (n > done) { await send('Input.insertText', { text: s.text.slice(done, n) }); done = n; }
+    }
+    return code;
+  });
+  if (!leave) return;
+  if (F.mobile) await js(`document.querySelector(${JSON.stringify(last.sel)}).click()`);
+  else await mouse('mouseReleased', pos[0], pos[1]);
+}
+// seconds to type the first n characters: about 17 a second, a little uneven, a short pause after a space
+function typed(text, n) {
+  let t = 0;
+  for (let i = 0; i < n; i++) t += (0.045 + 0.03 * ((Math.sin(i * 12.9898) * 43758.5453) % 1 + 1) % 1) + (text[i - 1] === ' ' ? 0.05 : 0);
+  return t;
 }
 
 // A tour page: wait for its painting, load its crops into the cache, optionally settle the camera on a stop
@@ -110,12 +197,18 @@ async function tour(path, keys, { preroll = null, fresh = true } = {}) {
   await play(end, (t) => `__go(__unitY(${scrollAt(keys, t)}))`);
 }
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-function scrollAt(keys, t) {
+// the scroll from key to key: it speeds up over the first `ramp` seconds, keeps one speed, and slows down over the last
+function scrollAt(keys, t, ramp = 0.9) {
   for (let i = 1; i < keys.length; i++) {
     const [t0, u0] = keys[i - 1], [t1, u1] = keys[i];
-    if (t <= t1) return u0 + (u1 - u0) * ease(Math.min(1, Math.max(0, (t - t0) / (t1 - t0))));
+    if (t > t1) continue;
+    const T = t1 - t0, a = Math.min(ramp, T / 2) / T, v = 1 / (1 - a), x = Math.min(1, Math.max(0, (t - t0) / T));
+    return u0 + (u1 - u0) * (x < a ? (v * x * x) / (2 * a) : x > 1 - a ? 1 - (v * (1 - x) ** 2) / (2 * a) : v * (x - a / 2));
   }
   return keys.at(-1)[1];
+}
+for (const [t, u] of [[0, 0], [2, 0.155 / 0.91], [5, 0.5], [10, 1]]) { // a 10 s glide: ramps of 0.9 s, 1/0.91 a second between
+  if (Math.abs(scrollAt([[0, 0], [10, 1]], t) - u) > 1e-9) throw new Error(`scrollAt(${t}) is not ${u}`);
 }
 
 // ── In the page, before any of its own scripts: the virtual clock and the pointer ──
@@ -196,6 +289,7 @@ function clock() {
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.txt': 'text/plain', '.xml': 'application/xml' };
 const server = createServer((req, res) => {
+  if (req.method === 'POST') return res.writeHead(200, { 'Content-Type': 'application/json' }).end('{"ok":true}'); // the forms, filmed
   const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   const file = path === '/__end.html' ? join(HERE, 'end.html') : join(DIST, path.endsWith('/') ? `${path}index.html` : path);
   if (!(file.startsWith(DIST) || file === join(HERE, 'end.html')) || !existsSync(file) || statSync(file).isDirectory()) return res.writeHead(404).end();
