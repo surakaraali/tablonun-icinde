@@ -4,6 +4,21 @@ Otuz ünlü tablonun içinde kaydırarak yapılan turlar. Her tabloda yedi durak
 
 Adres: https://tablo.surakaraali.dev
 
+![Yıldızlı Gece turu: sayfa kaydıkça kamera tablonun içine girer, aya ve gökyüzündeki girdaba iner](docs/tur.webp)
+
+## Görüntüler
+
+![Ana sayfa: Yıldızlı Gece'nin önünde "Bir tablo, birden fazla anlam" başlığı ve iki düğme](docs/ana-sayfa.webp)
+
+<p>
+  <img src="docs/tur-ay.webp" width="49%" alt="Yıldızlı Gece, birinci durak: sağ üstteki hilal ve yanında durağın metni">
+  <img src="docs/tur-kaplumbaga.webp" width="49%" alt="Kaplumbağa Terbiyecisi, altıncı durak: yerdeki beş kaplumbağa">
+  <img src="docs/tur-fuji.webp" width="49%" alt="Kanagawa Açıklarında Büyük Dalga, altıncı durak: dalganın çukurundaki Fuji Dağı">
+  <img src="docs/tur-ayna.webp" width="49%" alt="Arnolfini Portresi, beşinci durak: duvardaki dışbükey ayna">
+</p>
+
+![Telefonda: ana sayfa, Yıldızlı Gece turunun açılışı ve Kaplumbağa Terbiyecisi'nin bir durağı](docs/telefon.webp)
+
 ## Tablolar
 
 | Yıl | Tablo | Ressam | Müze |
@@ -48,6 +63,7 @@ Adres: https://tablo.surakaraali.dev
 - **Çerçeve:** `scripts/frame.mjs`, ana sayfanın sonundaki yaldızlı çerçeveyi bir yükseklik haritası olarak oyar (yumuşak pervazlar, ortada sarmallı bir dal, köşelerde bir göbekten çıkıp kıvrılan iki kol), sol üstten gelen ışıkla mat, eskimiş altın gibi aydınlatır ve `assets/frame.webp` olarak yazar. `cwebp` gerekir.
 - **Formlar:** Öneri ve iletişim formları `src/worker.js` içindeki Cloudflare Worker'a gider. Kayıtlar D1 veritabanında tutulur (`migrations/`), her biri e-postayla bildirilir. Aynı adresten her form için saatte en fazla 5 gönderim kabul edilir. IP adresi saklanmaz; tuzlanmış özeti yalnızca saatlik sınır için tutulur ve bir saat sonra silinir. Alan uzunluk sınırları `src/worker.js` içindeki `FORMS`'ta durur, `build.mjs` aynılarını form alanlarına yazar.
 - **Yazı:** Başlıklarda Bodoni Moda, metinde Libre Bodoni.
+- **Tanıtım videosu:** `node scripts/video/record.mjs web|phone [tr|en]`, `dist/` içindeki siteyi başsız Chrome'da sanal bir saatle oynatır: sayfanın zamanlayıcıları, `requestAnimationFrame` ve bütün CSS geçişleri her ekran görüntüsü arasında tam 1/60 saniye ilerler, böylece kayıt ne kadar yavaş olursa olsun kamera akıcı kayar. Kareleri `scripts/video/encode.swift` Mac'in kendi kodlayıcısıyla 60 fps H.264 videoya çevirir (Xcode gerekir); videolar repoda olmayan `video/` klasörüne yazılır. Yukarıdaki görseller de bu kayıtlardan.
 
 ## Çalıştırma
 

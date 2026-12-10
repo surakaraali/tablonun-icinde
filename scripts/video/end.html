@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- The promo video's last shot (record.mjs serves it at /__end.html): the thirty paintings hung on one wall in
+     the site's gilt frames. The camera pulls back from the painting the video ended on to the whole wall, then the
+     name and the address come up. record.mjs calls build() and, once every picture is in, play(). -->
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Libre+Bodoni:wght@400..600&display=swap">
+<style>
+  :root { --ground: #3a1916; --cream: #e8e2d4; --accent: #c8a25a; --wall: color-mix(in srgb, var(--ground), #000 42%); }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--wall); }
+  /* the wall: the home page's closing canvas, a dark red-brown ground under a picture light, with its weave */
+  .wall {
+    position: absolute; inset: 0; transform-origin: 0 0; isolation: isolate;
+    background:
+      radial-gradient(70% 55% at 50% 0%, rgb(255 206 150 / .11), transparent),
+      radial-gradient(130% 120% at 50% 25%, transparent 45%, rgb(0 0 0 / .45)),
+      var(--wall);
+  }
+  .wall::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='l' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .035' numOctaves='3' seed='4' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035 .8' numOctaves='3' seed='9' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='.5' k3='.5'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23l)'/%3E%3C/svg%3E") 0 0 / 300px;
+    mix-blend-mode: overlay; opacity: .55;
+  }
+  .wall img {
+    position: absolute; box-sizing: content-box; display: block; background: #000;
+    border: var(--fw) solid transparent;
+    border-image: url("/frame.webp") 144 / calc(var(--fw) * 1.8) / calc(var(--fw) * .35) round;
+    box-shadow: 0 14px 28px -12px rgb(0 0 0 / .8), inset 0 0 0 1px rgb(0 0 0 / .55);
+  }
+  .shade { position: absolute; inset: 0; background: rgb(14 8 7 / .74); opacity: 0; }
+  .card {
+    position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 0;
+    padding: 0 8%; text-align: center; color: var(--cream);
+  }
+  .card h1 {
+    margin: 0; font: 500 var(--title)/1.2 "Bodoni Moda", serif; font-variation-settings: "opsz" 72;
+    letter-spacing: -.02em; -webkit-font-smoothing: antialiased;
+  }
+  .l { display: block; overflow: hidden; padding: 0 .05em; margin-bottom: -.12em; }
+  .l > span { display: block; transform: translateY(110%); }
+  .card p { margin: 0; opacity: 0; font-family: "Libre Bodoni", serif; }
+  .sub { margin-top: 1.1em !important; font-size: var(--sub); line-height: 1.4; max-width: 26em; }
+  .url { margin-top: 1.6em !important; font-size: var(--url); color: var(--accent); letter-spacing: .02em; }
+</style>
+<div class="wall"></div>
+<div class="shade"></div>
+<div class="card"><h1></h1><p class="sub"></p><p class="url"></p></div>
+<script>
+  const wall = document.querySelector('.wall');
+  let focus;
+
+  // paintings: [{ src, w, h }] in hanging order; focus: the index the camera starts on
+  window.build = async ({ paintings, focus: f, cols, rows, title, sub, url, sizes }) => {
+    const W = innerWidth, H = innerHeight, { pad, gap, fw } = sizes;
+    document.documentElement.style.cssText = `--fw:${fw}px;--title:${sizes.title}px;--sub:${sizes.sub}px;--url:${sizes.url}px`;
+    const cw = (W - 2 * pad - (cols - 1) * gap) / cols, ch = (H - 2 * pad - (rows - 1) * gap) / rows;
+    const lastRow = Math.floor((paintings.length - 1) / cols), short = (lastRow + 1) * cols - paintings.length;
+    const imgs = paintings.map((p, i) => {
+      const a = p.w / p.h, bw = cw - 2 * fw, bh = ch - 2 * fw;
+      const w = Math.min(bw, bh * a), h = w / a;
+      const row = Math.floor(i / cols), centre = row === lastRow ? (short * (cw + gap)) / 2 : 0; // a short last row hangs centred
+      const x = pad + centre + (i % cols) * (cw + gap) + (cw - w) / 2 - fw, y = pad + row * (ch + gap) + (ch - h) / 2 - fw;
+      const img = new Image();
+      img.src = p.src;
+      img.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+      wall.append(img);
+      return { img, x: x + fw, y: y + fw, w, h };
+    });
+    focus = imgs[f];
+    document.querySelector('h1').innerHTML = title.map((l) => `<span class="l"><span>${l}</span></span>`).join('');
+    document.querySelector('.sub').textContent = sub;
+    document.querySelector('.url').textContent = url;
+    await Promise.all(imgs.map((t) => t.img.decode()));
+    await document.fonts.ready;
+    // start on the focus painting, filling the screen
+    const k = Math.max(W / focus.w, H / focus.h);
+    wall.style.transform = start(k, W, H);
+    return true;
+  };
+  const start = (k, W, H) => `translate(${W / 2 - k * (focus.x + focus.w / 2)}px, ${H / 2 - k * (focus.y + focus.h / 2)}px) scale(${k})`;
+
+  window.play = () => {
+    const W = innerWidth, H = innerHeight, k = Math.max(W / focus.w, H / focus.h);
+    // equal steps in log scale, so the pull-back keeps one speed instead of rushing out at the start
+    const steps = 24, frames = [];
+    for (let i = 0; i <= steps; i++) {
+      const s = Math.exp(Math.log(k) * (1 - i / steps));
+      const t = (s - 1) / (k - 1); // 1 at the start, 0 at the end: how far the centre still sits on the painting
+      frames.push({ transform: `translate(${t * (W / 2 - s * (focus.x + focus.w / 2)) + (1 - t) * (W / 2 - s * W / 2)}px, ${t * (H / 2 - s * (focus.y + focus.h / 2)) + (1 - t) * (H / 2 - s * H / 2)}px) scale(${s})`, offset: i / steps });
+    }
+    wall.animate(frames, { duration: 2100, easing: 'cubic-bezier(.6, 0, .2, 1)', fill: 'both' });
+    document.querySelector('.shade').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 700, delay: 1900, easing: 'ease', fill: 'both' });
+    document.querySelectorAll('.l > span').forEach((s, i) => s.animate([{ transform: 'translateY(110%)' }, { transform: 'none' }],
+      { duration: 1100, delay: 2150 + i * 120, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'both' }));
+    document.querySelector('.sub').animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 800, delay: 2750, easing: 'ease', fill: 'both' });
+    document.querySelector('.url').animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 800, delay: 3050, easing: 'ease', fill: 'both' });
+  };
+</script>
