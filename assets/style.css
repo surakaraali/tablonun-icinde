@@ -350,9 +350,21 @@ a { color: inherit; }
 }
 .button:hover, .send:hover { transform: translateY(-2px); background: color-mix(in oklab, var(--cream), var(--accent) 22%); }
 .button:active, .send:active { transform: translateY(0) scale(.98); transition-duration: .08s; }
-/* the second choice: the same button, outlined */
-.button.ghost { color: var(--cream); background: transparent; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--cream) 60%, transparent); }
-.button.ghost:hover { background: color-mix(in srgb, var(--cream) 12%, transparent); box-shadow: inset 0 0 0 1px var(--cream); }
+/* the story buttons: a gilt hairline inside, like a mount, and an arrow that steps on */
+.button { min-height: 52px; padding: 0 1.75rem; gap: .75rem; outline: 1px solid color-mix(in srgb, var(--accent) 70%, transparent); outline-offset: -5px; }
+.button::after {
+  content: ""; width: 1.25em; height: .5em; flex: none;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 8'%3E%3Cpath d='M0 4h19M15.5 .5 19 4l-3.5 3.5' fill='none' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 8'%3E%3Cpath d='M0 4h19M15.5 .5 19 4l-3.5 3.5' fill='none' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .35s var(--spring);
+}
+.button:hover::after { transform: translateX(4px); }
+/* the second choice: no box, a gilt line under the words */
+.button.ghost { color: var(--cream); background: transparent; outline: 0; padding: 0 .25rem; }
+.button.ghost > span { padding-bottom: .2em; background: linear-gradient(var(--accent), var(--accent)) 0 100% / 35% 1px no-repeat; transition: background-size .45s var(--spring); }
+.button.ghost:hover { background: transparent; }
+.button.ghost:hover > span { background-size: 100% 1px; }
 
 /* The opening: one screen, a painting at a time, each zooming into a detail or back out (home.js). */
 .opening {

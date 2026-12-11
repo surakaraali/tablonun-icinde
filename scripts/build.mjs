@@ -204,7 +204,7 @@ function homePage(lang) {
         <p class="showing"><span class="now-t">${esc(r0.title)}</span><span class="now-m">${esc(r0.meta)}</span></p>
         <p class="actions">
           <a class="button" href="${r0.href}" data-dive data-reel-link>${esc(t.home.discover)}</a>
-          <a class="button ghost" href="${roomsPath(lang)}">${esc(t.home.all)}</a>
+          <a class="button ghost" href="${roomsPath(lang)}"><span>${esc(t.home.all)}</span></a>
         </p>
       </div>
       <button class="pause" type="button" aria-pressed="false" data-pause="${esc(t.home.pause)}" data-play="${esc(t.home.play)}">${esc(t.home.pause)}</button>
