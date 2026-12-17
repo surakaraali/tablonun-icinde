@@ -283,10 +283,11 @@ function frame(now) {
   if (bootAt && boot < 1) { boot = clamp01((now - bootAt) / 2400); dirty = true; }
   if (cur !== before || dirty) { dirty = false; render(cur); }
 
-  // night to plaster and back while the plaster section passes
+  // night to plaster and back as a switch, not a blend tied to scroll: stopping halfway left grey text on grey.
+  // CSS eases --t over half a second.
   const p = paper.getBoundingClientRect(), vh = innerHeight;
-  const t = Math.round(clamp01((vh - p.top) / (vh * 0.6)) * clamp01((p.bottom - vh * 0.25) / (vh * 0.5)) * 1000) / 1000;
-  if (t !== paperT) { paperT = t; document.body.style.setProperty('--t', t); document.body.style.setProperty('--tt', clamp01((t - 0.4) / 0.2)); }
+  const t = p.top < vh * 0.7 && p.bottom > vh * 0.5 ? 1 : 0;
+  if (t !== paperT) { paperT = t; document.body.style.setProperty('--t', t); }
 
   if (cur !== target || (bootAt && boot < 1)) kick(); else last = 0;
 }

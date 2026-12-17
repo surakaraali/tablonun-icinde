@@ -22,13 +22,16 @@
 html { -webkit-text-size-adjust: 100%; background: var(--ground); scroll-padding-top: 80px; }
 /* home: the nav's Suggest and Contact links glide down to the forms instead of jumping */
 @media (prefers-reduced-motion: no-preference) { html:has(body.home) { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: no-preference) { body { transition: --t .5s var(--ease); } }
+/* registered so the switch between ground and paper can be eased */
+@property --t { syntax: '<number>'; inherits: true; initial-value: 0; }
 body {
-  /* 0 = ground, 1 = paper; tour.js sets --t on body while the paper section passes, and --tt, which turns the
-     text over in the middle of that change so it is never grey on grey */
-  --t: 0; --tt: 0;
+  /* 0 = ground, 1 = paper; tour.js flips --t on body while the paper section is in view. --tt turns the text over
+     in the middle of the eased change, so it spends only a moment near grey on grey */
+  --t: 0; --tt: clamp(0, (var(--t) - .4) / .2, 1);
   --bg: color-mix(in oklab, var(--ground), var(--paper) calc(var(--t) * 100%));
   --fg: color-mix(in oklab, var(--cream), var(--ink) calc(var(--tt) * 100%));
-  --fg-soft: color-mix(in oklab, var(--muted), #4f4a42 calc(var(--tt) * 100%));
+  --fg-soft: color-mix(in oklab, var(--muted), #45403a calc(var(--tt) * 100%));
   margin: 0;
   background: var(--bg);
   color: var(--fg);
