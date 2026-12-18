@@ -122,7 +122,9 @@ function openingReel() {
   });
   new IntersectionObserver(([e]) => { offscreen = !e.isIntersecting; sync(); }).observe(opening);
   document.addEventListener('visibilitychange', sync);
-  addEventListener('resize', () => place(cur));
+  // the opening's own size, not the window's: an in-app browser (LinkedIn) can lay the page out small first and
+  // grow it without a resize event, which left the painting short of the right and bottom edges
+  new ResizeObserver(() => place(cur)).observe(opening);
 
   // ── Opening: on the first visit of a session the screen opens from a small window on the detail ──
   async function start() {
