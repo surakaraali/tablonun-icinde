@@ -408,13 +408,15 @@ a { color: inherit; }
 .opening.swap .showing { opacity: 0; }
 .pause {
   position: absolute; z-index: 2; right: var(--gutter); bottom: clamp(40px, 9svh, 96px);
-  min-height: 44px; padding: 0 1rem;
+  min-height: 44px; padding: 0 1.25rem;
   font: inherit; font-size: .9375rem; color: var(--cream);
-  background: none; border: 1px solid color-mix(in srgb, var(--cream) 35%, transparent); border-radius: 0;
+  /* smoky glass: lighter than the dark foot of the screen, darker than a bright painting */
+  background: rgb(66 64 60 / .62); border: 0; border-radius: 999px;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   cursor: pointer;
-  transition: border-color .2s var(--spring), background-color .2s var(--spring);
+  transition: background-color .35s var(--spring);
 }
-.pause:hover { border-color: var(--cream); background: color-mix(in srgb, var(--cream) 8%, transparent); }
+.pause:hover { background: rgb(66 64 60 / .85); }
 
 /* First visit: the screen opens from a small window on a detail; the headline rises after it (home.js). */
 .intro-pre .reel { clip-path: inset(50%); } /* closed until home.js puts the window on the detail */
